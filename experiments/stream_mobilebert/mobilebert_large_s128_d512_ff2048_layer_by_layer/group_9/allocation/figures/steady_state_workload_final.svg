@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2258" height="260" viewBox="0 0 2258 260" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3ad"/></marker></defs>
+<rect width="2258" height="260" fill="#fcfcfb"/>
+<path d="M143.0,121.0 C175.0,121.0 175.0,188.5 207.0,188.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M128.5,49.0 C167.8,49.0 167.8,71.5 207.0,71.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1257.8,49.0 C1289.8,49.0 1289.8,71.5 1321.8,71.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1008.8,188.5 C1040.8,188.5 1040.8,49.0 1072.8,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1008.8,71.5 C1040.8,71.5 1040.8,49.0 1072.8,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M2064.2,71.5 C2096.2,71.5 2096.2,49.0 2128.2,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M740.0,121.0 C772.0,121.0 772.0,188.5 804.0,188.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M411.8,188.5 C443.8,188.5 443.8,121.0 475.8,121.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M723.5,49.0 C763.8,49.0 763.8,71.5 804.0,71.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M411.8,71.5 C452.0,71.5 452.0,49.0 492.3,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1815.2,49.0 C1847.2,49.0 1847.2,71.5 1879.2,71.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1506.8,71.5 C1538.8,71.5 1538.8,49.0 1570.8,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="24.0" y="96.0" width="119.0" height="50.0" rx="9" fill="#fdf3c8" stroke="#b9992a" stroke-width="1.5"/>
+<text x="83.5" y="117.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">ffn_relu_cut_in</text>
+<text x="83.5" y="132.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 128, 256)</text>
+<rect x="38.5" y="24.0" width="90.0" height="50.0" rx="9" fill="#fdf3c8" stroke="#b9992a" stroke-width="1.5"/>
+<text x="83.5" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">W_ff2</text>
+<text x="83.5" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(256, 512)</text>
+<rect x="1072.8" y="24.0" width="185.0" height="50.0" rx="9" fill="#dbeafe" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="1165.3" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">ffn2</text>
+<text x="1165.3" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z1=1 z2=128 z3=512 z0=256</text>
+<rect x="2128.2" y="24.0" width="105.8" height="50.0" rx="9" fill="#d6f5e3" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="2181.1" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">ffn2_cut_out</text>
+<text x="2181.1" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 128, 512)</text>
+<rect x="475.8" y="96.0" width="264.2" height="50.0" rx="9" fill="#ffe6d1" stroke="#eb6834" stroke-width="1.5"/>
+<text x="607.9" y="117.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Transfer(h_ff1_relu) · MEM_TO_COMPUTE</text>
+<text x="607.9" y="132.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z1=1 z2=128 z0=256</text>
+<rect x="492.3" y="24.0" width="231.2" height="50.0" rx="9" fill="#ffe6d1" stroke="#eb6834" stroke-width="1.5"/>
+<text x="607.9" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Transfer(W_ff2) · MEM_TO_COMPUTE</text>
+<text x="607.9" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z0=256 z3=512</text>
+<rect x="1570.8" y="24.0" width="244.4" height="50.0" rx="9" fill="#ffe6d1" stroke="#eb6834" stroke-width="1.5"/>
+<text x="1693.0" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Transfer(y_out_1) · COMPUTE_TO_MEM</text>
+<text x="1693.0" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z1=1 z2=128 z3=512</text>
+<rect x="207.0" y="141.0" width="204.8" height="95.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="309.4" y="162.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">h_ff1_relu</text>
+<text x="309.4" y="177.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 128, 256)</text>
+<text x="309.4" y="192.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z0=256 z1=1 z2=128</text>
+<text x="309.4" y="207.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="309.4" y="222.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z0,8,V): 8; Reuse=No Reuse</text>
+<rect x="207.0" y="24.0" width="204.8" height="95.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="309.4" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">W_ff2</text>
+<text x="309.4" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(256, 512)</text>
+<text x="309.4" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z0=256 z3=512</text>
+<text x="309.4" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="309.4" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z0,8,V): 8; Reuse=No Reuse</text>
+<rect x="1321.8" y="24.0" width="185.0" height="95.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="1414.3" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">y_out_1</text>
+<text x="1414.3" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 128, 512)</text>
+<text x="1414.3" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z1=1 z2=128 z3=512</text>
+<text x="1414.3" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="1414.3" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z0,8,I): 8; Reuse=Reuse</text>
+<rect x="804.0" y="141.0" width="204.8" height="95.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="906.4" y="162.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">h_ff1_relu_1</text>
+<text x="906.4" y="177.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 128, 256)</text>
+<text x="906.4" y="192.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z0=256 z1=1 z2=128</text>
+<text x="906.4" y="207.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="906.4" y="222.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z0,8,V): 8; Reuse=No Reuse</text>
+<rect x="804.0" y="24.0" width="204.8" height="95.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="906.4" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">W_ff2_1</text>
+<text x="906.4" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(256, 512)</text>
+<text x="906.4" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z0=256 z3=512</text>
+<text x="906.4" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="906.4" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z0,8,V): 8; Reuse=No Reuse</text>
+<rect x="1879.2" y="24.0" width="185.0" height="95.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="1971.7" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">y_out</text>
+<text x="1971.7" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 128, 512)</text>
+<text x="1971.7" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z1=1 z2=128 z3=512</text>
+<text x="1971.7" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="1971.7" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z0,8,I): 8; Reuse=Reuse</text>
+</svg>

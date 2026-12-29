@@ -1,0 +1,50 @@
+layers:
+- name: out_proj
+  core_allocation:
+  - - 0
+    - 1
+    - 2
+    - 3
+  inter_core_tiling:
+  - - dim: D1
+      split: 4
+- name: ffn1
+  core_allocation:
+  - - 0
+    - 1
+    - 2
+    - 3
+  inter_core_tiling:
+  - - dim: D2
+      split: 4
+- name: ffn_relu
+  core_allocation:
+  - - 5
+  inter_core_tiling: []
+- name: ffn2
+  core_allocation:
+  - - 0
+    - 1
+    - 2
+    - 3
+  inter_core_tiling:
+  - - dim: D3
+      split: 4
+fused_groups:
+- name: Fused_Group_1
+  layers:
+  - out_proj
+  - ffn1
+  - ffn_relu
+  - ffn2
+  intra_core_tiling:
+  - dim: out_proj.D3
+    tile: 2
+  - dim: out_proj.D2
+    tile: 32
+  - dim: ffn1.D2
+    tile: 32
+  - dim: ffn2.D2
+    tile: 32
+  - dim: out_proj.D1
+    tile: 4

@@ -1,0 +1,6 @@
+[MVP-AsyncL3] Replaced l3DmaHack with TRUE ASYNC L3Dma()!
+[MVP-ActL2] Variable/Transient->L2: 371 | ConstantBuffers->L3: 456 | Others: 0
+[MVP-ActL2] Variable/Transient->L2: 12 | ConstantBuffers->L3: 0 | Others: 1
+[MVP-ActL2] Shifted inner blocks in L2 by +157192 bytes (inner peak 60928 -> total 218120 bytes)
+[MVP-ActL2] Variable/Transient->L2: 0 | ConstantBuffers->L3: 0 | Others: 0
+[MVP-ActL2] CODEGEN SUCCEEDED!

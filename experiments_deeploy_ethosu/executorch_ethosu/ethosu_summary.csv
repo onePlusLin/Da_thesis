@@ -1,0 +1,14 @@
+Model,Target,Memory_Mode,NPU_Delegation_Pct,SRAM_Used_KiB,DRAM_Total_MB,DRAM_Weight_MB,DRAM_Act_Spill_MB,Total_Cycles,Latency_ms_1GHz
+MiniViT_4L,ethos-u65-256,Dedicated_Sram_384KB,100%,146.52,19.97,3.03,16.88,11301958,11.3
+MiniViT_4L,ethos-u85-256,Dedicated_Sram_384KB,100%,116.0,3.98,3.76,0.11,3120876,3.12
+MiniViT_4L,ethos-u85-256,Sram_Only,100%,116.0,0.0,0.0,0.0,2716428,2.72
+KWT2_1L,ethos-u65-256,Dedicated_Sram_384KB,100%,159.12,,,,3185514,3.19
+KWT2_1L,ethos-u85-256,Sram_Only,100%,136.5,0.0,0.0,0.0,543854,0.54
+TinyStories_1L_AR32,ethos-u65-256,Dedicated_Sram_384KB,100%,17.0,,,,372541,0.37
+TinyStories_1L_AR32,ethos-u85-256,Sram_Only,100%,37.5,0.0,0.0,0.0,99143,0.1
+microLlama32_par,ethos-u65-256,Dedicated_Sram_384KB,100%,86.0,,,,1021490,1.02
+microLlama32_par,ethos-u85-256,Sram_Only,100%,92.0,0.0,0.0,0.0,482758,0.48
+microLlama32_ar,ethos-u65-256,Dedicated_Sram_384KB,100%,14.39,,,,285089,0.29
+microLlama32_ar,ethos-u85-256,Sram_Only,100%,20.38,0.0,0.0,0.0,85540,0.09
+MobileBERT_1L_S128,ethos-u65-256,Dedicated_Sram_384KB,100%,354.0,11.74,0.8,10.94,5957374,5.96
+MobileBERT_1L_S128,ethos-u85-256,Dedicated_Sram_384KB,100%,360.0,3.0,0.86,2.14,1886556,1.89

@@ -1,0 +1,19 @@
+layers:
+- name: ffn1
+  core_allocation:
+  - - 0
+    - 1
+    - 2
+    - 3
+  inter_core_tiling:
+  - - dim: D2
+      split: 4
+fused_groups:
+- name: Fused_Group_1
+  layers:
+  - ffn1
+  intra_core_tiling:
+  - dim: ffn1.D1
+    tile: 16
+  - dim: ffn1.D2
+    tile: 32

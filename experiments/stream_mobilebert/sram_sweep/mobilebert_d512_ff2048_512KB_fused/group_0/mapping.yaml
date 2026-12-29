@@ -1,0 +1,103 @@
+layers:
+- name: proj_k
+  core_allocation:
+  - - 0
+    - 1
+    - 2
+    - 3
+  inter_core_tiling:
+  - - dim: D1
+      split: 4
+- name: proj_q
+  core_allocation:
+  - - 0
+    - 1
+    - 2
+    - 3
+  inter_core_tiling:
+  - - dim: D1
+      split: 4
+- name: proj_v
+  core_allocation:
+  - - 0
+    - 1
+    - 2
+    - 3
+  inter_core_tiling:
+  - - dim: D1
+      split: 4
+- name: scores
+  core_allocation:
+  - - 0
+    - 1
+    - 2
+    - 3
+  inter_core_tiling:
+  - - dim: D1
+      split: 4
+- name: softmax_max
+  core_allocation:
+  - - 0
+    - 1
+    - 2
+    - 3
+  inter_core_tiling:
+  - - dim: D1
+      split: 4
+- name: softmax_exp
+  core_allocation:
+  - - 5
+  inter_core_tiling: []
+- name: softmax_sum
+  core_allocation:
+  - - 0
+    - 1
+    - 2
+    - 3
+  inter_core_tiling:
+  - - dim: D1
+      split: 4
+- name: softmax_div
+  core_allocation:
+  - - 5
+  inter_core_tiling: []
+- name: context
+  core_allocation:
+  - - 0
+    - 1
+    - 2
+    - 3
+  inter_core_tiling:
+  - - dim: D1
+      split: 4
+- name: out_proj
+  core_allocation:
+  - - 0
+    - 1
+    - 2
+    - 3
+  inter_core_tiling:
+  - - dim: D2
+      split: 4
+fused_groups:
+- name: Fused_Group_1
+  layers:
+  - proj_k
+  - proj_q
+  - proj_v
+  - scores
+  - softmax_max
+  - softmax_exp
+  - softmax_sum
+  - softmax_div
+  - context
+  - out_proj
+  intra_core_tiling:
+  - dim: proj_k.D3
+    tile: 32
+  - dim: proj_k.D4
+    tile: 128
+  - dim: proj_k.D1
+    tile: 1
+  - dim: proj_q.D2
+    tile: 16

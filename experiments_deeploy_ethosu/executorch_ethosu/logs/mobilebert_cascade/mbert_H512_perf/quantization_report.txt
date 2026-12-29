@@ -1,0 +1,22 @@
+
+----------------------------------------------------------------------------------------------------
+                                     FINAL QUANTIZATION REPORT                                      
+----------------------------------------------------------------------------------------------------
+PatternQuantizer using GlobalNodeFinder targeting all nodes
+Annotating with arm_quantizer.get_symmetric_quantization_config(per_channel=1, qat=0, dynamic=0, act_range=[-128, 127], weight_range=[-127, 127])
+Supported operators and patterns defined by None
+   Accepted nodes: 49
+   Rejected due to previous annotation: 0
+   Rejected nodes: 0
+
+----------------------------------------------------------------------------------------------------
+SharedQspecQuantizer using 
+Annotating with shared qparams for connected targeted nodes
+Supported operators and patterns defined by CUSTOM TARGETS: aten.clone.default, aten.lift_fresh_copy.default, aten.detach_.default, aten.alias.default, aten.alias_copy.default, aten.copy_.default, aten.detach_copy.default, aten.unfold_copy.default, aten.unbind.int, aten.minimum.default, aten.maximum.default, aten.min.dim, aten.max.dim, aten.amin.default, aten.amax.default, aten.permute.default, aten.permute_copy.default, aten.transpose.int, aten.swapaxes.default, aten.transpose_copy.int, aten.t_copy.default, aten.t.default, aten.repeat.default, aten.repeat_interleave.self_int, aten.expand_copy.default, aten.expand.default, aten.expand_as.default, aten.select.int, aten.select_copy.int, aten.slice.Tensor, aten.slice_copy.Tensor, aten.split.Tensor, aten.split_with_sizes.default, aten.split_copy.Tensor, aten.tile.default, aten.flip.default, aten.roll.default, aten.index_select.default, aten.index_put.default, aten.index_put_.default, aten.index_copy.default, aten.index_copy_.default, aten.contiguous.default, aten.as_strided_copy.default, aten.pixel_shuffle.default, aten.pixel_unshuffle.default, aten.cat.default, aten.concat.default, aten.concatenate.default, aten.stack.default, aten.dropout.default, aten.dropout_.default, aten.chunk.default, aten.index.Tensor, aten.gather.default, <built-in function getitem>, aten.squeeze.default, aten.squeeze_copy.default, aten.squeeze_copy.dim, aten.squeeze.dim, aten.squeeze.dims, aten.squeeze_.dim, aten.unsqueeze.default, aten.unsqueeze_copy.default, aten.reshape.default, aten.view.default, aten.view_as.default, aten.view_copy.default, aten._unsafe_view.default, aten.unflatten.int, aten.flatten.using_ints, aten.pad.default, aten.constant_pad_nd.default, aten.clamp.default, aten.clamp.Tensor, aten.clamp_min.default, aten.clamp_max.default, aten.clip.default, aten.hardtanh.default, aten.hardtanh_.default, aten.relu.default, aten.relu_.default, aten.eq.Scalar, aten.ne.Scalar, aten.ge.Scalar, aten.gt.Scalar, aten.le.Scalar, aten.lt.Scalar, aten.where.self, aten.where.default, while_loop, cond
+   Accepted nodes: 22
+   Rejected due to previous annotation: 0
+   Rejected nodes: 0
+
+----------------------------------------------------------------------------------------------------
+Non annotated nodes: 0
+----------------------------------------------------------------------------------------------------

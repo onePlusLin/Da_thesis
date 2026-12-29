@@ -1,0 +1,1455 @@
+-- Building for platform 'Siracusa'
+-- ============================= Project Configuration ============================
+-- [Deeploy]     platform               = Siracusa
+-- [Deeploy]     use_dma                = 1
+-- ================================================================================
+-- 
+-- ============================= Siracusa Configuration ============================
+-- [cMake  ]   ISA                    = rv32imf_xpulpv2
+-- [cMake  ]   Cluster Cores          = 8
+-- [cMake  ]   Fabric Controller      = 1
+-- [cMake  ]   Number of used cores   = 8
+-- ================================================================================
+-- 
+-- [PULP-NNX] Using the N-EUREKA accelerator.
+-- ============================= Simulation Configuration ============================
+-- [Simulator]   QuestaSim              = questa-2022.3
+-- [Simulator]   Verilator              = verilator-4.110
+-- [Simulator]   VCS                    = vcs-2020.12
+-- [Simulator]   banshee_simulation     = OFF
+-- [Simulator]   banshee_configuration  = 
+-- [Simulator]   gvsoc_simulation       = ON
+-- [Simulator]   banshee_stack_size     = 16777216
+-- [Simulator]   num_threads            = 1
+-- ================================================================================
+-- 
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /app/Deeploy/DeeployTest/TEST_SIRACUSA/build_master
+Consolidate compiler generated dependencies of target pulp-nnx
+[  1%] Built target pulp-nnx
+Consolidate compiler generated dependencies of target deeploybasic
+[  5%] Built target deeploybasic
+Scanning dependencies of target pulp-sdk
+Consolidate compiler generated dependencies of target pulp-sdk
+[  9%] Built target pulp-sdk
+Consolidate compiler generated dependencies of target pulp-nn-mixed
+[ 96%] Built target pulp-nn-mixed
+Consolidate compiler generated dependencies of target deeploypulp
+[100%] Built target deeploypulp
+[100%] Building C object DeeployTest/CMakeFiles/network.dir/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c.obj
+In file included from /app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:5:
+[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:98:61: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->cycles > 0 ? (float)stats->instr / stats->cycles : 0.0f);
+[0;1;32m                                                   ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:101:59: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->ld / stats->instr : 0.0f);
+[0;1;32m                                                 ~ ~~~~~~~^~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:101:47: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->ld / stats->instr : 0.0f);
+[0;1;32m                                     ~ ~~~~~~~^~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:103:59: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->st / stats->instr : 0.0f);
+[0;1;32m                                                 ~ ~~~~~~~^~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:103:47: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->st / stats->instr : 0.0f);
+[0;1;32m                                     ~ ~~~~~~~^~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:105:63: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->branch / stats->instr : 0.0f);
+[0;1;32m                                                     ~ ~~~~~~~^~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:105:47: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->branch / stats->instr : 0.0f);
+[0;1;32m                                     ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:107:70: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->branch > 0 ? 100.0f * stats->taken_branch / stats->branch
+[0;1;32m                                                            ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:107:48: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->branch > 0 ? 100.0f * stats->taken_branch / stats->branch
+[0;1;32m                                      ~ ~~~~~~~^~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:110:60: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->rvc / stats->instr : 0.0f);
+[0;1;32m                                                  ~ ~~~~~~~^~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:110:47: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->rvc / stats->instr : 0.0f);
+[0;1;32m                                     ~ ~~~~~~~^~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:118:60: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->ld > 0 ? 100.0f * stats->ld_ext / stats->ld : 0.0f);
+[0;1;32m                                                  ~ ~~~~~~~^~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:118:44: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->ld > 0 ? 100.0f * stats->ld_ext / stats->ld : 0.0f);
+[0;1;32m                                  ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:120:60: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->st > 0 ? 100.0f * stats->st_ext / stats->st : 0.0f);
+[0;1;32m                                                  ~ ~~~~~~~^~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:120:44: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->st > 0 ? 100.0f * stats->st_ext / stats->st : 0.0f);
+[0;1;32m                                  ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:122:66: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->ld_ext > 0 ? (float)stats->ld_ext_cyc / stats->ld_ext : 0.0f);
+[0;1;32m                                                        ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:124:66: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->st_ext > 0 ? (float)stats->st_ext_cyc / stats->st_ext : 0.0f);
+[0;1;32m                                                        ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:26387:49: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_3_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:26388:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_3_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:26390:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_3_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_3_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_3_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:26391:53: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_3_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_3_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_3_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:26399:23: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_3_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_3_chunk_stop; i++) {
+[0;1;32m                  ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:26395:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_3_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_3_data_out_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_3_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_3_data_out_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:26393:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_3_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_3_A_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_3_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_3_A_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:26394:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_3_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_3_B_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_3_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_3_B_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:26399:67: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_3_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_3_chunk_stop; i++) {
+[0;1;32m                                                                ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:26767:49: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_4_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:26768:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_4_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:26770:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_4_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_4_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_4_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:26771:53: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_4_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_4_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_4_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:26779:23: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_4_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_4_chunk_stop; i++) {
+[0;1;32m                  ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:26774:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_4_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_4_B_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_4_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_4_B_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:26773:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_4_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_4_A_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_4_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_4_A_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:26775:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_4_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_4_data_out_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_4_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_4_data_out_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:26779:67: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_4_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_4_chunk_stop; i++) {
+[0;1;32m                                                                ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:28694:49: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_5_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:28695:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_5_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:28697:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_5_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_5_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_5_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:28698:53: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_5_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_5_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_5_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:28710:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_5_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_5_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:28710:65: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_5_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_5_chunk_stop; i++) {
+[0;1;32m                                                              ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:29851:49: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_6_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:29852:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_6_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:29854:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_6_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_6_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_6_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:29855:53: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_6_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_6_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_6_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:29865:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_6_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_6_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:29865:65: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_6_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_6_chunk_stop; i++) {
+[0;1;32m                                                              ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:32349:62: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_0_Mul_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:32350:63: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_0_Mul_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:32353:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_0_Mul_chunk * __QL_OP_TREE_REPLACE_MULTIPLICATION_0_Mul_core_id, 256);
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:32355:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_0_Mul_chunk_start + __QL_OP_TREE_REPLACE_MULTIPLICATION_0_Mul_chunk, 256 + 1);
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:32358:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_0_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_0_Mul_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:32358:78: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_0_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_0_Mul_chunk_stop; i++) {
+[0;1;32m                                                                           ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:35220:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_14_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:35221:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_14_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:35223:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_14_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_14_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_14_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:35224:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_14_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_14_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_14_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:35232:23: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_14_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_14_chunk_stop; i++) {
+[0;1;32m                  ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:35227:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_14_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_14_B_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_14_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_14_B_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:35226:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_14_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_14_A_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_14_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_14_A_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:35228:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_14_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_14_data_out_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_14_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_14_data_out_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:35232:68: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_14_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_14_chunk_stop; i++) {
+[0;1;32m                                                                 ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:35607:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_15_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:35608:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_15_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:35610:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_15_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_15_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_15_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:35611:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_15_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_15_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_15_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:35619:23: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_15_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_15_chunk_stop; i++) {
+[0;1;32m                  ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:35613:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_15_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_15_A_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_15_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_15_A_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:35614:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_15_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_15_B_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_15_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_15_B_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:35615:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_15_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_15_data_out_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_15_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_15_data_out_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:35619:68: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_15_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_15_chunk_stop; i++) {
+[0;1;32m                                                                 ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:37543:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_16_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:37544:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_16_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:37546:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_16_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_16_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_16_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:37547:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_16_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_16_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_16_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:37559:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_16_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_16_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:37559:66: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_16_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_16_chunk_stop; i++) {
+[0;1;32m                                                               ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:38707:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_17_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:38708:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_17_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:38710:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_17_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_17_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_17_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:38711:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_17_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_17_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_17_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:38721:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_17_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_17_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:38721:66: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_17_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_17_chunk_stop; i++) {
+[0;1;32m                                                               ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:41251:62: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_1_Mul_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:41252:63: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_1_Mul_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:41255:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_1_Mul_chunk * __QL_OP_TREE_REPLACE_MULTIPLICATION_1_Mul_core_id, 256);
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:41257:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_1_Mul_chunk_start + __QL_OP_TREE_REPLACE_MULTIPLICATION_1_Mul_chunk, 256 + 1);
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:41260:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_1_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_1_Mul_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:41260:78: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_1_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_1_Mul_chunk_stop; i++) {
+[0;1;32m                                                                           ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:44123:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_25_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:44124:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_25_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:44126:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_25_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_25_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_25_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:44127:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_25_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_25_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_25_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:44135:23: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_25_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_25_chunk_stop; i++) {
+[0;1;32m                  ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:44131:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_25_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_25_data_out_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_25_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_25_data_out_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:44130:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_25_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_25_B_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_25_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_25_B_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:44129:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_25_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_25_A_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_25_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_25_A_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:44135:68: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_25_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_25_chunk_stop; i++) {
+[0;1;32m                                                                 ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:44520:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_26_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:44521:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_26_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:44523:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_26_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_26_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_26_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:44524:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_26_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_26_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_26_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:44532:23: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_26_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_26_chunk_stop; i++) {
+[0;1;32m                  ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:44526:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_26_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_26_A_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_26_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_26_A_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:44528:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_26_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_26_data_out_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_26_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_26_data_out_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:44527:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_26_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_26_B_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_26_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_26_B_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:44532:68: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_26_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_26_chunk_stop; i++) {
+[0;1;32m                                                                 ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:46456:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_27_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:46457:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_27_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:46459:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_27_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_27_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_27_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:46460:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_27_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_27_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_27_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:46472:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_27_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_27_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:46472:66: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_27_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_27_chunk_stop; i++) {
+[0;1;32m                                                               ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:47620:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_28_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:47621:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_28_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:47623:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_28_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_28_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_28_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:47624:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_28_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_28_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_28_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:47634:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_28_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_28_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:47634:66: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_28_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_28_chunk_stop; i++) {
+[0;1;32m                                                               ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:50155:62: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_2_Mul_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:50156:63: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_2_Mul_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:50159:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_2_Mul_chunk * __QL_OP_TREE_REPLACE_MULTIPLICATION_2_Mul_core_id, 256);
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:50161:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_2_Mul_chunk_start + __QL_OP_TREE_REPLACE_MULTIPLICATION_2_Mul_chunk, 256 + 1);
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:50164:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_2_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_2_Mul_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:50164:78: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_2_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_2_Mul_chunk_stop; i++) {
+[0;1;32m                                                                           ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:53027:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_36_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:53028:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_36_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:53030:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_36_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_36_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_36_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:53031:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_36_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_36_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_36_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:53039:23: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_36_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_36_chunk_stop; i++) {
+[0;1;32m                  ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:53033:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_36_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_36_A_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_36_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_36_A_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:53034:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_36_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_36_B_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_36_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_36_B_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:53035:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_36_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_36_data_out_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_36_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_36_data_out_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:53039:68: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_36_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_36_chunk_stop; i++) {
+[0;1;32m                                                                 ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:53414:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_37_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:53415:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_37_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:53417:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_37_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_37_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_37_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:53418:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_37_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_37_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_37_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:53426:23: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_37_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_37_chunk_stop; i++) {
+[0;1;32m                  ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:53421:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_37_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_37_B_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_37_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_37_B_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:53422:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_37_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_37_data_out_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_37_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_37_data_out_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:53420:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_37_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_37_A_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_37_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_37_A_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:53426:68: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_37_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_37_chunk_stop; i++) {
+[0;1;32m                                                                 ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:55350:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_38_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:55351:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_38_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:55353:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_38_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_38_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_38_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:55354:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_38_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_38_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_38_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:55366:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_38_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_38_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:55366:66: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_38_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_38_chunk_stop; i++) {
+[0;1;32m                                                               ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:56516:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_39_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:56517:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_39_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:56519:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_39_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_39_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_39_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:56520:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_39_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_39_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_39_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:56530:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_39_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_39_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:56530:66: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_39_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_39_chunk_stop; i++) {
+[0;1;32m                                                               ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:59053:62: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_3_Mul_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:59054:63: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_3_Mul_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:59057:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_3_Mul_chunk * __QL_OP_TREE_REPLACE_MULTIPLICATION_3_Mul_core_id, 256);
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:59059:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_3_Mul_chunk_start + __QL_OP_TREE_REPLACE_MULTIPLICATION_3_Mul_chunk, 256 + 1);
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:59062:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_3_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_3_Mul_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:59062:78: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_3_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_3_Mul_chunk_stop; i++) {
+[0;1;32m                                                                           ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:61932:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_47_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:61933:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_47_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:61935:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_47_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_47_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_47_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:61936:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_47_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_47_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_47_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:61944:23: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_47_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_47_chunk_stop; i++) {
+[0;1;32m                  ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:61939:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_47_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_47_B_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_47_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_47_B_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:61938:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_47_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_47_A_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_47_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_47_A_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:61940:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_47_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_47_data_out_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_47_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_47_data_out_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:61944:68: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_47_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_47_chunk_stop; i++) {
+[0;1;32m                                                                 ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:62319:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_48_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:62320:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_48_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:62322:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_48_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_48_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_48_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:62323:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_48_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_48_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_48_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:62331:23: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_48_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_48_chunk_stop; i++) {
+[0;1;32m                  ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:62327:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_48_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_48_data_out_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_48_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_48_data_out_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:62326:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_48_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_48_B_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_48_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_48_B_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:62325:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_48_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_48_A_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_48_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_48_A_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:62331:68: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_48_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_48_chunk_stop; i++) {
+[0;1;32m                                                                 ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:64262:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_49_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:64263:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_49_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:64265:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_49_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_49_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_49_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:64266:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_49_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_49_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_49_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:64278:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_49_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_49_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:64278:66: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_49_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_49_chunk_stop; i++) {
+[0;1;32m                                                               ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:65428:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_50_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:65429:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_50_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:65431:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_50_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_50_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_50_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:65432:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_50_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_50_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_50_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:65442:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_50_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_50_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:65442:66: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_50_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_50_chunk_stop; i++) {
+[0;1;32m                                                               ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:67964:62: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_4_Mul_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:67965:63: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_4_Mul_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:67968:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_4_Mul_chunk * __QL_OP_TREE_REPLACE_MULTIPLICATION_4_Mul_core_id, 256);
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:67970:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_4_Mul_chunk_start + __QL_OP_TREE_REPLACE_MULTIPLICATION_4_Mul_chunk, 256 + 1);
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:67973:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_4_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_4_Mul_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:67973:78: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_4_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_4_Mul_chunk_stop; i++) {
+[0;1;32m                                                                           ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:70844:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_58_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:70845:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_58_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:70847:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_58_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_58_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_58_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:70848:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_58_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_58_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_58_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:70856:23: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_58_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_58_chunk_stop; i++) {
+[0;1;32m                  ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:70852:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_58_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_58_data_out_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_58_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_58_data_out_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:70851:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_58_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_58_B_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_58_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_58_B_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:70850:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_58_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_58_A_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_58_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_58_A_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:70856:68: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_58_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_58_chunk_stop; i++) {
+[0;1;32m                                                                 ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:71231:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_59_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:71232:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_59_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:71234:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_59_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_59_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_59_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:71235:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_59_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_59_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_59_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:71243:23: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_59_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_59_chunk_stop; i++) {
+[0;1;32m                  ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:71238:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_59_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_59_B_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_59_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_59_B_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:71237:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_59_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_59_A_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_59_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_59_A_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:71239:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_59_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_59_data_out_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_59_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_59_data_out_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:71243:68: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_59_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_59_chunk_stop; i++) {
+[0;1;32m                                                                 ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:73174:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_60_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:73175:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_60_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:73177:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_60_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_60_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_60_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:73178:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_60_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_60_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_60_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:73190:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_60_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_60_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:73190:66: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_60_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_60_chunk_stop; i++) {
+[0;1;32m                                                               ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:74340:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_61_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:74341:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_61_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:74343:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_61_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_61_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_61_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:74344:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_61_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_61_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_61_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:74354:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_61_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_61_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:74354:66: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_61_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_61_chunk_stop; i++) {
+[0;1;32m                                                               ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:76879:62: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_5_Mul_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:76880:63: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_5_Mul_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:76883:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_5_Mul_chunk * __QL_OP_TREE_REPLACE_MULTIPLICATION_5_Mul_core_id, 256);
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:76885:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_5_Mul_chunk_start + __QL_OP_TREE_REPLACE_MULTIPLICATION_5_Mul_chunk, 256 + 1);
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:76888:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_5_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_5_Mul_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:76888:78: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_5_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_5_Mul_chunk_stop; i++) {
+[0;1;32m                                                                           ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:79767:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_69_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:79768:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_69_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:79770:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_69_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_69_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_69_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:79771:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_69_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_69_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_69_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:79779:23: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_69_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_69_chunk_stop; i++) {
+[0;1;32m                  ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:79775:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_69_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_69_data_out_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_69_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_69_data_out_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:79774:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_69_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_69_B_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_69_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_69_B_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:79773:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_69_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_69_A_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_69_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_69_A_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:79779:68: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_69_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_69_chunk_stop; i++) {
+[0;1;32m                                                                 ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:80154:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_70_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:80155:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_70_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:80157:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_70_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_70_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_70_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:80158:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_70_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_70_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_70_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:80166:23: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_70_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_70_chunk_stop; i++) {
+[0;1;32m                  ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:80161:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_70_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_70_B_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_70_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_70_B_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:80160:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_70_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_70_A_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_70_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_70_A_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:80162:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_70_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_70_data_out_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_70_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_70_data_out_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:80166:68: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_70_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_70_chunk_stop; i++) {
+[0;1;32m                                                                 ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:82097:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_71_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:82098:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_71_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:82100:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_71_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_71_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_71_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:82101:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_71_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_71_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_71_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:82113:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_71_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_71_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:82113:66: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_71_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_71_chunk_stop; i++) {
+[0;1;32m                                                               ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:83263:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_72_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:83264:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_72_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:83266:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_72_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_72_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_72_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:83267:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_72_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_72_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_72_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:83277:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_72_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_72_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:83277:66: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_72_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_72_chunk_stop; i++) {
+[0;1;32m                                                               ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:85800:62: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_6_Mul_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:85801:63: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_6_Mul_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:85804:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_6_Mul_chunk * __QL_OP_TREE_REPLACE_MULTIPLICATION_6_Mul_core_id, 256);
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:85806:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_6_Mul_chunk_start + __QL_OP_TREE_REPLACE_MULTIPLICATION_6_Mul_chunk, 256 + 1);
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:85809:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_6_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_6_Mul_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:85809:78: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_6_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_6_Mul_chunk_stop; i++) {
+[0;1;32m                                                                           ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:88686:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_80_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:88687:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_80_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:88689:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_80_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_80_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_80_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:88690:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_80_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_80_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_80_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:88698:23: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_80_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_80_chunk_stop; i++) {
+[0;1;32m                  ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:88694:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_80_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_80_data_out_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_80_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_80_data_out_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:88693:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_80_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_80_B_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_80_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_80_B_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:88692:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_80_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_80_A_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_80_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_80_A_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:88698:68: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_80_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_80_chunk_stop; i++) {
+[0;1;32m                                                                 ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:89073:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_81_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:89074:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_81_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:89076:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_81_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_81_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_81_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:89077:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_81_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_81_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_81_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:89085:23: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_81_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_81_chunk_stop; i++) {
+[0;1;32m                  ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:89079:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_81_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_81_A_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_81_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_81_A_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:89081:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_81_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_81_data_out_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_81_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_81_data_out_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:89080:11: [0m[0;1;35mwarning: [0m[1munused variable 'ref__MERGE_GEMM_MATMUL_RQ_PASS_81_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_81_B_ref' [-Wunused-variable][0m
+  int8_t *ref__MERGE_GEMM_MATMUL_RQ_PASS_81_DeeployNetwork_TILING_CODEGEN_L1__MERGE_GEMM_MATMUL_RQ_PASS_81_B_ref;
+[0;1;32m          ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:89085:68: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+    for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_81_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_81_chunk_stop; i++) {
+[0;1;32m                                                                 ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:91026:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_82_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:91027:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_82_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:91029:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_82_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_82_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_82_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:91030:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_82_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_82_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_82_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:91042:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_82_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_82_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:91042:66: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_82_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_82_chunk_stop; i++) {
+[0;1;32m                                                               ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:92192:50: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_83_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:92193:51: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t _MERGE_GEMM_MATMUL_RQ_PASS_83_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:92195:55: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_83_chunk_start = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_83_chunk * _MERGE_GEMM_MATMUL_RQ_PASS_83_core_id, 16);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:92196:54: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+  int16_t _MERGE_GEMM_MATMUL_RQ_PASS_83_chunk_stop = MIN(_MERGE_GEMM_MATMUL_RQ_PASS_83_chunk_start + _MERGE_GEMM_MATMUL_RQ_PASS_83_chunk, 16 + 1);
+[0;1;32m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:92206:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_83_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_83_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:92206:66: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = _MERGE_GEMM_MATMUL_RQ_PASS_83_chunk_start; i < _MERGE_GEMM_MATMUL_RQ_PASS_83_chunk_stop; i++) {
+[0;1;32m                                                               ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:94721:62: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_7_Mul_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:94722:63: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_7_Mul_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:94725:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_7_Mul_chunk * __QL_OP_TREE_REPLACE_MULTIPLICATION_7_Mul_core_id, 256);
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:94727:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_7_Mul_chunk_start + __QL_OP_TREE_REPLACE_MULTIPLICATION_7_Mul_chunk, 256 + 1);
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:94730:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_7_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_7_Mul_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:94730:78: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_7_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_7_Mul_chunk_stop; i++) {
+[0;1;32m                                                                           ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:96435:9: [0m[0;1;35mwarning: [0m[1munused variable 'DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_0_iSoftmax_lastDimBuffer' [-Wunused-variable][0m
+  void *DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_0_iSoftmax_lastDimBuffer;
+[0;1;32m        ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:96436:9: [0m[0;1;35mwarning: [0m[1munused variable 'DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_1_iSoftmax_lastDimBuffer' [-Wunused-variable][0m
+  void *DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_1_iSoftmax_lastDimBuffer;
+[0;1;32m        ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:96439:9: [0m[0;1;35mwarning: [0m[1munused variable 'DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_4_iSoftmax_lastDimBuffer' [-Wunused-variable][0m
+  void *DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_4_iSoftmax_lastDimBuffer;
+[0;1;32m        ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:96438:9: [0m[0;1;35mwarning: [0m[1munused variable 'DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_3_iSoftmax_lastDimBuffer' [-Wunused-variable][0m
+  void *DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_3_iSoftmax_lastDimBuffer;
+[0;1;32m        ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:96437:9: [0m[0;1;35mwarning: [0m[1munused variable 'DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_2_iSoftmax_lastDimBuffer' [-Wunused-variable][0m
+  void *DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_2_iSoftmax_lastDimBuffer;
+[0;1;32m        ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:96442:9: [0m[0;1;35mwarning: [0m[1munused variable 'DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_7_iSoftmax_lastDimBuffer' [-Wunused-variable][0m
+  void *DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_7_iSoftmax_lastDimBuffer;
+[0;1;32m        ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:96441:9: [0m[0;1;35mwarning: [0m[1munused variable 'DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_6_iSoftmax_lastDimBuffer' [-Wunused-variable][0m
+  void *DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_6_iSoftmax_lastDimBuffer;
+[0;1;32m        ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.c:96440:9: [0m[0;1;35mwarning: [0m[1munused variable 'DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_5_iSoftmax_lastDimBuffer' [-Wunused-variable][0m
+  void *DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_5_iSoftmax_lastDimBuffer;
+[0;1;32m        ^
+[0m313 warnings generated.
+[100%] Built target network
+[100%] Building C object DeeployTest/Platforms/Siracusa/CMakeFiles/microLlama16.dir/src/CycleCounter.c.obj
+[100%] Building C object DeeployTest/Platforms/Siracusa/CMakeFiles/microLlama16.dir/src/deeploytest.c.obj
+In file included from /app/Deeploy/DeeployTest/Platforms/Siracusa/src/deeploytest.c:8:
+In file included from /app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16/Network.h:8:
+[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:98:61: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->cycles > 0 ? (float)stats->instr / stats->cycles : 0.0f);
+[0;1;32m                                                   ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:101:59: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->ld / stats->instr : 0.0f);
+[0;1;32m                                                 ~ ~~~~~~~^~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:101:47: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->ld / stats->instr : 0.0f);
+[0;1;32m                                     ~ ~~~~~~~^~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:103:59: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->st / stats->instr : 0.0f);
+[0;1;32m                                                 ~ ~~~~~~~^~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:103:47: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->st / stats->instr : 0.0f);
+[0;1;32m                                     ~ ~~~~~~~^~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:105:63: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->branch / stats->instr : 0.0f);
+[0;1;32m                                                     ~ ~~~~~~~^~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:105:47: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->branch / stats->instr : 0.0f);
+[0;1;32m                                     ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:107:70: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->branch > 0 ? 100.0f * stats->taken_branch / stats->branch
+[0;1;32m                                                            ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:107:48: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->branch > 0 ? 100.0f * stats->taken_branch / stats->branch
+[0;1;32m                                      ~ ~~~~~~~^~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:110:60: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->rvc / stats->instr : 0.0f);
+[0;1;32m                                                  ~ ~~~~~~~^~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:110:47: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->rvc / stats->instr : 0.0f);
+[0;1;32m                                     ~ ~~~~~~~^~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:118:60: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->ld > 0 ? 100.0f * stats->ld_ext / stats->ld : 0.0f);
+[0;1;32m                                                  ~ ~~~~~~~^~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:118:44: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->ld > 0 ? 100.0f * stats->ld_ext / stats->ld : 0.0f);
+[0;1;32m                                  ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:120:60: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->st > 0 ? 100.0f * stats->st_ext / stats->st : 0.0f);
+[0;1;32m                                                  ~ ~~~~~~~^~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:120:44: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->st > 0 ? 100.0f * stats->st_ext / stats->st : 0.0f);
+[0;1;32m                                  ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:122:66: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->ld_ext > 0 ? (float)stats->ld_ext_cyc / stats->ld_ext : 0.0f);
+[0;1;32m                                                        ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:124:66: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->st_ext > 0 ? (float)stats->st_ext_cyc / stats->st_ext : 0.0f);
+[0;1;32m                                                        ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/DeeployTest/Platforms/Siracusa/src/deeploytest.c:44:46: [0m[0;1;35mwarning: [0m[1mimplicit declaration of function 'isnan' is invalid in C99 [-Wimplicit-function-declaration][0m
+      if ((diff < -1e-4) || (diff > 1e-4) || isnan(diff)) {
+[0;1;32m                                             ^
+[0m18 warnings generated.
+[100%] Linking C executable ../../../bin/microLlama16
+clang-15: [0;1;35mwarning: [0m[1margument unused during compilation: '-nostartfiles' [-Wunused-command-line-argument][0m
+/app/install/llvm/bin/llvm-objdump: warning: '/app/Deeploy/DeeployTest/TEST_SIRACUSA/build_master/bin/microLlama16': failed to find source /app/toolchain/picolibc/build-rv32imf/../newlib/libc/string/memchr.c
+[100%] Built target microLlama16
+
+[1m[96m═══════════════════════════════════════════════════════════════[0m
+[1m[96m                    Deeploy Test Configuration                 [0m
+[1m[96m═══════════════════════════════════════════════════════════════[0m
+
+[1mTest Configuration:[0m
+  Test Name           : microLlama16
+  Test Directory      : /app/Deeploy/DeeployTest/Tests/Models/microLlama/INT8/microLlama16
+  Generation Directory: /app/Deeploy/DeeployTest/TEST_SIRACUSA/Tests/Models/microLlama/INT8/microLlama16
+  Build Directory     : /app/Deeploy/DeeployTest/TEST_SIRACUSA/build_master
+
+[1mPlatform Configuration:[0m
+  Platform            : Siracusa
+  Simulator           : gvsoc
+  Tiling Enabled      : Yes
+
+[1mBuild Configuration:[0m
+  Toolchain           : LLVM
+  Toolchain Directory : /app/install/llvm
+  CMake Arguments     : -DNUM_CORES=8
+
+[1mRuntime Configuration:[0m
+  Verbosity Level     : 0
+  Debug Mode          : Disabled
+  Generation Arguments: --defaultMemLevel=L2 --doublebuffer --l1=60000 --memAllocStrategy=MiniMalloc --searchStrategy=random-max
+
+[1m[96m═══════════════════════════════════════════════════════════════[0m
+
+[  1%] Built target pulp-nnx
+[  5%] Built target deeploybasic
+[  9%] Built target pulp-sdk
+[ 96%] Built target pulp-nn-mixed
+[100%] Built target deeploypulp
+Consolidate compiler generated dependencies of target network
+[100%] Built target network
+Consolidate compiler generated dependencies of target microLlama16
+[100%] Built target microLlama16
+[100%] POST_BUILD
+Error copying file (if different) from "/app/Deeploy/DeeployTest/TEST_SIRACUSA/build_master/*.bin" to "/app/Deeploy/DeeployTest/TEST_SIRACUSA/build_master/gvsoc_workdir/".
+HELLO WORLD:
+Intializing
+Initialized
+Input copied
+Output:
+Runtime: 604543 cycles
+Errors: 0 out of 17472
+[100%] Built target gvsoc_microLlama16
+
+[92m✓ Test microLlama16 PASSED - No errors found[0m
+[92m  Runtime: 604543 cycles[0m

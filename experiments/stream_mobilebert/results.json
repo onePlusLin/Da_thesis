@@ -1,0 +1,125 @@
+[
+  {
+    "name": "mobilebert_attn_s128_d128",
+    "fused": {
+      "total_cycles": 37879.0,
+      "dispatch_cycles": 0.0,
+      "group_cycles": [
+        37879.0
+      ],
+      "num_groups": 1,
+      "ctx_keys": [],
+      "total_energy": null,
+      "offchip_bits": null,
+      "last_sol_attrs": {
+        "latency_total": 37879.0,
+        "energy_total": null
+      }
+    },
+    "layer_by_layer": {
+      "total_cycles": 139404.0,
+      "dispatch_cycles": 0.0,
+      "group_cycles": [
+        12487.0,
+        12487.0,
+        12487.0,
+        26755.0,
+        35246.0,
+        25281.0,
+        14661.0
+      ],
+      "num_groups": 7,
+      "ctx_keys": [],
+      "total_energy": null,
+      "offchip_bits": null,
+      "last_sol_attrs": {
+        "latency_total": 14661.0,
+        "energy_total": null
+      }
+    }
+  },
+  {
+    "name": "mobilebert_full_s128_d128_ff512",
+    "fused": {
+      "total_cycles": 77649.0,
+      "dispatch_cycles": 0.0,
+      "group_cycles": [
+        77649.0
+      ],
+      "num_groups": 1,
+      "ctx_keys": [],
+      "total_energy": null,
+      "offchip_bits": null,
+      "last_sol_attrs": {
+        "latency_total": 77649.0,
+        "energy_total": null
+      }
+    },
+    "layer_by_layer": {
+      "total_cycles": 250648.0,
+      "dispatch_cycles": 0.0,
+      "group_cycles": [
+        12487.0,
+        12487.0,
+        12487.0,
+        26755.0,
+        35246.0,
+        25281.0,
+        14661.0,
+        39493.0,
+        33024.0,
+        38727.0
+      ],
+      "num_groups": 10,
+      "ctx_keys": [],
+      "total_energy": null,
+      "offchip_bits": null,
+      "last_sol_attrs": {
+        "latency_total": 38727.0,
+        "energy_total": null
+      }
+    }
+  },
+  {
+    "name": "mobilebert_large_s128_d512_ff2048",
+    "fused": {
+      "total_cycles": 857480.0,
+      "dispatch_cycles": 0.0,
+      "group_cycles": [
+        857480.0
+      ],
+      "num_groups": 1,
+      "ctx_keys": [],
+      "total_energy": null,
+      "offchip_bits": null,
+      "last_sol_attrs": {
+        "latency_total": 857480.0,
+        "energy_total": null
+      }
+    },
+    "layer_by_layer": {
+      "total_cycles": 1458857.0,
+      "dispatch_cycles": 0.0,
+      "group_cycles": [
+        100446.0,
+        100446.0,
+        100446.0,
+        74317.0,
+        68014.0,
+        68173.0,
+        102477.0,
+        360573.0,
+        131584.0,
+        352381.0
+      ],
+      "num_groups": 10,
+      "ctx_keys": [],
+      "total_energy": null,
+      "offchip_bits": null,
+      "last_sol_attrs": {
+        "latency_total": 352381.0,
+        "energy_total": null
+      }
+    }
+  }
+]

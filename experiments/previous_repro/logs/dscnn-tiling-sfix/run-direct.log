@@ -1,0 +1,59 @@
+Hi, there. I'm Carfield 🐱
+
+Starting DMA transfer...
+Transfer complete.
+Starting DMA transfer...
+Transfer complete.
+Starting PULP cluster...
+Starting DMA transfer...
+Transfer complete.
+Starting DMA transfer...
+Transfer complete.
+Starting SPATZ cluster...
+SPATZ started...
+[model GRAPH] Graph execution finished. Node stats:
+   [0] (model_node_2) - Start: 10240 - End: 10610 - Interval: 0.370000 - Dev: 0
+   [1] (model_node_3) - Start: 10654 - End: 44808 - Interval: 34.154002 - Dev: 1
+   [2] (model_node_4) - Start: 44912 - End: 54437 - Interval: 9.525000 - Dev: 0
+   [3] (model_node_5) - Start: 54490 - End: 82777 - Interval: 28.287001 - Dev: 1
+   [4] (model_node_6) - Start: 82875 - End: 92430 - Interval: 9.555000 - Dev: 0
+   [5] (model_node_7) - Start: 95771 - End: 98650 - Interval: 2.879000 - Dev: 0
+   [6] (model_node_8) - Start: 98702 - End: 113984 - Interval: 15.282001 - Dev: 1
+   [7] (model_node_9) - Start: 92527 - End: 95649 - Interval: 3.122000 - Dev: 0
+   [8] (model_node_10) - Start: 95707 - End: 110461 - Interval: 14.754001 - Dev: 2
+   [9] (model_node_11) - Start: 114074 - End: 119679 - Interval: 5.605000 - Dev: 0
+   [10] (model_node_12) - Start: 119769 - End: 129407 - Interval: 9.638000 - Dev: 0
+   [11] (model_node_13) - Start: 129460 - End: 157703 - Interval: 28.243001 - Dev: 1
+   [12] (model_node_14) - Start: 157792 - End: 167370 - Interval: 9.578000 - Dev: 0
+   [13] (model_node_15) - Start: 170687 - End: 173564 - Interval: 2.877000 - Dev: 0
+   [14] (model_node_16) - Start: 173612 - End: 188872 - Interval: 15.260001 - Dev: 1
+   [15] (model_node_17) - Start: 167462 - End: 170579 - Interval: 3.117000 - Dev: 0
+   [16] (model_node_18) - Start: 170634 - End: 185348 - Interval: 14.714001 - Dev: 2
+   [17] (model_node_19) - Start: 188949 - End: 194551 - Interval: 5.602000 - Dev: 0
+   [18] (model_node_20) - Start: 194632 - End: 204216 - Interval: 9.584000 - Dev: 0
+   [19] (model_node_21) - Start: 204268 - End: 232481 - Interval: 28.213001 - Dev: 1
+   [20] (model_node_22) - Start: 232562 - End: 242146 - Interval: 9.584000 - Dev: 0
+   [21] (model_node_23) - Start: 242224 - End: 245345 - Interval: 3.121000 - Dev: 0
+   [22] (model_node_24) - Start: 245397 - End: 262026 - Interval: 16.629001 - Dev: 1
+   [23] (model_node_25) - Start: 245445 - End: 248324 - Interval: 2.879000 - Dev: 0
+   [24] (model_node_26) - Start: 248374 - End: 261879 - Interval: 13.505001 - Dev: 2
+   [25] (model_node_27) - Start: 262102 - End: 267704 - Interval: 5.602000 - Dev: 0
+   [26] (model_node_28) - Start: 267779 - End: 277523 - Interval: 9.744000 - Dev: 0
+   [27] (model_node_29) - Start: 277577 - End: 305783 - Interval: 28.206001 - Dev: 1
+   [28] (model_node_30) - Start: 305858 - End: 315510 - Interval: 9.652000 - Dev: 0
+   [29] (model_node_31) - Start: 315579 - End: 318697 - Interval: 3.118000 - Dev: 0
+   [30] (model_node_32) - Start: 318748 - End: 335338 - Interval: 16.590001 - Dev: 1
+   [31] (model_node_33) - Start: 318790 - End: 321668 - Interval: 2.878000 - Dev: 0
+   [32] (model_node_34) - Start: 321717 - End: 335143 - Interval: 13.426001 - Dev: 2
+   [33] (model_node_35) - Start: 335405 - End: 341008 - Interval: 5.603000 - Dev: 0
+   [34] (model_node_36) - Start: 341072 - End: 350815 - Interval: 9.743000 - Dev: 0
+   [35] (model_node_37) - Start: 350877 - End: 359015 - Interval: 8.138000 - Dev: 0
+   [36] (model_node_38) - Start: 359074 - End: 359122 - Interval: 0.048000 - Dev: 0
+   [37] (model_node_40) - Start: 359171 - End: 359605 - Interval: 0.434000 - Dev: 1
+   [38] (model_node_41) - Start: 359194 - End: 359543 - Interval: 0.349000 - Dev: 2
+   [39] (model_node_42) - Start: 359668 - End: 359678 - Interval: 0.010000 - Dev: 0
+   [40] (model_node_43) - Start: 359735 - End: 359836 - Interval: 0.101000 - Dev: 0
+[MATCH OUTPUT] Values:  0.000000, 0.000000, 0.000000, 0.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 
+[MATCH OUTPUT] Label predicted 8 with value 1.000000
+
+Bye.

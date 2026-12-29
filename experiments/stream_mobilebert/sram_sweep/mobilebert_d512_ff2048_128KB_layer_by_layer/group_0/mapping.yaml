@@ -1,0 +1,21 @@
+layers:
+- name: proj_k
+  core_allocation:
+  - - 0
+    - 1
+    - 2
+    - 3
+  inter_core_tiling:
+  - - dim: D3
+      split: 4
+fused_groups:
+- name: Fused_Group_1
+  layers:
+  - proj_k
+  intra_core_tiling:
+  - dim: proj_k.D3
+    tile: 8
+  - dim: proj_k.D2
+    tile: 32
+  - dim: proj_k.D1
+    tile: 2

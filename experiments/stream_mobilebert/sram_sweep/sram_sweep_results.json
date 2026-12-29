@@ -1,0 +1,182 @@
+[
+  {
+    "model": "mobilebert_d128_ff512",
+    "sram_per_core_kb": 256,
+    "total_sram_kb": 1024,
+    "fused": {
+      "status": "OK",
+      "total_cycles": 77649.0,
+      "num_groups": 1,
+      "group_cycles": [
+        77649.0
+      ]
+    },
+    "layer_by_layer": {
+      "status": "OK",
+      "total_cycles": 250648.0,
+      "num_groups": 10,
+      "group_cycles": [
+        12487.0,
+        12487.0,
+        12487.0,
+        26755.0,
+        35246.0,
+        25281.0,
+        14661.0,
+        39493.0,
+        33024.0,
+        38727.0
+      ]
+    }
+  },
+  {
+    "model": "mobilebert_d128_ff512",
+    "sram_per_core_kb": 128,
+    "total_sram_kb": 512,
+    "fused": {
+      "status": "OK",
+      "total_cycles": 242806.0,
+      "num_groups": 2,
+      "group_cycles": [
+        204079.0,
+        38727.0
+      ]
+    },
+    "layer_by_layer": {
+      "status": "OK",
+      "total_cycles": 250648.0,
+      "num_groups": 10,
+      "group_cycles": [
+        12487.0,
+        12487.0,
+        12487.0,
+        26755.0,
+        35246.0,
+        25281.0,
+        14661.0,
+        39493.0,
+        33024.0,
+        38727.0
+      ]
+    }
+  },
+  {
+    "model": "mobilebert_d128_ff512",
+    "sram_per_core_kb": 64,
+    "total_sram_kb": 256,
+    "fused": {
+      "status": "OK",
+      "total_cycles": 280192.0,
+      "num_groups": 2,
+      "group_cycles": [
+        82724.0,
+        197468.0
+      ]
+    },
+    "layer_by_layer": {
+      "status": "OK",
+      "total_cycles": 300960.0,
+      "num_groups": 10,
+      "group_cycles": [
+        12487.0,
+        12487.0,
+        12487.0,
+        26755.0,
+        35246.0,
+        25281.0,
+        14661.0,
+        41549.0,
+        33024.0,
+        86983.0
+      ]
+    }
+  },
+  {
+    "model": "mobilebert_d512_ff2048",
+    "sram_per_core_kb": 512,
+    "total_sram_kb": 2048,
+    "fused": {
+      "status": "OK",
+      "total_cycles": 1366106.0,
+      "num_groups": 2,
+      "group_cycles": [
+        794045.0,
+        572061.0
+      ]
+    },
+    "layer_by_layer": {
+      "status": "OK",
+      "total_cycles": 1460905.0,
+      "num_groups": 10,
+      "group_cycles": [
+        100446.0,
+        100446.0,
+        100446.0,
+        74317.0,
+        68014.0,
+        68173.0,
+        102477.0,
+        360573.0,
+        131584.0,
+        354429.0
+      ]
+    }
+  },
+  {
+    "model": "mobilebert_d512_ff2048",
+    "sram_per_core_kb": 256,
+    "total_sram_kb": 1024,
+    "fused": {
+      "status": "OK",
+      "total_cycles": 2554908.0,
+      "num_groups": 2,
+      "group_cycles": [
+        1463867.0,
+        1091041.0
+      ]
+    },
+    "layer_by_layer": {
+      "status": "OK",
+      "total_cycles": 1503993.0,
+      "num_groups": 10,
+      "group_cycles": [
+        102526.0,
+        102526.0,
+        102526.0,
+        74317.0,
+        68014.0,
+        68173.0,
+        116861.0,
+        356445.0,
+        131584.0,
+        381021.0
+      ]
+    }
+  },
+  {
+    "model": "mobilebert_d512_ff2048",
+    "sram_per_core_kb": 128,
+    "total_sram_kb": 512,
+    "fused": {
+      "status": "FAILED",
+      "error": "Infeasible mapping (INFEASIBLE); no single core or memory limit is over its recorded budget, so the conflict is structural (e.g. transfer routing). The ORTOOLS_GSCIP backend cannot compute an IIS -- r"
+    },
+    "layer_by_layer": {
+      "status": "OK",
+      "total_cycles": 2655994.0,
+      "num_groups": 10,
+      "group_cycles": [
+        148094.0,
+        148094.0,
+        148094.0,
+        74317.0,
+        68014.0,
+        68173.0,
+        148061.0,
+        590429.0,
+        131584.0,
+        1131134.0
+      ]
+    }
+  }
+]

@@ -1,0 +1,139 @@
+nodes:
+- node: proj_k
+  cores:
+  - core_id: 0
+    core_type: zigzag.compute
+    latency_cycles: 69
+    ideal_cycles: 32
+    ideal_temporal_cycles: 64
+    energy_pj: 14747.136
+    metadata:
+      backend: zigzag
+      drain_cycles: 46
+      cost_backend: '(''zigzag'', {''mapping_objective'': ''latency'', ''spatial_mapping_search'':
+        ''shortlist''})'
+  - core_id: 1
+    core_type: zigzag.compute
+    latency_cycles: 69
+    ideal_cycles: 32
+    ideal_temporal_cycles: 64
+    energy_pj: 14747.136
+    metadata:
+      backend: zigzag
+      drain_cycles: 46
+      cost_backend: '(''zigzag'', {''mapping_objective'': ''latency'', ''spatial_mapping_search'':
+        ''shortlist''})'
+  - core_id: 2
+    core_type: zigzag.compute
+    latency_cycles: 69
+    ideal_cycles: 32
+    ideal_temporal_cycles: 64
+    energy_pj: 14747.136
+    metadata:
+      backend: zigzag
+      drain_cycles: 46
+      cost_backend: '(''zigzag'', {''mapping_objective'': ''latency'', ''spatial_mapping_search'':
+        ''shortlist''})'
+  - core_id: 3
+    core_type: zigzag.compute
+    latency_cycles: 69
+    ideal_cycles: 32
+    ideal_temporal_cycles: 64
+    energy_pj: 14747.136
+    metadata:
+      backend: zigzag
+      drain_cycles: 46
+      cost_backend: '(''zigzag'', {''mapping_objective'': ''latency'', ''spatial_mapping_search'':
+        ''shortlist''})'
+- node: proj_q
+  cores:
+  - core_id: 0
+    core_type: zigzag.compute
+    latency_cycles: 273
+    ideal_cycles: 128
+    ideal_temporal_cycles: 256
+    energy_pj: 58988.544
+    metadata:
+      backend: zigzag
+      drain_cycles: 46
+      cost_backend: '(''zigzag'', {''mapping_objective'': ''latency'', ''spatial_mapping_search'':
+        ''shortlist''})'
+  - core_id: 1
+    core_type: zigzag.compute
+    latency_cycles: 273
+    ideal_cycles: 128
+    ideal_temporal_cycles: 256
+    energy_pj: 58988.544
+    metadata:
+      backend: zigzag
+      drain_cycles: 46
+      cost_backend: '(''zigzag'', {''mapping_objective'': ''latency'', ''spatial_mapping_search'':
+        ''shortlist''})'
+  - core_id: 2
+    core_type: zigzag.compute
+    latency_cycles: 273
+    ideal_cycles: 128
+    ideal_temporal_cycles: 256
+    energy_pj: 58988.544
+    metadata:
+      backend: zigzag
+      drain_cycles: 46
+      cost_backend: '(''zigzag'', {''mapping_objective'': ''latency'', ''spatial_mapping_search'':
+        ''shortlist''})'
+  - core_id: 3
+    core_type: zigzag.compute
+    latency_cycles: 273
+    ideal_cycles: 128
+    ideal_temporal_cycles: 256
+    energy_pj: 58988.544
+    metadata:
+      backend: zigzag
+      drain_cycles: 46
+      cost_backend: '(''zigzag'', {''mapping_objective'': ''latency'', ''spatial_mapping_search'':
+        ''shortlist''})'
+- node: proj_v
+  cores:
+  - core_id: 0
+    core_type: zigzag.compute
+    latency_cycles: 273
+    ideal_cycles: 128
+    ideal_temporal_cycles: 256
+    energy_pj: 58988.544
+    metadata:
+      backend: zigzag
+      drain_cycles: 46
+      cost_backend: '(''zigzag'', {''mapping_objective'': ''latency'', ''spatial_mapping_search'':
+        ''shortlist''})'
+  - core_id: 1
+    core_type: zigzag.compute
+    latency_cycles: 273
+    ideal_cycles: 128
+    ideal_temporal_cycles: 256
+    energy_pj: 58988.544
+    metadata:
+      backend: zigzag
+      drain_cycles: 46
+      cost_backend: '(''zigzag'', {''mapping_objective'': ''latency'', ''spatial_mapping_search'':
+        ''shortlist''})'
+  - core_id: 2
+    core_type: zigzag.compute
+    latency_cycles: 273
+    ideal_cycles: 128
+    ideal_temporal_cycles: 256
+    energy_pj: 58988.544
+    metadata:
+      backend: zigzag
+      drain_cycles: 46
+      cost_backend: '(''zigzag'', {''mapping_objective'': ''latency'', ''spatial_mapping_search'':
+        ''shortlist''})'
+  - core_id: 3
+    core_type: zigzag.compute
+    latency_cycles: 273
+    ideal_cycles: 128
+    ideal_temporal_cycles: 256
+    energy_pj: 58988.544
+    metadata:
+      backend: zigzag
+      drain_cycles: 46
+      cost_backend: '(''zigzag'', {''mapping_objective'': ''latency'', ''spatial_mapping_search'':
+        ''shortlist''})'

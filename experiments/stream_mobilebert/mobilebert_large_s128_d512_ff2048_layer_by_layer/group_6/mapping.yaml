@@ -1,0 +1,19 @@
+layers:
+- name: out_proj
+  core_allocation:
+  - - 0
+    - 1
+    - 2
+    - 3
+  inter_core_tiling:
+  - - dim: D2
+      split: 4
+fused_groups:
+- name: Fused_Group_1
+  layers:
+  - out_proj
+  intra_core_tiling:
+  - dim: out_proj.D2
+    tile: 32
+  - dim: out_proj.D4
+    tile: 32

@@ -1,0 +1,953 @@
+W1225 10:53:41.310000 84 torch/utils/_pytree.py:646] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1225 10:53:41.338000 84 torch/utils/_pytree.py:646] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+INFO:executorch.backends.cortex_m:Using default logging level INFO for executorch.backends.cortex_m. Override with logging.getLogger('executorch.backends.cortex_m').setLevel(logging.DEBUG).
+WARNING:executorch.backends.arm._passes.decompose_softmax_pass:aten._safe_softmax is being decomposed as regular softmax in the annotation pipeline; this is only semantics-preserving when no row is fully masked at runtime.
+INFO:executorch.backends.cortex_m.quantizer_reporter:
+----------------------------------------------------------------------------------------------------
+                                     FINAL QUANTIZATION REPORT                                      
+----------------------------------------------------------------------------------------------------
+PatternQuantizer using GlobalNodeFinder targeting all nodes
+Annotating with arm_quantizer.get_symmetric_quantization_config(per_channel=1, qat=0, dynamic=0, act_range=[-128, 127], weight_range=[-127, 127])
+Supported operators and patterns defined by None
+   Accepted nodes: 54
+   Rejected due to previous annotation: 0
+   Rejected nodes: 0
+
+----------------------------------------------------------------------------------------------------
+SharedQspecQuantizer using 
+Annotating with shared qparams for connected targeted nodes
+Supported operators and patterns defined by CUSTOM TARGETS: aten.clone.default, aten.lift_fresh_copy.default, aten.detach_.default, aten.alias.default, aten.alias_copy.default, aten.copy_.default, aten.detach_copy.default, aten.unfold_copy.default, aten.unbind.int, aten.minimum.default, aten.maximum.default, aten.min.dim, aten.max.dim, aten.amin.default, aten.amax.default, aten.permute.default, aten.permute_copy.default, aten.transpose.int, aten.swapaxes.default, aten.transpose_copy.int, aten.t_copy.default, aten.t.default, aten.repeat.default, aten.repeat_interleave.self_int, aten.expand_copy.default, aten.expand.default, aten.expand_as.default, aten.select.int, aten.select_copy.int, aten.slice.Tensor, aten.slice_copy.Tensor, aten.split.Tensor, aten.split_with_sizes.default, aten.split_copy.Tensor, aten.tile.default, aten.flip.default, aten.roll.default, aten.index_select.default, aten.index_put.default, aten.index_put_.default, aten.index_copy.default, aten.index_copy_.default, aten.contiguous.default, aten.as_strided_copy.default, aten.pixel_shuffle.default, aten.pixel_unshuffle.default, aten.cat.default, aten.concat.default, aten.concatenate.default, aten.stack.default, aten.dropout.default, aten.dropout_.default, aten.chunk.default, aten.index.Tensor, aten.gather.default, <built-in function getitem>, aten.squeeze.default, aten.squeeze_copy.default, aten.squeeze_copy.dim, aten.squeeze.dim, aten.squeeze.dims, aten.squeeze_.dim, aten.unsqueeze.default, aten.unsqueeze_copy.default, aten.reshape.default, aten.view.default, aten.view_as.default, aten.view_copy.default, aten._unsafe_view.default, aten.unflatten.int, aten.flatten.using_ints, aten.pad.default, aten.constant_pad_nd.default, aten.clamp.default, aten.clamp.Tensor, aten.clamp_min.default, aten.clamp_max.default, aten.clip.default, aten.hardtanh.default, aten.hardtanh_.default, aten.relu.default, aten.relu_.default, aten.eq.Scalar, aten.ne.Scalar, aten.ge.Scalar, aten.gt.Scalar, aten.le.Scalar, aten.lt.Scalar, aten.where.self, aten.where.default, while_loop, cond
+   Accepted nodes: 24
+   Rejected due to previous annotation: 0
+   Rejected nodes: 0
+
+----------------------------------------------------------------------------------------------------
+Non annotated nodes: 0
+----------------------------------------------------------------------------------------------------
+INFO:executorch.backends.arm.quantizer.arm_quantizer:Saved quantization report to /home/zj/Apps/Da_thesis/experiments_deeploy_ethosu/executorch_ethosu/logs/mobilebert/mobilebert_1L_S128_ethos-u65-256/quantization_report.txt.
+INFO:executorch.backends.arm.tosa.partitioner:Partitioning for EthosUBackend: TOSA-1.0+INT+int16+int4+u55
+INFO:executorch.backends.arm.tosa.partitioner:The following nodes were rejected for TOSA-1.0+INT+int16+int4+u55:
+INFO:executorch.backends.arm.tosa.partitioner:
+No nodes rejected.
+INFO:executorch.backends.arm.tosa.partitioner:(Placeholders and outputs are not included in this list)
+INFO:executorch.backends.arm.tosa.partitioner:Saved partition report to /home/zj/Apps/Da_thesis/experiments_deeploy_ethosu/executorch_ethosu/logs/mobilebert/mobilebert_1L_S128_ethos-u65-256/partition_report.txt.
+INFO:executorch.backends.arm._passes.convert_expand_copy_to_repeat:ConvertExpandCopyToRepeatPass: removed 4 redundant expand_copy operator(s).
+INFO:executorch.backends.arm.common.debug:Emitting debug output to: path='/home/zj/Apps/Da_thesis/experiments_deeploy_ethosu/executorch_ethosu/logs/mobilebert/mobilebert_1L_S128_ethos-u65-256', suffix='_tag0_TOSA-1.0+INT+int16+int4+u55'
+INFO:executorch.backends.arm.arm_vela:Schedule: 'graph_MIN_BUFFERED'
+	0: Operation Conv2D  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 0
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 512]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		Encoded Weights = 63008 bytes
+		Weight buffer = 55104 bytes (Double)
+		Depth slices = [0, 16, 80, 128]
+		sub-operations: -
+		Estimated Perf: Macs=8388608 Cycles=39490
+		Memory Used: 71488 bytes (op=16384, buf=55104, ccd=0, nl=0)
+	1: Operation Mul  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 2
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 64], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 128]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=8192
+		Memory Used: 81920 bytes (op=65536, buf=0, ccd=0, nl=16384)
+	2: Operation Mul  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 4
+		Operator Config = OFM Block=[1, 2, 64, 16], IFM Block=[1, 2, 64, 16], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 1]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=18432
+		Memory Used: 81920 bytes (op=16384, buf=0, ccd=0, nl=65536)
+	3: Operation Add  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 6
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 64], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 128]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=12288
+		Memory Used: 16384 bytes (op=0, buf=0, ccd=0, nl=16384)
+	4: Operation Conv2D  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 8
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 512]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		Encoded Weights = 62960 bytes
+		Weight buffer = 62960 bytes (Double)
+		Depth slices = [0, 64, 128]
+		sub-operations: -
+		Estimated Perf: Macs=8388608 Cycles=48376
+		Memory Used: 95728 bytes (op=16384, buf=62960, ccd=0, nl=16384)
+	5: Operation Transpose  - OFM 1, 4, 128, 32 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 10
+		Operator Config = OFM Block=[1, 4, 4, 32], IFM Block=[1, 4, 4, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 128, 4, 32]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 4, 128, 32]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=35202
+		Memory Used: 49152 bytes (op=16384, buf=0, ccd=0, nl=32768)
+	6: Operation Transpose  - OFM 1, 4, 32, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 12
+		Operator Config = OFM Block=[1, 4, 4, 32], IFM Block=[1, 4, 4, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 4, 128, 32]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 4, 32, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=35202
+		Memory Used: 49152 bytes (op=16384, buf=0, ccd=0, nl=32768)
+	7: Operation Conv2D  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 14
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 512]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		Encoded Weights = 62880 bytes
+		Weight buffer = 62880 bytes (Single)
+		Depth slices = [0, 128]
+		sub-operations: -
+		Estimated Perf: Macs=8388608 Cycles=39490
+		Memory Used: 112032 bytes (op=16384, buf=62880, ccd=0, nl=32768)
+	8: Operation Mul  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 16
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 64], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 128]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=8192
+		Memory Used: 114688 bytes (op=65536, buf=0, ccd=0, nl=49152)
+	9: Operation Mul  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 18
+		Operator Config = OFM Block=[1, 2, 64, 16], IFM Block=[1, 2, 64, 16], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 1]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=18432
+		Memory Used: 114688 bytes (op=16384, buf=0, ccd=0, nl=98304)
+	10: Operation Add  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 20
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 64], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 128]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=12288
+		Memory Used: 49152 bytes (op=0, buf=0, ccd=0, nl=49152)
+	11: Operation Conv2D  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 22
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		Encoded Weights = 17360 bytes
+		Weight buffer = 17360 bytes (Single)
+		Depth slices = [0, 128]
+		sub-operations: -
+		Estimated Perf: Macs=2097152 Cycles=24084
+		Memory Used: 82896 bytes (op=16384, buf=17360, ccd=0, nl=49152)
+	12: Operation Transpose  - OFM 1, 4, 128, 32 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 24
+		Operator Config = OFM Block=[1, 4, 4, 32], IFM Block=[1, 4, 4, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 128, 4, 32]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 4, 128, 32]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=35202
+		Memory Used: 81920 bytes (op=16384, buf=0, ccd=0, nl=65536)
+	13: Operation Transpose  - OFM 1, 4, 32, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 26
+		Operator Config = OFM Block=[1, 4, 4, 32], IFM Block=[1, 4, 4, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 4, 128, 32]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 4, 32, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=35202
+		Memory Used: 81920 bytes (op=16384, buf=0, ccd=0, nl=65536)
+	14: Operation Mul  - OFM 1, 4, 32, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 28
+		Operator Config = OFM Block=[1, 4, 32, 128], IFM Block=[1, 4, 32, 128], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 4, 32, 128]
+		IFM2 Stripe  = [1, 1, 1, 1]
+		OFM Stripe   = [1, 4, 32, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=8192
+		Memory Used: 131072 bytes (op=65536, buf=0, ccd=0, nl=65536)
+	15: Operation Mul  - OFM 1, 4, 32, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 30
+		Operator Config = OFM Block=[1, 4, 4, 128], IFM Block=[1, 4, 4, 128], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 4, 32, 128]
+		IFM2 Stripe  = [1, 1, 1, 1]
+		OFM Stripe   = [1, 4, 32, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=18432
+		Memory Used: 131072 bytes (op=16384, buf=0, ccd=0, nl=114688)
+	16: Operation Transpose  - OFM 1, 4, 128, 32 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 32
+		Operator Config = OFM Block=[1, 4, 4, 128], IFM Block=[1, 4, 4, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 4, 32, 128]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 4, 128, 32]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=35202
+		Memory Used: 81920 bytes (op=16384, buf=0, ccd=0, nl=65536)
+	17: Operation Conv2D  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 34
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		Encoded Weights = 17296 bytes
+		Weight buffer = 17296 bytes (Single)
+		Depth slices = [0, 128]
+		sub-operations: -
+		Estimated Perf: Macs=2097152 Cycles=24084
+		Memory Used: 99216 bytes (op=16384, buf=17296, ccd=0, nl=65536)
+	18: Operation Transpose  - OFM 1, 4, 128, 32 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 36
+		Operator Config = OFM Block=[1, 4, 4, 32], IFM Block=[1, 4, 4, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 128, 4, 32]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 4, 128, 32]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=35202
+		Memory Used: 81920 bytes (op=16384, buf=0, ccd=0, nl=65536)
+	19: Operation Mul  - OFM 1, 4, 128, 32 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 38
+		Operator Config = OFM Block=[1, 4, 64, 32], IFM Block=[1, 4, 64, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 4, 128, 32]
+		IFM2 Stripe  = [1, 1, 1, 1]
+		OFM Stripe   = [1, 4, 128, 32]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=8192
+		Memory Used: 131072 bytes (op=65536, buf=0, ccd=0, nl=65536)
+	20: Operation Mul  - OFM 1, 4, 128, 32 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 40
+		Operator Config = OFM Block=[1, 2, 64, 16], IFM Block=[1, 2, 64, 16], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 4, 128, 32]
+		IFM2 Stripe  = [1, 1, 1, 1]
+		OFM Stripe   = [1, 4, 128, 32]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=18432
+		Memory Used: 131072 bytes (op=16384, buf=0, ccd=0, nl=114688)
+	21: Operation MatMul  - OFM 1, 4, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 42
+		Operator Config = OFM Block=[1, 4, 4, 8], IFM Block=[1, 4, 4, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 4, 128, 32]
+		IFM2 Stripe  = [1, 4, 128, 32]
+		OFM Stripe   = [1, 4, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=2097152 Cycles=1892480
+		Memory Used: 131072 bytes (op=65536, buf=0, ccd=0, nl=65536)
+	22: Operation ReduceMax  - OFM 512, 1, 1 (in Sram)
+		Kernel: size=128,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 44
+		Operator Config = OFM Block=[1, 4, 2, 8], IFM Block=[1, 4, 10, 8], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [512, 128, 1]
+		IFM2 Stripe  = []
+		OFM Stripe   = [512, 1, 1]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=65536 Cycles=132366
+		Memory Used: 98816 bytes (op=512, buf=0, ccd=0, nl=98304)
+	23: Operation Add  - OFM 1, 8, 4, 16 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 46
+		Operator Config = OFM Block=[1, 8, 4, 16], IFM Block=[1, 8, 4, 16], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 8, 4, 16]
+		IFM2 Stripe  = [1, 1, 1, 1]
+		OFM Stripe   = [1, 8, 4, 16]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=432
+		Memory Used: 100864 bytes (op=2048, buf=0, ccd=0, nl=98816)
+	24: Operation Mul  - OFM 1, 8, 4, 16 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 48
+		Operator Config = OFM Block=[1, 8, 4, 16], IFM Block=[1, 8, 4, 16], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 8, 4, 16]
+		IFM2 Stripe  = [1, 1, 1, 1]
+		OFM Stripe   = [1, 8, 4, 16]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=576
+		Memory Used: 100352 bytes (op=0, buf=0, ccd=0, nl=100352)
+	25: Operation Add  - OFM 1, 4, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 50
+		Operator Config = OFM Block=[1, 4, 64, 80], IFM Block=[1, 4, 64, 80], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 4, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 1]
+		OFM Stripe   = [1, 4, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=49152
+		Memory Used: 362496 bytes (op=262144, buf=0, ccd=0, nl=100352)
+	26: Operation Mul  - OFM 1, 4, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 52
+		Operator Config = OFM Block=[1, 4, 4, 128], IFM Block=[1, 4, 4, 128], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 4, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 1]
+		OFM Stripe   = [1, 4, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=73728
+		Memory Used: 296960 bytes (op=0, buf=0, ccd=0, nl=296960)
+	27: Operation Sub  - OFM 1, 4, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 54
+		Operator Config = OFM Block=[1, 4, 4, 128], IFM Block=[1, 4, 4, 128], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 4, 128, 128]
+		IFM2 Stripe  = [1, 4, 128, 1]
+		OFM Stripe   = [1, 4, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=73728
+		Memory Used: 296960 bytes (op=0, buf=0, ccd=0, nl=296960)
+	28: Operation Mul  - OFM 1, 4, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 56
+		Operator Config = OFM Block=[1, 4, 4, 128], IFM Block=[1, 4, 4, 128], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 4, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 1]
+		OFM Stripe   = [1, 4, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: [ LUT ]
+		Estimated Perf: Macs=0 Cycles=73728
+		Memory Used: 360448 bytes (op=65536, buf=0, ccd=0, nl=294912)
+	29: Operation Conv2D  - OFM 1, 4, 128, 1 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 58
+		Operator Config = OFM Block=[1, 4, 64, 8], IFM Block=[1, 4, 64, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 4, 128, 128]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 4, 128, 1]
+		Assigned Cascade = 0
+		Encoded Weights = 128 bytes
+		Weight buffer = 128 bytes (Single)
+		Depth slices = [0, 1]
+		sub-operations: -
+		Estimated Perf: Macs=65536 Cycles=6681
+		Memory Used: 98944 bytes (op=512, buf=128, ccd=0, nl=98304)
+	30: Operation LUT  - OFM 1, 8, 4, 16 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 60
+		Operator Config = OFM Block=[1, 6, 4, 16], IFM Block=[1, 6, 4, 16], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 8, 4, 16]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 8, 4, 16]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=512 Cycles=1548
+		Memory Used: 98816 bytes (op=0, buf=0, ccd=0, nl=98816)
+	31: Operation Mul  - OFM 1, 4, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 62
+		Operator Config = OFM Block=[1, 4, 64, 32], IFM Block=[1, 4, 64, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 4, 128, 128]
+		IFM2 Stripe  = [1, 4, 128, 1]
+		OFM Stripe   = [1, 4, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=32768
+		Memory Used: 360960 bytes (op=262144, buf=0, ccd=0, nl=98816)
+	32: Operation Mul  - OFM 1, 4, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 64
+		Operator Config = OFM Block=[1, 4, 4, 128], IFM Block=[1, 4, 4, 128], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 4, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 1]
+		OFM Stripe   = [1, 4, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=73728
+		Memory Used: 360448 bytes (op=65536, buf=0, ccd=0, nl=294912)
+	33: Operation MatMul  - OFM 1, 4, 128, 32 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 66
+		Operator Config = OFM Block=[1, 4, 4, 8], IFM Block=[1, 4, 4, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 4, 128, 128]
+		IFM2 Stripe  = [1, 4, 32, 128]
+		OFM Stripe   = [1, 4, 128, 32]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=2097152 Cycles=1667296
+		Memory Used: 114688 bytes (op=16384, buf=0, ccd=0, nl=98304)
+	34: Operation Transpose  - OFM 1, 128, 4, 32 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 68
+		Operator Config = OFM Block=[1, 4, 4, 32], IFM Block=[1, 4, 4, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 4, 128, 32]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 128, 4, 32]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=35202
+		Memory Used: 49152 bytes (op=16384, buf=0, ccd=0, nl=32768)
+	35: Operation Conv2D  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 70
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		Encoded Weights = 17296 bytes
+		Weight buffer = 17296 bytes (Single)
+		Depth slices = [0, 128]
+		sub-operations: -
+		Estimated Perf: Macs=2097152 Cycles=13468
+		Memory Used: 66448 bytes (op=16384, buf=17296, ccd=0, nl=32768)
+	36: Operation Add  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 72
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 64], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 128, 128]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=12288
+		Memory Used: 32768 bytes (op=0, buf=0, ccd=0, nl=32768)
+	37: Operation Mul  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 74
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 64], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 128]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=8192
+		Memory Used: 81920 bytes (op=65536, buf=0, ccd=0, nl=16384)
+	38: Operation Mul  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 76
+		Operator Config = OFM Block=[1, 2, 64, 16], IFM Block=[1, 2, 64, 16], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 1]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=18432
+		Memory Used: 81920 bytes (op=16384, buf=0, ccd=0, nl=65536)
+	39: Operation Add  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 78
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 64], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 128]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=12288
+		Memory Used: 16384 bytes (op=0, buf=0, ccd=0, nl=16384)
+	40: Operation Conv2D  - OFM 1, 1, 128, 512 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 80
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 1, 128, 512]
+		Assigned Cascade = 0
+		Encoded Weights = 69184 bytes
+		Weight buffer = 69184 bytes (Double)
+		Depth slices = [0, 320, 512]
+		sub-operations: -
+		Estimated Perf: Macs=8388608 Cycles=36406
+		Memory Used: 151104 bytes (op=65536, buf=69184, ccd=0, nl=16384)
+	41: Operation Conv2D  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 82
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 512]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		Encoded Weights = 63040 bytes
+		Weight buffer = 63040 bytes (Double)
+		Depth slices = [0, 64, 128]
+		sub-operations: -
+		Estimated Perf: Macs=8388608 Cycles=37590
+		Memory Used: 161344 bytes (op=16384, buf=63040, ccd=0, nl=81920)
+	42: Operation Add  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 84
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 64], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 128, 128]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=12288
+		Memory Used: 32768 bytes (op=0, buf=0, ccd=0, nl=32768)
+	43: Operation Mul  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 86
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 64], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 128]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=8192
+		Memory Used: 81920 bytes (op=65536, buf=0, ccd=0, nl=16384)
+	44: Operation Mul  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 88
+		Operator Config = OFM Block=[1, 2, 64, 16], IFM Block=[1, 2, 64, 16], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 1]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=18432
+		Memory Used: 81920 bytes (op=16384, buf=0, ccd=0, nl=65536)
+	45: Operation Add  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 90
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 64], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 128]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=12288
+		Memory Used: 16384 bytes (op=0, buf=0, ccd=0, nl=16384)
+	46: Operation Conv2D  - OFM 1, 1, 128, 512 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 92
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 1, 128, 512]
+		Assigned Cascade = 0
+		Encoded Weights = 69216 bytes
+		Weight buffer = 69216 bytes (Double)
+		Depth slices = [0, 320, 512]
+		sub-operations: -
+		Estimated Perf: Macs=8388608 Cycles=36406
+		Memory Used: 151136 bytes (op=65536, buf=69216, ccd=0, nl=16384)
+	47: Operation Conv2D  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 94
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 512]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		Encoded Weights = 62688 bytes
+		Weight buffer = 62688 bytes (Double)
+		Depth slices = [0, 64, 128]
+		sub-operations: -
+		Estimated Perf: Macs=8388608 Cycles=37590
+		Memory Used: 160992 bytes (op=16384, buf=62688, ccd=0, nl=81920)
+	48: Operation Add  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 96
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 64], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 128, 128]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=12288
+		Memory Used: 32768 bytes (op=0, buf=0, ccd=0, nl=32768)
+	49: Operation Mul  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 98
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 64], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 128]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=8192
+		Memory Used: 81920 bytes (op=65536, buf=0, ccd=0, nl=16384)
+	50: Operation Mul  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 100
+		Operator Config = OFM Block=[1, 2, 64, 16], IFM Block=[1, 2, 64, 16], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 1]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=18432
+		Memory Used: 81920 bytes (op=16384, buf=0, ccd=0, nl=65536)
+	51: Operation Add  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 102
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 64], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 128]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=12288
+		Memory Used: 16384 bytes (op=0, buf=0, ccd=0, nl=16384)
+	52: Operation Conv2D  - OFM 1, 1, 128, 512 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 104
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 1, 128, 512]
+		Assigned Cascade = 0
+		Encoded Weights = 69296 bytes
+		Weight buffer = 69296 bytes (Double)
+		Depth slices = [0, 320, 512]
+		sub-operations: -
+		Estimated Perf: Macs=8388608 Cycles=36406
+		Memory Used: 151216 bytes (op=65536, buf=69296, ccd=0, nl=16384)
+	53: Operation Conv2D  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 106
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 512]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		Encoded Weights = 62832 bytes
+		Weight buffer = 62832 bytes (Double)
+		Depth slices = [0, 64, 128]
+		sub-operations: -
+		Estimated Perf: Macs=8388608 Cycles=37590
+		Memory Used: 161136 bytes (op=16384, buf=62832, ccd=0, nl=81920)
+	54: Operation Add  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 108
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 64], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 128, 128]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=12288
+		Memory Used: 32768 bytes (op=0, buf=0, ccd=0, nl=32768)
+	55: Operation Mul  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 110
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 64], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 128]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=8192
+		Memory Used: 81920 bytes (op=65536, buf=0, ccd=0, nl=16384)
+	56: Operation Mul  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 112
+		Operator Config = OFM Block=[1, 2, 64, 16], IFM Block=[1, 2, 64, 16], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 1]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=18432
+		Memory Used: 81920 bytes (op=16384, buf=0, ccd=0, nl=65536)
+	57: Operation Add  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 114
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 64], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 128]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=12288
+		Memory Used: 16384 bytes (op=0, buf=0, ccd=0, nl=16384)
+	58: Operation Conv2D  - OFM 1, 1, 128, 512 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 116
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 1, 128, 512]
+		Assigned Cascade = 0
+		Encoded Weights = 69216 bytes
+		Weight buffer = 69216 bytes (Double)
+		Depth slices = [0, 320, 512]
+		sub-operations: -
+		Estimated Perf: Macs=8388608 Cycles=36406
+		Memory Used: 151136 bytes (op=65536, buf=69216, ccd=0, nl=16384)
+	59: Operation Conv2D  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 118
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 512]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		Encoded Weights = 63072 bytes
+		Weight buffer = 63072 bytes (Double)
+		Depth slices = [0, 64, 128]
+		sub-operations: -
+		Estimated Perf: Macs=8388608 Cycles=37590
+		Memory Used: 161376 bytes (op=16384, buf=63072, ccd=0, nl=81920)
+	60: Operation Add  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 120
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 64], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 128, 128]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=12288
+		Memory Used: 32768 bytes (op=0, buf=0, ccd=0, nl=32768)
+	61: Operation Mul  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 122
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 64], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 128]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=8192
+		Memory Used: 81920 bytes (op=65536, buf=0, ccd=0, nl=16384)
+	62: Operation Mul  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 124
+		Operator Config = OFM Block=[1, 2, 64, 16], IFM Block=[1, 2, 64, 16], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 1]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=18432
+		Memory Used: 81920 bytes (op=16384, buf=0, ccd=0, nl=65536)
+	63: Operation Add  - OFM 1, 1, 128, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 126
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 64], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = [1, 1, 1, 128]
+		OFM Stripe   = [1, 1, 128, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=12288
+		Memory Used: 16384 bytes (op=0, buf=0, ccd=0, nl=16384)
+	64: Operation Conv2D  - OFM 1, 1, 128, 512 (in Dram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 128
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 32], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 128]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 1, 128, 512]
+		Assigned Cascade = 0
+		Encoded Weights = 69296 bytes
+		Weight buffer = 69296 bytes (Double)
+		Depth slices = [0, 320, 512]
+		sub-operations: -
+		Estimated Perf: Macs=8388608 Cycles=36406
+		Memory Used: 85680 bytes (op=0, buf=69296, ccd=0, nl=16384)
+	65: Operation Add  - OFM 1, 1, 128, 512 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 130
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 64], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 512]
+		IFM2 Stripe  = [1, 1, 128, 512]
+		OFM Stripe   = [1, 1, 128, 512]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=49152
+		Memory Used: 65536 bytes (op=65536, buf=0, ccd=0, nl=0)
+	66: Operation Mul  - OFM 1, 1, 128, 512 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 132
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 64], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 512]
+		IFM2 Stripe  = [1, 1, 1, 512]
+		OFM Stripe   = [1, 1, 128, 512]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=32768
+		Memory Used: 327680 bytes (op=262144, buf=0, ccd=0, nl=65536)
+	67: Operation Mul  - OFM 1, 1, 128, 512 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 134
+		Operator Config = OFM Block=[1, 2, 64, 16], IFM Block=[1, 2, 64, 16], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 512]
+		IFM2 Stripe  = [1, 1, 1, 1]
+		OFM Stripe   = [1, 1, 128, 512]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=73728
+		Memory Used: 327680 bytes (op=65536, buf=0, ccd=0, nl=262144)
+	68: Operation Add  - OFM 1, 1, 128, 512 (in Dram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 136
+		Operator Config = OFM Block=[1, 2, 64, 64], IFM Block=[1, 2, 64, 64], Traversal=DepthFirst, AccType=SHRAM_Acc32
+		IFM Stripe   = [1, 1, 128, 512]
+		IFM2 Stripe  = [1, 1, 1, 512]
+		OFM Stripe   = [1, 1, 128, 512]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=0 Cycles=49152
+		Memory Used: 65536 bytes (op=0, buf=0, ccd=0, nl=65536)
+	Cascades:
+
+################################################################################
+Performance for NPU Grap /home/zj/Apps/Da_thesis/experiments_deeploy_ethosu/executorch_ethosu/logs/mobilebert/mobilebert_1L_S128_ethos-u65-256/output/out
+Original Operator    NNG Operator         NPU_OP                   Target Staging Usage  Peak% (Staging)  Op Cycles Network% (cycles)        NPU    SRAM AC    DRAM AC OnFlash AC OffFlash AC  MAC Count Network% (MAC)  Util% (MAC) Name                 
+-------------------- -------------------- ------------------------ ------ ------------- ---------------- ---------- ----------------- ---------- ---------- ---------- ---------- ----------- ---------- -------------- ------------ -------------------- 
+Conv2D               Conv2D               NPU_OP_CONV x 3          NPU            71488            19.72     156953              2.63      41250      12598     156953          0           0    8388608           7.54        20.88 tosa_rescale_default_17 
+Mul                  Mul                  NPU_OP_ELEMENTWISE       NPU            81920            22.60       8738              0.15       8192       5120       8738          0           0          0           0.00         0.00 tosa_mul_default     
+Rescale              Mul                  NPU_OP_ELEMENTWISE       NPU            81920            22.60      18432              0.31      18432       5120         34          0           0          0           0.00         0.00 tosa_rescale_default_19 
+Add                  Add                  NPU_OP_ELEMENTWISE       NPU            16384             4.52      12288              0.21      12288       2048       8738          0           0          0           0.00         0.00 tosa_rescale_default_21 
+Conv2D               Conv2D               NPU_OP_CONV x 2          NPU            95728            26.41     148590              2.49      39219      13704     148590          0           0    8388608           7.54        22.05 tosa_rescale_default_31 
+Transpose            Transpose            NPU_OP_POOL              NPU            49152            13.56       5120              0.09       4128       5120          0          0           0          0           0.00         0.00 tosa_transpose_default_2 
+MatMul               Transpose            NPU_OP_POOL x 4          NPU            49152            13.56       5120              0.09       4128       5120          0          0           0          0           0.00         0.00 tosa_transpose_default_2/Transpose 
+Conv2D               Conv2D               NPU_OP_CONV              NPU           112032            30.91     140492              2.36      38643       8724     140492          0           0    8388608           7.54        23.32 tosa_rescale_default_23 
+Mul                  Mul                  NPU_OP_ELEMENTWISE       NPU           114688            31.64       8738              0.15       8192       5120       8738          0           0          0           0.00         0.00 tosa_mul_default_1   
+Rescale              Mul                  NPU_OP_ELEMENTWISE       NPU           114688            31.64      18432              0.31      18432       5120         34          0           0          0           0.00         0.00 tosa_rescale_default_25 
+Add                  Add                  NPU_OP_ELEMENTWISE       NPU            49152            13.56      12288              0.21      12288       2048       8738          0           0          0           0.00         0.00 tosa_rescale_default_27 
+Conv2D               Conv2D               NPU_OP_CONV              NPU            82896            22.87      16642              0.28      16642       8154        682          0           0    2097152           1.88        49.22 tosa_rescale_default_30 
+Transpose            Transpose            NPU_OP_POOL              NPU            81920            22.60       5120              0.09       4128       5120          0          0           0          0           0.00         0.00 #779                 
+Transpose            Transpose            NPU_OP_POOL x 4          NPU            81920            22.60       5120              0.09       4128       5120          0          0           0          0           0.00         0.00 tosa_transpose_default_1 
+Mul                  Mul                  NPU_OP_ELEMENTWISE       NPU           131072            36.16       8192              0.14       8192       5120          0          0           0          0           0.00         0.00 tosa_mul_default_3   
+Rescale              Mul                  NPU_OP_ELEMENTWISE       NPU           131072            36.16      18432              0.31      18432       8192         17          0           0          0           0.00         0.00 tosa_rescale_default_36 
+MatMul               Transpose            NPU_OP_POOL x 4          NPU            81920            22.60       6144              0.10       4128       6144          0          0           0          0           0.00         0.00 tosa_rescale_default_36/Transpose 
+Conv2D               Conv2D               NPU_OP_CONV              NPU            99216            27.37      10432              0.18      10432       8146        682          0           0    2097152           1.88        78.53 tosa_rescale_default_28 
+Transpose            Transpose            NPU_OP_POOL              NPU            81920            22.60       5120              0.09       4128       5120          0          0           0          0           0.00         0.00 tosa_transpose_default 
+Mul                  Mul                  NPU_OP_ELEMENTWISE       NPU           131072            36.16       8192              0.14       8192       5120          0          0           0          0           0.00         0.00 tosa_mul_default_2   
+Rescale              Mul                  NPU_OP_ELEMENTWISE       NPU           131072            36.16      18432              0.31      18432       8192         34          0           0          0           0.00         0.00 tosa_rescale_default_33 
+MatMul               MatMul               (NPU_OP_ELEMENTWISE + NPU_OP_POOL) x 128 NPU           131072            36.16    2150528             36.10    2150528     164864    1118481          0           0    2097152           1.88         0.38 tosa_rescale_default_37 
+ReduceMax            ReduceMax            NPU_OP_POOL              NPU            98816            27.26     131418              2.21     131418      41216          0          0           0      65536           0.06         0.19 tosa_reduce_max_default 
+Rescale              Add                  NPU_OP_ELEMENTWISE       NPU           100864            27.82        384              0.01        384        160          0          0           0          0           0.00         0.00 tosa_reduce_max_default_int32 
+Rescale              Mul                  NPU_OP_ELEMENTWISE       NPU           100352            27.68        576              0.01        576        256          2          0           0          0           0.00         0.00 tosa_rescale_default_39 
+Rescale              Add                  NPU_OP_ELEMENTWISE       NPU           362496           100.00      49152              0.83      49152      20480          0          0           0          0           0.00         0.00 tosa_rescale_default_37_int32 
+Rescale              Mul                  NPU_OP_ELEMENTWISE       NPU           296960            81.92      73728              1.24      73728      32768         17          0           0          0           0.00         0.00 tosa_rescale_default_38 
+Sub                  Sub                  NPU_OP_ELEMENTWISE       NPU           296960            81.92      73728              1.24      73728      49152          0          0           0          0           0.00         0.00 tosa_sub_default     
+Rescale              Mul                  NPU_OP_ELEMENTWISE       NPU           360448            99.44      73728              1.24      73728      20480         17          0           0          0           0.00         0.00 tosa_table_default   
+Table                LUT                  N/A                      NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default   
+ReduceSum            Conv2D               NPU_OP_CONV              NPU            98944            27.30       4366              0.07       3120       4366          8          0           0      65536           0.06         5.86 tosa_rescale_default_43 
+Table                LUT                  NPU_OP_POOL              NPU            98816            27.26        464              0.01        464         80          0          0           0        512           0.00         0.43 tosa_table_default_1 
+Mul                  Mul                  NPU_OP_ELEMENTWISE       NPU           360960            99.58      32768              0.55      32768      28672          0          0           0          0           0.00         0.00 tosa_mul_default_4   
+Rescale              Mul                  NPU_OP_ELEMENTWISE       NPU           360448            99.44      73728              1.24      73728      32768         17          0           0          0           0.00         0.00 tosa_rescale_default_45 
+MatMul               MatMul               (NPU_OP_ELEMENTWISE + NPU_OP_POOL) x 32 NPU           114688            31.64    1731776             29.07    1731776     272384    1118481          0           0    2097152           1.88         0.47 tosa_rescale_default_46 
+Transpose            Transpose            NPU_OP_POOL              NPU            49152            13.56       5120              0.09       4128       5120          0          0           0          0           0.00         0.00 tosa_transpose_default_3 
+Conv2D               Conv2D               NPU_OP_CONV              NPU            66448            18.33       9792              0.16       9792       7122        682          0           0    2097152           1.88        83.66 tosa_rescale_default_47 
+Add                  Add                  NPU_OP_ELEMENTWISE       NPU            32768             9.04      12288              0.21      12288       3072          0          0           0          0           0.00         0.00 tosa_rescale_default_49 
+Mul                  Mul                  NPU_OP_ELEMENTWISE       NPU            81920            22.60       8738              0.15       8192       5120       8738          0           0          0           0.00         0.00 tosa_mul_default_5   
+Rescale              Mul                  NPU_OP_ELEMENTWISE       NPU            81920            22.60      18432              0.31      18432       5120         34          0           0          0           0.00         0.00 tosa_rescale_default_51 
+Add                  Add                  NPU_OP_ELEMENTWISE       NPU            16384             4.52      12288              0.21      12288       2048       8738          0           0          0           0.00         0.00 tosa_rescale_default_53 
+Conv2D               Conv2D               NPU_OP_CONV x 2          NPU           151104            41.68      34240              0.57      34240      21599       8290          0           0    8388608           7.54        95.70 tosa_rescale_default_55 
+Conv2D               Conv2D               NPU_OP_CONV x 2          NPU           161344            44.51      35552              0.60      35552      18827       8750          0           0    8388608           7.54        92.17 tosa_rescale_default_56 
+Add                  Add                  NPU_OP_ELEMENTWISE       NPU            32768             9.04      12288              0.21      12288       3072          0          0           0          0           0.00         0.00 tosa_rescale_default_58 
+Mul                  Mul                  NPU_OP_ELEMENTWISE       NPU            81920            22.60       8738              0.15       8192       5120       8738          0           0          0           0.00         0.00 tosa_mul_default_6   
+Rescale              Mul                  NPU_OP_ELEMENTWISE       NPU            81920            22.60      18432              0.31      18432       5120         34          0           0          0           0.00         0.00 tosa_rescale_default_60 
+Add                  Add                  NPU_OP_ELEMENTWISE       NPU            16384             4.52      12288              0.21      12288       2048       8738          0           0          0           0.00         0.00 tosa_rescale_default_62 
+Conv2D               Conv2D               NPU_OP_CONV x 2          NPU           151136            41.69      34240              0.57      34240      21601       8281          0           0    8388608           7.54        95.70 tosa_rescale_default_64 
+Conv2D               Conv2D               NPU_OP_CONV x 2          NPU           160992            44.41      35552              0.60      35552      18772       8704          0           0    8388608           7.54        92.17 tosa_rescale_default_65 
+Add                  Add                  NPU_OP_ELEMENTWISE       NPU            32768             9.04      12288              0.21      12288       3072          0          0           0          0           0.00         0.00 tosa_rescale_default_67 
+Mul                  Mul                  NPU_OP_ELEMENTWISE       NPU            81920            22.60       8738              0.15       8192       5120       8738          0           0          0           0.00         0.00 tosa_mul_default_7   
+Rescale              Mul                  NPU_OP_ELEMENTWISE       NPU            81920            22.60      18432              0.31      18432       5120         34          0           0          0           0.00         0.00 tosa_rescale_default_69 
+Add                  Add                  NPU_OP_ELEMENTWISE       NPU            16384             4.52      12288              0.21      12288       2048       8738          0           0          0           0.00         0.00 tosa_rescale_default_71 
+Conv2D               Conv2D               NPU_OP_CONV x 2          NPU           151216            41.72      34240              0.57      34240      21617       8307          0           0    8388608           7.54        95.70 tosa_rescale_default_73 
+Conv2D               Conv2D               NPU_OP_CONV x 2          NPU           161136            44.45      35552              0.60      35552      18790       8704          0           0    8388608           7.54        92.17 tosa_rescale_default_74 
+Add                  Add                  NPU_OP_ELEMENTWISE       NPU            32768             9.04      12288              0.21      12288       3072          0          0           0          0           0.00         0.00 tosa_rescale_default_76 
+Mul                  Mul                  NPU_OP_ELEMENTWISE       NPU            81920            22.60       8738              0.15       8192       5120       8738          0           0          0           0.00         0.00 tosa_mul_default_8   
+Rescale              Mul                  NPU_OP_ELEMENTWISE       NPU            81920            22.60      18432              0.31      18432       5120         34          0           0          0           0.00         0.00 tosa_rescale_default_78 
+Add                  Add                  NPU_OP_ELEMENTWISE       NPU            16384             4.52      12288              0.21      12288       2048       8738          0           0          0           0.00         0.00 tosa_rescale_default_80 
+Conv2D               Conv2D               NPU_OP_CONV x 2          NPU           151136            41.69      34240              0.57      34240      21601       8281          0           0    8388608           7.54        95.70 tosa_rescale_default_82 
+Conv2D               Conv2D               NPU_OP_CONV x 2          NPU           161376            44.52      35552              0.60      35552      18836       8772          0           0    8388608           7.54        92.17 tosa_rescale_default_83 
+Add                  Add                  NPU_OP_ELEMENTWISE       NPU            32768             9.04      12288              0.21      12288       3072          0          0           0          0           0.00         0.00 tosa_rescale_default_85 
+Mul                  Mul                  NPU_OP_ELEMENTWISE       NPU            81920            22.60       8738              0.15       8192       5120       8738          0           0          0           0.00         0.00 tosa_mul_default_9   
+Rescale              Mul                  NPU_OP_ELEMENTWISE       NPU            81920            22.60      18432              0.31      18432       5120         34          0           0          0           0.00         0.00 tosa_rescale_default_87 
+Add                  Add                  NPU_OP_ELEMENTWISE       NPU            16384             4.52      12288              0.21      12288       2048       8738          0           0          0           0.00         0.00 tosa_rescale_default_89 
+Conv2D               Conv2D               NPU_OP_CONV x 2          NPU            85680            23.64      35333              0.59      35333      17521      25783          0           0    8388608           7.54        92.74 tosa_rescale_default_90 
+Add                  Add                  NPU_OP_ELEMENTWISE       NPU            65536            18.08      52428              0.88      49152       4096      52428          0           0          0           0.00         0.00 tosa_rescale_default_92 
+Mul                  Mul                  NPU_OP_ELEMENTWISE       NPU           327680            90.40      34952              0.59      32768      20480      34952          0           0          0           0.00         0.00 tosa_mul_default_10  
+Rescale              Mul                  NPU_OP_ELEMENTWISE       NPU           327680            90.40      73728              1.24      73728      20480         34          0           0          0           0.00         0.00 tosa_rescale_default_94 
+Add                  Add                  NPU_OP_ELEMENTWISE       NPU            65536            18.08     174762              2.93      49152       4096     174762          0           0          0           0.00         0.00 tosa_rescale_default_96 
+
+Network summary for out
+Accelerator configuration               Ethos_U65_256
+System configuration               Ethos_U65_High_End
+Memory mode                      Dedicated_Sram_384KB
+Accelerator clock                                1000 MHz
+Design peak SRAM bandwidth                      14.90 GB/s
+Design peak DRAM bandwidth                       3.49 GB/s
+
+Total SRAM used                                354.00 KiB
+Total DRAM used                               1142.98 KiB
+
+CPU operators = 0 (0.0%)
+NPU operators = 69 (100.0%)
+
+Average SRAM bandwidth                           2.96 GB/s
+Input   SRAM bandwidth                          10.96 MB/batch
+Weight  SRAM bandwidth                           2.33 MB/batch
+Output  SRAM bandwidth                           4.29 MB/batch
+Total   SRAM bandwidth                          17.65 MB/batch
+Total   SRAM bandwidth            per input     17.65 MB/inference (batch size 1)
+
+Average DRAM bandwidth                           1.97 GB/s
+Input   DRAM bandwidth                           6.38 MB/batch
+Weight  DRAM bandwidth                           0.80 MB/batch
+Output  DRAM bandwidth                           4.56 MB/batch
+Total   DRAM bandwidth                          11.74 MB/batch
+Total   DRAM bandwidth            per input     11.74 MB/inference (batch size 1)
+
+Neural network macs                         111280640 MACs/batch
+
+=== MobileBERT-1L (S=128, params=842,240) -> ethos-u65-256 (Dedicated_Sram_384KB) ===
+Delegated partitions: 1, Remaining non-Q/DQ CPU ops: 0
+Saved PTE: /home/zj/Apps/Da_thesis/experiments_deeploy_ethosu/executorch_ethosu/logs/mobilebert/mobilebert_1L_S128_ethos-u65-256/mobilebert_1L_ethos-u65-256.pte (897,088 bytes)

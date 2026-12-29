@@ -1,0 +1,31 @@
+diff --git a/examples/targets/carfield/carfield.py b/examples/targets/carfield/carfield.py
+--- a/examples/targets/carfield/carfield.py
++++ b/examples/targets/carfield/carfield.py
+@@ -47,5 +47,5 @@ class Carfield(MatchTarget):
+         self.set_apis()
+         
+-        # self.enable_device_parallelism = LAYER_SPLIT
++        self.enable_device_parallelism = LAYER_SPLIT
+ 
+     def set_target_host(self):
+diff --git a/match/matcha/graph.py b/match/matcha/graph.py
+--- a/match/matcha/graph.py
++++ b/match/matcha/graph.py
+@@ -65,5 +65,5 @@ class Graph():
+         
+         # TODO move this to exec_module or target
+-        self.device_speeds = [0.5, 8] # remove hardcoded device speeds
++        self.device_speeds = [0.5, 8, 6] # restore the historical Carfield device speeds
+         self.mod = mod
+         self.patterns = patterns
+diff --git a/match/matcha/transform.py b/match/matcha/transform.py
+--- a/match/matcha/transform.py
++++ b/match/matcha/transform.py
+@@ -149,7 +149,6 @@ class MatchOptimizer:
+             dtype_size, 
+             scale_time=True, 
+             scale_addr=False,
+             tiling=self.target.enable_device_parallelism,
+-            optimize_space=False
+         )
+         

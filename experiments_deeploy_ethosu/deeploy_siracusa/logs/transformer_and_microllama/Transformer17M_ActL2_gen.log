@@ -1,0 +1,4 @@
+[MVP-ActL2] Variable/Transient->L2: 249 | ConstantBuffers->L3: 304 | Others: 0
+[MVP-ActL2] Variable/Transient->L2: 257 | ConstantBuffers->L3: 304 | Others: 1
+[MVP-ActL2] Variable/Transient->L2: 259 | ConstantBuffers->L3: 304 | Others: 1
+[MVP-ActL2] CODEGEN SUCCEEDED!

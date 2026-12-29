@@ -1,0 +1,61 @@
+diff --git a/examples/targets/carfield/pulp_cluster.py b/examples/targets/carfield/pulp_cluster.py
+--- a/examples/targets/carfield/pulp_cluster.py
++++ b/examples/targets/carfield/pulp_cluster.py
+@@ -97,23 +97,25 @@ class PulpCluster(ExecModule):
+ 
+     def update_constants(self, match_node: MatchNode=None, pattern_name: str="conv2d"):
+         for w_tensor in match_node.const_tensors.values():
+-            if "dense" in w_tensor.name and pattern_name == "flatten_dense_out":
++            if w_tensor.name != "const_0":
++                continue
++            if pattern_name == "flatten_dense_out":
+                 if w_tensor.layout != "CN":
+                     w_tensor.data = w_tensor.data.transpose(1,0)
+                     w_tensor.dims = [w_tensor.dims[1], w_tensor.dims[0]]
+                 w_tensor.layout = "CN"
+-            elif "dense" in w_tensor.name and "dense" in pattern_name:
++            elif "dense" in pattern_name:
+                 # RedMulE expects weights in CN layout
+                 if w_tensor.layout != "CN":
+                     w_tensor.data = w_tensor.data.transpose(1,0)
+                     w_tensor.dims = [w_tensor.dims[1], w_tensor.dims[0]]
+                 w_tensor.layout = "CN"
+-            elif "conv3d" in w_tensor.name:
++            elif "conv3d" in pattern_name:
+                 if w_tensor.layout=="DHWIO":
+                     w_tensor.data = w_tensor.data.transpose(4,0,1,2,3)
+                     w_tensor.dims = [w_tensor.dims[4], w_tensor.dims[0], w_tensor.dims[1], w_tensor.dims[2], w_tensor.dims[3]]
+                 w_tensor.layout = "ODHWI"
+-            elif "conv2d" in w_tensor.name:
++            elif "conv2d" in pattern_name:
+                 if w_tensor.layout == "HWIO":
+                     w_tensor.data = w_tensor.data.transpose(3,0,1,2)
+                     w_tensor.dims = [w_tensor.dims[3], w_tensor.dims[0], w_tensor.dims[1], w_tensor.dims[2]]
+diff --git a/examples/targets/carfield/spatz.py b/examples/targets/carfield/spatz.py
+--- a/examples/targets/carfield/spatz.py
++++ b/examples/targets/carfield/spatz.py
+@@ -90,18 +90,20 @@ class Spatz(ExecModule):
+ 
+     def update_constants(self, match_node: MatchNode=None, pattern_name: str="conv2d"):
+         for w_tensor in match_node.const_tensors.values():
+-            if "dense" in w_tensor.name and pattern_name == "flatten_dense_out":
++            if w_tensor.name != "const_0":
++                continue
++            if pattern_name == "flatten_dense_out":
+                 if w_tensor.layout != "CN":
+                     w_tensor.data = w_tensor.data.transpose(1,0)
+                     w_tensor.dims = [w_tensor.dims[1], w_tensor.dims[0]]
+                 w_tensor.layout = "CN"
+-            elif "dense" in w_tensor.name and "dense_fp16" in pattern_name:
+-                # RedMulE expects weights in CN layout
++            elif "dense" in pattern_name:
++                # spatz_fp16_gemm expects weights in CN layout
+                 if w_tensor.layout != "CN":
+                     w_tensor.data = w_tensor.data.transpose(1,0)
+                     w_tensor.dims = [w_tensor.dims[1], w_tensor.dims[0]]
+                 w_tensor.layout = "CN"
+-            elif "conv2d" in w_tensor.name:
++            elif "conv2d" in pattern_name:
+                 if w_tensor.layout == "HWIO":
+                     w_tensor.data = w_tensor.data.transpose(3,0,1,2)
+                     w_tensor.dims = [w_tensor.dims[3], w_tensor.dims[0], w_tensor.dims[1], w_tensor.dims[2]]

@@ -1,0 +1,716 @@
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+Warning: Empty input array for type inference for []!
+-- Building for platform 'Siracusa_w_neureka'
+-- ============================= Project Configuration ============================
+-- [Deeploy]     platform               = Siracusa_w_neureka
+-- [Deeploy]     use_dma                = 1
+-- ================================================================================
+-- 
+-- ============================= Siracusa_w_neureka Configuration ============================
+-- [cMake  ]   ISA                    = rv32imf_xpulpv2
+-- [cMake  ]   Cluster Cores          = 8
+-- [cMake  ]   Fabric Controller      = 1
+-- [cMake  ]   Number of used cores   = 8
+-- ================================================================================
+-- 
+-- [PULP-NNX] Using the N-EUREKA accelerator.
+-- ============================= Simulation Configuration ============================
+-- [Simulator]   QuestaSim              = questa-2022.3
+-- [Simulator]   Verilator              = verilator-4.110
+-- [Simulator]   VCS                    = vcs-2020.12
+-- [Simulator]   banshee_simulation     = OFF
+-- [Simulator]   banshee_configuration  = 
+-- [Simulator]   gvsoc_simulation       = ON
+-- [Simulator]   banshee_stack_size     = 16777216
+-- [Simulator]   num_threads            = 1
+-- ================================================================================
+-- 
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/build_master
+Consolidate compiler generated dependencies of target pulp-nnx
+[  1%] Built target pulp-nnx
+Consolidate compiler generated dependencies of target deeploybasic
+[  5%] Built target deeploybasic
+Scanning dependencies of target pulp-sdk
+Consolidate compiler generated dependencies of target pulp-sdk
+[  9%] Built target pulp-sdk
+Consolidate compiler generated dependencies of target pulp-nn-mixed
+[ 96%] Built target pulp-nn-mixed
+Consolidate compiler generated dependencies of target deeploypulp
+[100%] Built target deeploypulp
+[100%] Building C object DeeployTest/CMakeFiles/network.dir/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c.obj
+In file included from /app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:6:
+[1m/app/Deeploy/TargetLibraries/third_party/pulp-nnx/neureka/gvsoc/neureka_gvsoc.h:45:23: [0m[0;1;35mwarning: [0m[1mpassing 'const hwpe_dev_t *' (aka 'const struct hwpe_dev_t *') to parameter of type 'hwpe_dev_t *' (aka 'struct hwpe_dev_t *') discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers][0m
+  hwpe_task_reg_write(&dev->hwpe_dev, NEUREKA_REG_GVSOC_LOG_LEVEL, log_level);
+[0;1;32m                      ^~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/third_party/pulp-nnx/util/hwpe.h:33:38: [0m[0;1;30mnote: [0mpassing argument to parameter 'dev' here[0m
+void hwpe_task_reg_write(hwpe_dev_t *dev, int reg, uint32_t value);
+[0;1;32m                                     ^
+[0mIn file included from /app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:6:
+[1m/app/Deeploy/TargetLibraries/third_party/pulp-nnx/neureka/gvsoc/neureka_gvsoc.h:46:23: [0m[0;1;35mwarning: [0m[1mpassing 'const hwpe_dev_t *' (aka 'const struct hwpe_dev_t *') to parameter of type 'hwpe_dev_t *' (aka 'struct hwpe_dev_t *') discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers][0m
+  hwpe_task_reg_write(&dev->hwpe_dev, NEUREKA_REG_GVSOC_LOG_FORMAT, format);
+[0;1;32m                      ^~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/third_party/pulp-nnx/util/hwpe.h:33:38: [0m[0;1;30mnote: [0mpassing argument to parameter 'dev' here[0m
+void hwpe_task_reg_write(hwpe_dev_t *dev, int reg, uint32_t value);
+[0;1;32m                                     ^
+[0mIn file included from /app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:6:
+[1m/app/Deeploy/TargetLibraries/third_party/pulp-nnx/neureka/gvsoc/neureka_gvsoc.h:50:23: [0m[0;1;35mwarning: [0m[1mpassing 'const hwpe_dev_t *' (aka 'const struct hwpe_dev_t *') to parameter of type 'hwpe_dev_t *' (aka 'struct hwpe_dev_t *') discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers][0m
+  hwpe_task_reg_write(&dev->hwpe_dev, NEUREKA_REG_GVSOC_LOG_LEVEL,
+[0;1;32m                      ^~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/third_party/pulp-nnx/util/hwpe.h:33:38: [0m[0;1;30mnote: [0mpassing argument to parameter 'dev' here[0m
+void hwpe_task_reg_write(hwpe_dev_t *dev, int reg, uint32_t value);
+[0;1;32m                                     ^
+[0mIn file included from /app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:9:
+[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:98:61: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->cycles > 0 ? (float)stats->instr / stats->cycles : 0.0f);
+[0;1;32m                                                   ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:101:59: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->ld / stats->instr : 0.0f);
+[0;1;32m                                                 ~ ~~~~~~~^~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:101:47: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->ld / stats->instr : 0.0f);
+[0;1;32m                                     ~ ~~~~~~~^~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:103:59: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->st / stats->instr : 0.0f);
+[0;1;32m                                                 ~ ~~~~~~~^~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:103:47: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->st / stats->instr : 0.0f);
+[0;1;32m                                     ~ ~~~~~~~^~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:105:63: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->branch / stats->instr : 0.0f);
+[0;1;32m                                                     ~ ~~~~~~~^~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:105:47: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->branch / stats->instr : 0.0f);
+[0;1;32m                                     ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:107:70: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->branch > 0 ? 100.0f * stats->taken_branch / stats->branch
+[0;1;32m                                                            ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:107:48: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->branch > 0 ? 100.0f * stats->taken_branch / stats->branch
+[0;1;32m                                      ~ ~~~~~~~^~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:110:60: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->rvc / stats->instr : 0.0f);
+[0;1;32m                                                  ~ ~~~~~~~^~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:110:47: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->rvc / stats->instr : 0.0f);
+[0;1;32m                                     ~ ~~~~~~~^~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:118:60: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->ld > 0 ? 100.0f * stats->ld_ext / stats->ld : 0.0f);
+[0;1;32m                                                  ~ ~~~~~~~^~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:118:44: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->ld > 0 ? 100.0f * stats->ld_ext / stats->ld : 0.0f);
+[0;1;32m                                  ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:120:60: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->st > 0 ? 100.0f * stats->st_ext / stats->st : 0.0f);
+[0;1;32m                                                  ~ ~~~~~~~^~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:120:44: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->st > 0 ? 100.0f * stats->st_ext / stats->st : 0.0f);
+[0;1;32m                                  ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:122:66: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->ld_ext > 0 ? (float)stats->ld_ext_cyc / stats->ld_ext : 0.0f);
+[0;1;32m                                                        ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:124:66: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->st_ext > 0 ? (float)stats->st_ext_cyc / stats->st_ext : 0.0f);
+[0;1;32m                                                        ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:24069:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:24508:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -108,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:24947:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -112,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:29374:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -114,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:30327:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:30769:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -97,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:31397:62: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_0_Mul_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:31398:63: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_0_Mul_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:31400:148: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'int16_t' (aka 'short') [-Wsign-conversion][0m
+      (*DeeployNetwork_TILING_CODEGEN_L1___QL_OP_TREE_REPLACE_MULTIPLICATION_0_Mul_size_ref >> __QL_OP_TREE_REPLACE_MULTIPLICATION_0_Mul_log2Core) +
+[0;1;32m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:31403:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_0_Mul_chunk * __QL_OP_TREE_REPLACE_MULTIPLICATION_0_Mul_core_id,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:31406:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_0_Mul_chunk_start + __QL_OP_TREE_REPLACE_MULTIPLICATION_0_Mul_chunk,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:31410:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_0_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_0_Mul_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:31410:78: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_0_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_0_Mul_chunk_stop; i++) {
+[0;1;32m                                                                           ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:32088:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -111,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:33061:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:33504:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:33947:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:38408:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:39385:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:39825:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -111,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:40453:62: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_1_Mul_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:40454:63: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_1_Mul_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:40456:148: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'int16_t' (aka 'short') [-Wsign-conversion][0m
+      (*DeeployNetwork_TILING_CODEGEN_L1___QL_OP_TREE_REPLACE_MULTIPLICATION_1_Mul_size_ref >> __QL_OP_TREE_REPLACE_MULTIPLICATION_1_Mul_log2Core) +
+[0;1;32m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:40459:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_1_Mul_chunk * __QL_OP_TREE_REPLACE_MULTIPLICATION_1_Mul_core_id,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:40462:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_1_Mul_chunk_start + __QL_OP_TREE_REPLACE_MULTIPLICATION_1_Mul_chunk,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:40466:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_1_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_1_Mul_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:40466:78: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_1_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_1_Mul_chunk_stop; i++) {
+[0;1;32m                                                                           ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:41144:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:42123:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -127,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:42566:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:43007:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:47464:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:48436:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -112,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:48876:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -123,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:49504:62: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_2_Mul_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:49505:63: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_2_Mul_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:49507:148: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'int16_t' (aka 'short') [-Wsign-conversion][0m
+      (*DeeployNetwork_TILING_CODEGEN_L1___QL_OP_TREE_REPLACE_MULTIPLICATION_2_Mul_size_ref >> __QL_OP_TREE_REPLACE_MULTIPLICATION_2_Mul_log2Core) +
+[0;1;32m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:49510:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_2_Mul_chunk * __QL_OP_TREE_REPLACE_MULTIPLICATION_2_Mul_core_id,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:49513:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_2_Mul_chunk_start + __QL_OP_TREE_REPLACE_MULTIPLICATION_2_Mul_chunk,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:49517:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_2_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_2_Mul_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:49517:78: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_2_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_2_Mul_chunk_stop; i++) {
+[0;1;32m                                                                           ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:50195:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -123,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:51171:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:51612:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -124,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:52053:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:56513:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -127,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:57490:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -126,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:57934:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:58563:62: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_3_Mul_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:58564:63: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_3_Mul_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:58566:148: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'int16_t' (aka 'short') [-Wsign-conversion][0m
+      (*DeeployNetwork_TILING_CODEGEN_L1___QL_OP_TREE_REPLACE_MULTIPLICATION_3_Mul_size_ref >> __QL_OP_TREE_REPLACE_MULTIPLICATION_3_Mul_log2Core) +
+[0;1;32m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:58569:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_3_Mul_chunk * __QL_OP_TREE_REPLACE_MULTIPLICATION_3_Mul_core_id,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:58572:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_3_Mul_chunk_start + __QL_OP_TREE_REPLACE_MULTIPLICATION_3_Mul_chunk,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:58576:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_3_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_3_Mul_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:58576:78: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_3_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_3_Mul_chunk_stop; i++) {
+[0;1;32m                                                                           ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:59255:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:60231:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:60672:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:61113:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -127,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:65587:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:66564:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:67007:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:67636:62: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_4_Mul_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:67637:63: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_4_Mul_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:67639:148: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'int16_t' (aka 'short') [-Wsign-conversion][0m
+      (*DeeployNetwork_TILING_CODEGEN_L1___QL_OP_TREE_REPLACE_MULTIPLICATION_4_Mul_size_ref >> __QL_OP_TREE_REPLACE_MULTIPLICATION_4_Mul_log2Core) +
+[0;1;32m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:67642:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_4_Mul_chunk * __QL_OP_TREE_REPLACE_MULTIPLICATION_4_Mul_core_id,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:67645:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_4_Mul_chunk_start + __QL_OP_TREE_REPLACE_MULTIPLICATION_4_Mul_chunk,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:67649:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_4_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_4_Mul_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:67649:78: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_4_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_4_Mul_chunk_stop; i++) {
+[0;1;32m                                                                           ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:68328:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:69300:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -115,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:69742:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -124,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:70185:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -124,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:74660:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -113,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:75632:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:76073:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -125,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:76702:62: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_5_Mul_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:76703:63: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_5_Mul_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:76705:148: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'int16_t' (aka 'short') [-Wsign-conversion][0m
+      (*DeeployNetwork_TILING_CODEGEN_L1___QL_OP_TREE_REPLACE_MULTIPLICATION_5_Mul_size_ref >> __QL_OP_TREE_REPLACE_MULTIPLICATION_5_Mul_log2Core) +
+[0;1;32m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:76708:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_5_Mul_chunk * __QL_OP_TREE_REPLACE_MULTIPLICATION_5_Mul_core_id,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:76711:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_5_Mul_chunk_start + __QL_OP_TREE_REPLACE_MULTIPLICATION_5_Mul_chunk,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:76715:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_5_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_5_Mul_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:76715:78: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_5_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_5_Mul_chunk_stop; i++) {
+[0;1;32m                                                                           ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:77394:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -120,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:78366:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -106,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:78807:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -115,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:79248:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -113,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:83715:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -117,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:84692:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:85133:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:85762:62: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_6_Mul_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:85763:63: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_6_Mul_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:85765:148: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'int16_t' (aka 'short') [-Wsign-conversion][0m
+      (*DeeployNetwork_TILING_CODEGEN_L1___QL_OP_TREE_REPLACE_MULTIPLICATION_6_Mul_size_ref >> __QL_OP_TREE_REPLACE_MULTIPLICATION_6_Mul_log2Core) +
+[0;1;32m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:85768:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_6_Mul_chunk * __QL_OP_TREE_REPLACE_MULTIPLICATION_6_Mul_core_id,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:85771:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_6_Mul_chunk_start + __QL_OP_TREE_REPLACE_MULTIPLICATION_6_Mul_chunk,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:85775:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_6_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_6_Mul_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:85775:78: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_6_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_6_Mul_chunk_stop; i++) {
+[0;1;32m                                                                           ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:86454:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:87426:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:87867:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:88311:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -118,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:92779:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:93751:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:94192:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:94821:62: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'uint32_t' (aka 'unsigned int') to 'int8_t' (aka 'signed char') [-Wimplicit-int-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_7_Mul_core_id = pi_core_id();
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:94822:63: [0m[0;1;35mwarning: [0m[1mimplicit conversion turns floating-point number into integer: 'double' to 'int8_t' (aka 'signed char') [-Wfloat-conversion][0m
+  int8_t __QL_OP_TREE_REPLACE_MULTIPLICATION_7_Mul_log2Core = log2(NUM_CORES);
+[0;1;32m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   ^~~~~~~~~~~~~~~
+[0m[1m/app/install/llvm/picolibc/riscv/rv32imf/include/math.h:454:26: [0m[0;1;30mnote: [0mexpanded from macro 'log2'[0m
+#define log2(x) (log (x) / _M_LN2)
+[0;1;32m                 ~~~~~~~~^~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:94824:148: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'int16_t' (aka 'short') [-Wsign-conversion][0m
+      (*DeeployNetwork_TILING_CODEGEN_L1___QL_OP_TREE_REPLACE_MULTIPLICATION_7_Mul_size_ref >> __QL_OP_TREE_REPLACE_MULTIPLICATION_7_Mul_log2Core) +
+[0;1;32m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:94827:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_7_Mul_chunk * __QL_OP_TREE_REPLACE_MULTIPLICATION_7_Mul_core_id,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:94830:7: [0m[0;1;35mwarning: [0m[1mimplicit conversion loses integer precision: 'int' to 'int16_t' (aka 'short') [-Wimplicit-int-conversion][0m
+      MIN(__QL_OP_TREE_REPLACE_MULTIPLICATION_7_Mul_chunk_start + __QL_OP_TREE_REPLACE_MULTIPLICATION_7_Mul_chunk,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/Generic/inc/macros.h:21:3: [0m[0;1;30mnote: [0mexpanded from macro 'MIN'[0m
+  ({                                                                           \
+[0;1;32m  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:94834:21: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int16_t' (aka 'short') to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_7_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_7_Mul_chunk_stop; i++) {
+[0;1;32m                ~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:94834:78: [0m[0;1;35mwarning: [0m[1mcomparison of integers of different signs: 'uint32_t' (aka 'unsigned int') and 'int16_t' (aka 'short') [-Wsign-compare][0m
+  for (uint32_t i = __QL_OP_TREE_REPLACE_MULTIPLICATION_7_Mul_chunk_start; i < __QL_OP_TREE_REPLACE_MULTIPLICATION_7_Mul_chunk_stop; i++) {
+[0;1;32m                                                                           ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:95513:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -128,
+[0;1;32m                                      ^~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:96837:9: [0m[0;1;35mwarning: [0m[1munused variable 'DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_1_iSoftmax_lastDimBuffer' [-Wunused-variable][0m
+  void *DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_1_iSoftmax_lastDimBuffer;
+[0;1;32m        ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:96838:9: [0m[0;1;35mwarning: [0m[1munused variable 'DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_2_iSoftmax_lastDimBuffer' [-Wunused-variable][0m
+  void *DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_2_iSoftmax_lastDimBuffer;
+[0;1;32m        ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:96839:9: [0m[0;1;35mwarning: [0m[1munused variable 'DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_3_iSoftmax_lastDimBuffer' [-Wunused-variable][0m
+  void *DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_3_iSoftmax_lastDimBuffer;
+[0;1;32m        ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:96840:9: [0m[0;1;35mwarning: [0m[1munused variable 'DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_4_iSoftmax_lastDimBuffer' [-Wunused-variable][0m
+  void *DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_4_iSoftmax_lastDimBuffer;
+[0;1;32m        ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:96836:9: [0m[0;1;35mwarning: [0m[1munused variable 'DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_0_iSoftmax_lastDimBuffer' [-Wunused-variable][0m
+  void *DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_0_iSoftmax_lastDimBuffer;
+[0;1;32m        ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:96841:9: [0m[0;1;35mwarning: [0m[1munused variable 'DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_5_iSoftmax_lastDimBuffer' [-Wunused-variable][0m
+  void *DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_5_iSoftmax_lastDimBuffer;
+[0;1;32m        ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:96842:9: [0m[0;1;35mwarning: [0m[1munused variable 'DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_6_iSoftmax_lastDimBuffer' [-Wunused-variable][0m
+  void *DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_6_iSoftmax_lastDimBuffer;
+[0;1;32m        ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.c:96843:9: [0m[0;1;35mwarning: [0m[1munused variable 'DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_7_iSoftmax_lastDimBuffer' [-Wunused-variable][0m
+  void *DeeployNetwork___QL_REPLACED__INTEGER_SOFTMAX_PASS_7_iSoftmax_lastDimBuffer;
+[0;1;32m        ^
+[0m140 warnings generated.
+[100%] Built target network
+[100%] Building C object DeeployTest/Platforms/Siracusa/CMakeFiles/microLlama32_parallel.dir/src/CycleCounter.c.obj
+[100%] Building C object DeeployTest/Platforms/Siracusa/CMakeFiles/microLlama32_parallel.dir/src/deeploytest.c.obj
+In file included from /app/Deeploy/DeeployTest/Platforms/Siracusa/src/deeploytest.c:8:
+In file included from /app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.h:9:
+[1m/app/Deeploy/TargetLibraries/third_party/pulp-nnx/neureka/gvsoc/neureka_gvsoc.h:45:23: [0m[0;1;35mwarning: [0m[1mpassing 'const hwpe_dev_t *' (aka 'const struct hwpe_dev_t *') to parameter of type 'hwpe_dev_t *' (aka 'struct hwpe_dev_t *') discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers][0m
+  hwpe_task_reg_write(&dev->hwpe_dev, NEUREKA_REG_GVSOC_LOG_LEVEL, log_level);
+[0;1;32m                      ^~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/third_party/pulp-nnx/util/hwpe.h:33:38: [0m[0;1;30mnote: [0mpassing argument to parameter 'dev' here[0m
+void hwpe_task_reg_write(hwpe_dev_t *dev, int reg, uint32_t value);
+[0;1;32m                                     ^
+[0mIn file included from /app/Deeploy/DeeployTest/Platforms/Siracusa/src/deeploytest.c:8:
+In file included from /app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.h:9:
+[1m/app/Deeploy/TargetLibraries/third_party/pulp-nnx/neureka/gvsoc/neureka_gvsoc.h:46:23: [0m[0;1;35mwarning: [0m[1mpassing 'const hwpe_dev_t *' (aka 'const struct hwpe_dev_t *') to parameter of type 'hwpe_dev_t *' (aka 'struct hwpe_dev_t *') discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers][0m
+  hwpe_task_reg_write(&dev->hwpe_dev, NEUREKA_REG_GVSOC_LOG_FORMAT, format);
+[0;1;32m                      ^~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/third_party/pulp-nnx/util/hwpe.h:33:38: [0m[0;1;30mnote: [0mpassing argument to parameter 'dev' here[0m
+void hwpe_task_reg_write(hwpe_dev_t *dev, int reg, uint32_t value);
+[0;1;32m                                     ^
+[0mIn file included from /app/Deeploy/DeeployTest/Platforms/Siracusa/src/deeploytest.c:8:
+In file included from /app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.h:9:
+[1m/app/Deeploy/TargetLibraries/third_party/pulp-nnx/neureka/gvsoc/neureka_gvsoc.h:50:23: [0m[0;1;35mwarning: [0m[1mpassing 'const hwpe_dev_t *' (aka 'const struct hwpe_dev_t *') to parameter of type 'hwpe_dev_t *' (aka 'struct hwpe_dev_t *') discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers][0m
+  hwpe_task_reg_write(&dev->hwpe_dev, NEUREKA_REG_GVSOC_LOG_LEVEL,
+[0;1;32m                      ^~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/third_party/pulp-nnx/util/hwpe.h:33:38: [0m[0;1;30mnote: [0mpassing argument to parameter 'dev' here[0m
+void hwpe_task_reg_write(hwpe_dev_t *dev, int reg, uint32_t value);
+[0;1;32m                                     ^
+[0mIn file included from /app/Deeploy/DeeployTest/Platforms/Siracusa/src/deeploytest.c:8:
+In file included from /app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel/Network.h:12:
+[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:98:61: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->cycles > 0 ? (float)stats->instr / stats->cycles : 0.0f);
+[0;1;32m                                                   ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:101:59: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->ld / stats->instr : 0.0f);
+[0;1;32m                                                 ~ ~~~~~~~^~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:101:47: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->ld / stats->instr : 0.0f);
+[0;1;32m                                     ~ ~~~~~~~^~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:103:59: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->st / stats->instr : 0.0f);
+[0;1;32m                                                 ~ ~~~~~~~^~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:103:47: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->st / stats->instr : 0.0f);
+[0;1;32m                                     ~ ~~~~~~~^~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:105:63: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->branch / stats->instr : 0.0f);
+[0;1;32m                                                     ~ ~~~~~~~^~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:105:47: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->branch / stats->instr : 0.0f);
+[0;1;32m                                     ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:107:70: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->branch > 0 ? 100.0f * stats->taken_branch / stats->branch
+[0;1;32m                                                            ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:107:48: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->branch > 0 ? 100.0f * stats->taken_branch / stats->branch
+[0;1;32m                                      ~ ~~~~~~~^~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:110:60: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->rvc / stats->instr : 0.0f);
+[0;1;32m                                                  ~ ~~~~~~~^~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:110:47: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->rvc / stats->instr : 0.0f);
+[0;1;32m                                     ~ ~~~~~~~^~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:118:60: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->ld > 0 ? 100.0f * stats->ld_ext / stats->ld : 0.0f);
+[0;1;32m                                                  ~ ~~~~~~~^~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:118:44: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->ld > 0 ? 100.0f * stats->ld_ext / stats->ld : 0.0f);
+[0;1;32m                                  ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:120:60: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->st > 0 ? 100.0f * stats->st_ext / stats->st : 0.0f);
+[0;1;32m                                                  ~ ~~~~~~~^~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:120:44: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->st > 0 ? 100.0f * stats->st_ext / stats->st : 0.0f);
+[0;1;32m                                  ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:122:66: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->ld_ext > 0 ? (float)stats->ld_ext_cyc / stats->ld_ext : 0.0f);
+[0;1;32m                                                        ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:124:66: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->st_ext > 0 ? (float)stats->st_ext_cyc / stats->st_ext : 0.0f);
+[0;1;32m                                                        ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/DeeployTest/Platforms/Siracusa/src/deeploytest.c:44:46: [0m[0;1;35mwarning: [0m[1mimplicit declaration of function 'isnan' is invalid in C99 [-Wimplicit-function-declaration][0m
+      if ((diff < -1e-4) || (diff > 1e-4) || isnan(diff)) {
+[0;1;32m                                             ^
+[0m21 warnings generated.
+[100%] Linking C executable ../../../bin/microLlama32_parallel
+clang-15: [0;1;35mwarning: [0m[1margument unused during compilation: '-nostartfiles' [-Wunused-command-line-argument][0m
+/app/install/llvm/bin/llvm-objdump: warning: '/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/build_master/bin/microLlama32_parallel': failed to find source /app/toolchain/picolibc/build-rv32imf/../newlib/libc/string/memchr.c
+[100%] Built target microLlama32_parallel
+
+[1m[96m═══════════════════════════════════════════════════════════════[0m
+[1m[96m                    Deeploy Test Configuration                 [0m
+[1m[96m═══════════════════════════════════════════════════════════════[0m
+
+[1mTest Configuration:[0m
+  Test Name           : microLlama32_parallel
+  Test Directory      : /app/Deeploy/DeeployTest/Tests/Models/microLlama/INT8/microLlama32_parallel
+  Generation Directory: /app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/Tests/Models/microLlama/INT8/microLlama32_parallel
+  Build Directory     : /app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/build_master
+
+[1mPlatform Configuration:[0m
+  Platform            : Siracusa_w_neureka
+  Simulator           : gvsoc
+  Tiling Enabled      : Yes
+
+[1mBuild Configuration:[0m
+  Toolchain           : LLVM
+  Toolchain Directory : /app/install/llvm
+  CMake Arguments     : -DNUM_CORES=8
+
+[1mRuntime Configuration:[0m
+  Verbosity Level     : 0
+  Debug Mode          : Disabled
+  Generation Arguments: --defaultMemLevel=L2 --doublebuffer --l1=60000 --memAllocStrategy=MiniMalloc --searchStrategy=random-max
+
+[1m[96m═══════════════════════════════════════════════════════════════[0m
+
+[  1%] Built target pulp-nnx
+[  5%] Built target deeploybasic
+[  9%] Built target pulp-sdk
+[ 96%] Built target pulp-nn-mixed
+[100%] Built target deeploypulp
+Consolidate compiler generated dependencies of target network
+[100%] Built target network
+Consolidate compiler generated dependencies of target microLlama32_parallel
+[100%] Built target microLlama32_parallel
+[100%] POST_BUILD
+Error copying file (if different) from "/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/build_master/*.bin" to "/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/build_master/gvsoc_workdir/".
+HELLO WORLD:
+Intializing
+Initialized
+Input copied
+Output:
+Runtime: 8225629 cycles
+Errors: 0 out of 34816
+[100%] Built target gvsoc_microLlama32_parallel
+
+[92m✓ Test microLlama32_parallel PASSED - No errors found[0m
+[92m  Runtime: 8225629 cycles[0m

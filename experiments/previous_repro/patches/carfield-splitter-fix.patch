@@ -1,0 +1,48 @@
+--- a/match/matcha/graph.py
++++ b/match/matcha/graph.py
+@@ -57,7 +57,7 @@
+         
+         # Map main node op type to tensor tiling dim
+         self.main_node_op_to_tiling_dim = {
+-            "nn.conv2d": 2, # H
++            "nn.conv2d": 1, # H in NHWC layout
+             "nn.dense": 1, # out_neurons
+             "nn.batch_matmul": 0 # batch_size
+         }
+--- a/match/matcha/splitter.py
++++ b/match/matcha/splitter.py
+@@ -128,20 +128,19 @@
+         inp_slice_a_start, inp_slice_a_end, pad_top_a, pad_bottom_a = self.conv_height_slice_for_output_range(
+             in_h, 0, chunks - 1, kernel_size, stride, dilation, padding_top, padding_bottom)
+         
+-        if inp_slice_a_start == 0 and inp_slice_a_end == out_h:
++        if chunks == out_h or (inp_slice_a_start == 0 and inp_slice_a_end == in_h):
+             branch_a = inp_fm
+         else:
+-            branch_a_begin = [0, 0, inp_slice_a_start, 0]
++            branch_a_begin = [0, inp_slice_a_start, 0, 0]
+             branch_a_end = [inp_fm_shape[0], inp_slice_a_end, inp_fm_shape[2], inp_fm_shape[3]]
+             branch_a = relay.strided_slice(inp_fm, begin = branch_a_begin, end = branch_a_end)
+             print("  branch_a slice", branch_a_begin, branch_a_end, "pad_top_a", pad_top_a, "pad_bottom_a", pad_bottom_a)
+             
+         # ---- Second tile: output rows chunks to H-1 - calculate receptive field slice ----
+-        inp_slice_b_start, inp_slice_b_end, pad_top_b, pad_bottom_b = self.conv_height_slice_for_output_range(
+-            in_h, chunks, out_h - 1, kernel_size, stride, dilation, padding_top, padding_bottom)
+-        
+         if chunks != out_h:
+-            if inp_slice_b_start == 0 and inp_slice_b_end == out_h:
++            inp_slice_b_start, inp_slice_b_end, pad_top_b, pad_bottom_b = self.conv_height_slice_for_output_range(
++                in_h, chunks, out_h - 1, kernel_size, stride, dilation, padding_top, padding_bottom)
++            if inp_slice_b_start == 0 and inp_slice_b_end == in_h:
+                 branch_b = inp_fm
+             else:
+                 branch_b_begin = [0, inp_slice_b_start, 0, 0]
+--- a/match/ops/__init__.py
++++ b/match/ops/__init__.py
+@@ -1,5 +1,6 @@
+ from .op import MatchOp
+ from .dense import MatchOpDense
++from .batch_matmul import MatchOpBatchMatMul
+ from .relu import MatchOpReLU
+ from .add import MatchOpAdd
+ from .bias_add import MatchOpBiasAdd

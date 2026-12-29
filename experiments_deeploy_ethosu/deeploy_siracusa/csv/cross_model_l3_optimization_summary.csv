@@ -1,0 +1,5 @@
+Model,Modality,Layers,SeqLen,Weights_MiB,Baseline_L3_Cycles,ActL2_Async_Cycles,Speedup,Latency_Reduction_Pct,L2_Arena_KiB,Errors,Total_Outputs
+KWT2_Audio,Audio Encoder,12,98,2.25,54490387,25699068,2.12x,52.8%,213.0,0,12544
+Transformer_8L,General Encoder,8,16,4.11,14985829,7729666,1.94x,48.4%,67.0,0,4096
+MiniViT_Vision,Vision Encoder,4,64,3.0,24193167,12850054,1.88x,46.9%,194.0,0,16384
+TinyStories_4L_AR32,NLP AR Decoder,4,1,3.0,6733290,4150571,1.62x,38.4%,222.0,0,256

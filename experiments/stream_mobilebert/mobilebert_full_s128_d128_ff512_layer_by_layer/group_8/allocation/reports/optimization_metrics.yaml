@@ -1,0 +1,20 @@
+status: OPTIMAL
+backend: ORTOOLS_GSCIP
+solver: gscip
+search:
+  nodes_explored: null
+  simplex_iterations: null
+solution:
+  objective_value: 33024.0
+  mip_gap: 0.0
+effort:
+  runtime_s: 0.00591
+model:
+  variables:
+    total: null
+    integer: null
+    binary: null
+  constraints:
+    linear: null
+    general: null
+  nonzeros: null

@@ -1,0 +1,1394 @@
+[Deeploy] Test path /tmp/custom_models/TinyStories_4L_AR32 is outside base directory. Using /app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32
+-- Building for platform 'Siracusa_w_neureka'
+-- ============================= Project Configuration ============================
+-- [Deeploy]     platform               = Siracusa_w_neureka
+-- [Deeploy]     use_dma                = 1
+-- ================================================================================
+-- 
+-- ============================= Siracusa_w_neureka Configuration ============================
+-- [cMake  ]   ISA                    = rv32imf_xpulpv2
+-- [cMake  ]   Cluster Cores          = 8
+-- [cMake  ]   Fabric Controller      = 1
+-- [cMake  ]   Number of used cores   = 8
+-- ================================================================================
+-- 
+-- [PULP-NNX] Using the N-EUREKA accelerator.
+-- ============================= Simulation Configuration ============================
+-- [Simulator]   QuestaSim              = questa-2022.3
+-- [Simulator]   Verilator              = verilator-4.110
+-- [Simulator]   VCS                    = vcs-2020.12
+-- [Simulator]   banshee_simulation     = OFF
+-- [Simulator]   banshee_configuration  = 
+-- [Simulator]   gvsoc_simulation       = ON
+-- [Simulator]   banshee_stack_size     = 16777216
+-- [Simulator]   num_threads            = 1
+-- ================================================================================
+-- 
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/build_master
+Consolidate compiler generated dependencies of target pulp-nnx
+[  1%] Built target pulp-nnx
+Consolidate compiler generated dependencies of target deeploybasic
+[  6%] Built target deeploybasic
+Scanning dependencies of target pulp-sdk
+Consolidate compiler generated dependencies of target pulp-sdk
+[ 10%] Built target pulp-sdk
+Consolidate compiler generated dependencies of target pulp-nn-mixed
+[ 97%] Built target pulp-nn-mixed
+Consolidate compiler generated dependencies of target deeploypulp
+[100%] Built target deeploypulp
+Consolidate compiler generated dependencies of target network
+[100%] Building C object DeeployTest/CMakeFiles/network.dir/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c.obj
+In file included from /app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:6:
+[1m/app/Deeploy/TargetLibraries/third_party/pulp-nnx/neureka/gvsoc/neureka_gvsoc.h:45:23: [0m[0;1;35mwarning: [0m[1mpassing 'const hwpe_dev_t *' (aka 'const struct hwpe_dev_t *') to parameter of type 'hwpe_dev_t *' (aka 'struct hwpe_dev_t *') discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers][0m
+  hwpe_task_reg_write(&dev->hwpe_dev, NEUREKA_REG_GVSOC_LOG_LEVEL, log_level);
+[0;1;32m                      ^~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/third_party/pulp-nnx/util/hwpe.h:33:38: [0m[0;1;30mnote: [0mpassing argument to parameter 'dev' here[0m
+void hwpe_task_reg_write(hwpe_dev_t *dev, int reg, uint32_t value);
+[0;1;32m                                     ^
+[0mIn file included from /app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:6:
+[1m/app/Deeploy/TargetLibraries/third_party/pulp-nnx/neureka/gvsoc/neureka_gvsoc.h:46:23: [0m[0;1;35mwarning: [0m[1mpassing 'const hwpe_dev_t *' (aka 'const struct hwpe_dev_t *') to parameter of type 'hwpe_dev_t *' (aka 'struct hwpe_dev_t *') discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers][0m
+  hwpe_task_reg_write(&dev->hwpe_dev, NEUREKA_REG_GVSOC_LOG_FORMAT, format);
+[0;1;32m                      ^~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/third_party/pulp-nnx/util/hwpe.h:33:38: [0m[0;1;30mnote: [0mpassing argument to parameter 'dev' here[0m
+void hwpe_task_reg_write(hwpe_dev_t *dev, int reg, uint32_t value);
+[0;1;32m                                     ^
+[0mIn file included from /app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:6:
+[1m/app/Deeploy/TargetLibraries/third_party/pulp-nnx/neureka/gvsoc/neureka_gvsoc.h:50:23: [0m[0;1;35mwarning: [0m[1mpassing 'const hwpe_dev_t *' (aka 'const struct hwpe_dev_t *') to parameter of type 'hwpe_dev_t *' (aka 'struct hwpe_dev_t *') discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers][0m
+  hwpe_task_reg_write(&dev->hwpe_dev, NEUREKA_REG_GVSOC_LOG_LEVEL,
+[0;1;32m                      ^~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/third_party/pulp-nnx/util/hwpe.h:33:38: [0m[0;1;30mnote: [0mpassing argument to parameter 'dev' here[0m
+void hwpe_task_reg_write(hwpe_dev_t *dev, int reg, uint32_t value);
+[0;1;32m                                     ^
+[0mIn file included from /app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:9:
+[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:98:61: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->cycles > 0 ? (float)stats->instr / stats->cycles : 0.0f);
+[0;1;32m                                                   ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:101:59: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->ld / stats->instr : 0.0f);
+[0;1;32m                                                 ~ ~~~~~~~^~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:101:47: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->ld / stats->instr : 0.0f);
+[0;1;32m                                     ~ ~~~~~~~^~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:103:59: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->st / stats->instr : 0.0f);
+[0;1;32m                                                 ~ ~~~~~~~^~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:103:47: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->st / stats->instr : 0.0f);
+[0;1;32m                                     ~ ~~~~~~~^~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:105:63: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->branch / stats->instr : 0.0f);
+[0;1;32m                                                     ~ ~~~~~~~^~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:105:47: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->branch / stats->instr : 0.0f);
+[0;1;32m                                     ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:107:70: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->branch > 0 ? 100.0f * stats->taken_branch / stats->branch
+[0;1;32m                                                            ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:107:48: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->branch > 0 ? 100.0f * stats->taken_branch / stats->branch
+[0;1;32m                                      ~ ~~~~~~~^~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:110:60: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->rvc / stats->instr : 0.0f);
+[0;1;32m                                                  ~ ~~~~~~~^~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:110:47: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->rvc / stats->instr : 0.0f);
+[0;1;32m                                     ~ ~~~~~~~^~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:118:60: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->ld > 0 ? 100.0f * stats->ld_ext / stats->ld : 0.0f);
+[0;1;32m                                                  ~ ~~~~~~~^~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:118:44: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->ld > 0 ? 100.0f * stats->ld_ext / stats->ld : 0.0f);
+[0;1;32m                                  ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:120:60: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->st > 0 ? 100.0f * stats->st_ext / stats->st : 0.0f);
+[0;1;32m                                                  ~ ~~~~~~~^~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:120:44: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->st > 0 ? 100.0f * stats->st_ext / stats->st : 0.0f);
+[0;1;32m                                  ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:122:66: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->ld_ext > 0 ? (float)stats->ld_ext_cyc / stats->ld_ext : 0.0f);
+[0;1;32m                                                        ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:124:66: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->st_ext > 0 ? (float)stats->st_ext_cyc / stats->st_ext : 0.0f);
+[0;1;32m                                                        ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:1281:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -32,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:1519:7: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_0_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_0_L0_kweight_tensor_ref,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:1530:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_0_RequantizedPwConv_L0_kmul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:1537:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_0_RequantizedPwConv_L0_kadd_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:1595:11: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+          DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_0_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_0_L0_kweight_tensor_ref,
+[0;1;32m          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:1632:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_0_RequantizedPwConv_L0_kmul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:1665:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_0_RequantizedPwConv_L0_kadd_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:1758:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -32,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:1996:7: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_1_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_1_L0_qweight_tensor_ref,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:2007:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_1_RequantizedPwConv_L0_qmul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:2014:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_1_RequantizedPwConv_L0_qadd_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:2072:11: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+          DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_1_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_1_L0_qweight_tensor_ref,
+[0;1;32m          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:2109:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_1_RequantizedPwConv_L0_qmul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:2142:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_1_RequantizedPwConv_L0_qadd_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:2235:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -32,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:2473:7: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_2_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_2_L0_vweight_tensor_ref,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:2484:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_2_RequantizedPwConv_L0_vmul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:2491:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_2_RequantizedPwConv_L0_vadd_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:2549:11: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+          DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_2_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_2_L0_vweight_tensor_ref,
+[0;1;32m          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:2586:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_2_RequantizedPwConv_L0_vmul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:2619:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_2_RequantizedPwConv_L0_vadd_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:3886:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_3_L0_qkadd_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:3893:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_3_L0_qkmul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:3945:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_3_L0_qkadd_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:3978:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_3_L0_qkmul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:4400:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_4_L0_avadd_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:4403:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_4_L0_avmul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:4451:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_4_L0_avadd_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:4478:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_4_L0_avmul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:4727:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -32,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:4966:7: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_5_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_3_L0_outweight_tensor_ref,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:4977:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_5_RequantizedPwConv_L0_outmul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:4984:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_5_RequantizedPwConv_L0_outadd_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:5042:11: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+          DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_5_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_3_L0_outweight_tensor_ref,
+[0;1;32m          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:5079:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_5_RequantizedPwConv_L0_outmul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:5112:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_5_RequantizedPwConv_L0_outadd_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:5355:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -32,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:5594:7: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_6_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_4_L0_ff1weight_tensor_ref,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:5605:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_6_RequantizedPwConv_L0_ff1mul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:5612:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_6_RequantizedPwConv_L0_ff1add_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:5670:11: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+          DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_6_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_4_L0_ff1weight_tensor_ref,
+[0;1;32m          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:5707:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_6_RequantizedPwConv_L0_ff1mul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:5740:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_6_RequantizedPwConv_L0_ff1add_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:5819:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -32,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:6030:7: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_7_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_5_L0_ff2weight_tensor_ref,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:6041:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_7_RequantizedPwConv_L0_ff2mul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:6048:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_7_RequantizedPwConv_L0_ff2add_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:6106:11: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+          DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_7_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_5_L0_ff2weight_tensor_ref,
+[0;1;32m          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:6141:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_7_RequantizedPwConv_L0_ff2mul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:6172:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_7_RequantizedPwConv_L0_ff2add_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:6418:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -32,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:6657:7: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_8_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_6_L1_kweight_tensor_ref,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:6668:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_8_RequantizedPwConv_L1_kmul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:6675:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_8_RequantizedPwConv_L1_kadd_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:6733:11: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+          DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_8_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_6_L1_kweight_tensor_ref,
+[0;1;32m          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:6770:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_8_RequantizedPwConv_L1_kmul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:6803:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_8_RequantizedPwConv_L1_kadd_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:6896:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -32,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:7135:7: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_9_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_7_L1_qweight_tensor_ref,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:7146:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_9_RequantizedPwConv_L1_qmul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:7153:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_9_RequantizedPwConv_L1_qadd_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:7211:11: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+          DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_9_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_7_L1_qweight_tensor_ref,
+[0;1;32m          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:7248:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_9_RequantizedPwConv_L1_qmul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:7281:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_9_RequantizedPwConv_L1_qadd_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:7374:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -32,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:7613:7: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_10_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_8_L1_vweight_tensor_ref,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:7624:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_10_RequantizedPwConv_L1_vmul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:7631:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_10_RequantizedPwConv_L1_vadd_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:7689:11: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+          DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_10_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_8_L1_vweight_tensor_ref,
+[0;1;32m          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:7726:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_10_RequantizedPwConv_L1_vmul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:7759:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_10_RequantizedPwConv_L1_vadd_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:9036:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_11_L1_qkadd_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:9043:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_11_L1_qkmul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:9097:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_11_L1_qkadd_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:9131:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_11_L1_qkmul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:9561:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_12_L1_avadd_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:9564:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_12_L1_avmul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:9614:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_12_L1_avadd_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:9642:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_12_L1_avmul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:9891:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -32,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:10130:7: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_13_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_9_L1_outweight_tensor_ref,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:10141:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_13_RequantizedPwConv_L1_outmul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:10148:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_13_RequantizedPwConv_L1_outadd_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:10206:11: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+          DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_13_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_9_L1_outweight_tensor_ref,
+[0;1;32m          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:10243:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_13_RequantizedPwConv_L1_outmul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:10276:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_13_RequantizedPwConv_L1_outadd_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:10524:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -32,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:10764:7: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_14_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_10_L1_ff1weight_tensor_ref,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:10775:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_14_RequantizedPwConv_L1_ff1mul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:10782:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_14_RequantizedPwConv_L1_ff1add_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:10840:11: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+          DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_14_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_10_L1_ff1weight_tensor_ref,
+[0;1;32m          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:10877:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_14_RequantizedPwConv_L1_ff1mul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:10910:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_14_RequantizedPwConv_L1_ff1add_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:10989:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -32,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:11201:7: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_15_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_11_L1_ff2weight_tensor_ref,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:11212:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_15_RequantizedPwConv_L1_ff2mul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:11219:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_15_RequantizedPwConv_L1_ff2add_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:11277:11: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+          DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_15_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_11_L1_ff2weight_tensor_ref,
+[0;1;32m          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:11312:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_15_RequantizedPwConv_L1_ff2mul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:11343:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_15_RequantizedPwConv_L1_ff2add_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:11589:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -32,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:11828:7: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_16_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_12_L2_kweight_tensor_ref,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:11839:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_16_RequantizedPwConv_L2_kmul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:11846:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_16_RequantizedPwConv_L2_kadd_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:11904:11: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+          DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_16_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_12_L2_kweight_tensor_ref,
+[0;1;32m          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:11941:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_16_RequantizedPwConv_L2_kmul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:11974:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_16_RequantizedPwConv_L2_kadd_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:12067:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -32,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:12306:7: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_17_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_13_L2_qweight_tensor_ref,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:12317:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_17_RequantizedPwConv_L2_qmul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:12324:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_17_RequantizedPwConv_L2_qadd_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:12382:11: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+          DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_17_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_13_L2_qweight_tensor_ref,
+[0;1;32m          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:12419:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_17_RequantizedPwConv_L2_qmul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:12452:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_17_RequantizedPwConv_L2_qadd_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:12545:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -32,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:12784:7: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_18_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_14_L2_vweight_tensor_ref,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:12795:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_18_RequantizedPwConv_L2_vmul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:12802:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_18_RequantizedPwConv_L2_vadd_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:12860:11: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+          DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_18_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_14_L2_vweight_tensor_ref,
+[0;1;32m          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:12897:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_18_RequantizedPwConv_L2_vmul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:12930:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_18_RequantizedPwConv_L2_vadd_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:14207:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_19_L2_qkadd_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:14214:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_19_L2_qkmul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:14268:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_19_L2_qkadd_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:14302:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_19_L2_qkmul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:14732:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_20_L2_avadd_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:14735:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_20_L2_avmul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:14785:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_20_L2_avadd_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:14813:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_20_L2_avmul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:15062:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -32,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:15302:7: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_21_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_15_L2_outweight_tensor_ref,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:15313:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_21_RequantizedPwConv_L2_outmul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:15320:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_21_RequantizedPwConv_L2_outadd_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:15378:11: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+          DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_21_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_15_L2_outweight_tensor_ref,
+[0;1;32m          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:15415:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_21_RequantizedPwConv_L2_outmul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:15448:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_21_RequantizedPwConv_L2_outadd_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:15696:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -32,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:15936:7: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_22_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_16_L2_ff1weight_tensor_ref,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:15947:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_22_RequantizedPwConv_L2_ff1mul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:15954:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_22_RequantizedPwConv_L2_ff1add_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:16012:11: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+          DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_22_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_16_L2_ff1weight_tensor_ref,
+[0;1;32m          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:16049:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_22_RequantizedPwConv_L2_ff1mul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:16082:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_22_RequantizedPwConv_L2_ff1add_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:16161:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -32,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:16373:7: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_23_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_17_L2_ff2weight_tensor_ref,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:16384:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_23_RequantizedPwConv_L2_ff2mul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:16391:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_23_RequantizedPwConv_L2_ff2add_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:16449:11: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+          DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_23_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_17_L2_ff2weight_tensor_ref,
+[0;1;32m          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:16484:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_23_RequantizedPwConv_L2_ff2mul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:16515:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_23_RequantizedPwConv_L2_ff2add_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:16761:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -32,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:17000:7: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_24_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_18_L3_kweight_tensor_ref,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:17011:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_24_RequantizedPwConv_L3_kmul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:17018:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_24_RequantizedPwConv_L3_kadd_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:17076:11: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+          DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_24_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_18_L3_kweight_tensor_ref,
+[0;1;32m          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:17113:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_24_RequantizedPwConv_L3_kmul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:17146:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_24_RequantizedPwConv_L3_kadd_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:17239:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -32,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:17478:7: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_25_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_19_L3_qweight_tensor_ref,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:17489:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_25_RequantizedPwConv_L3_qmul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:17496:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_25_RequantizedPwConv_L3_qadd_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:17554:11: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+          DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_25_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_19_L3_qweight_tensor_ref,
+[0;1;32m          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:17591:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_25_RequantizedPwConv_L3_qmul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:17624:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_25_RequantizedPwConv_L3_qadd_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:17717:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -32,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:17956:7: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_26_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_20_L3_vweight_tensor_ref,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:17967:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_26_RequantizedPwConv_L3_vmul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:17974:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_26_RequantizedPwConv_L3_vadd_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:18032:11: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+          DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_26_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_20_L3_vweight_tensor_ref,
+[0;1;32m          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:18069:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_26_RequantizedPwConv_L3_vmul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:18102:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_26_RequantizedPwConv_L3_vadd_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:19379:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_27_L3_qkadd_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:19386:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_27_L3_qkmul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:19440:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_27_L3_qkadd_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:19474:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_27_L3_qkmul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:19904:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_28_L3_avadd_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:19907:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_28_L3_avmul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:19957:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_28_L3_avadd_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:19985:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__MERGE_GEMM_MATMUL_RQ_PASS_28_L3_avmul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:20234:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -32,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:20474:7: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_29_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_21_L3_outweight_tensor_ref,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:20485:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_29_RequantizedPwConv_L3_outmul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:20492:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_29_RequantizedPwConv_L3_outadd_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:20550:11: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+          DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_29_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_21_L3_outweight_tensor_ref,
+[0;1;32m          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:20587:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_29_RequantizedPwConv_L3_outmul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:20620:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_29_RequantizedPwConv_L3_outadd_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:20868:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -32,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:21108:7: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_30_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_22_L3_ff1weight_tensor_ref,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:21119:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_30_RequantizedPwConv_L3_ff1mul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:21126:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_30_RequantizedPwConv_L3_ff1add_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:21184:11: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+          DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_30_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_22_L3_ff1weight_tensor_ref,
+[0;1;32m          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:21221:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_30_RequantizedPwConv_L3_ff1mul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:21254:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_30_RequantizedPwConv_L3_ff1add_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:21333:39: [0m[0;1;35mwarning: [0m[1mimplicit conversion changes signedness: 'int' to 'uint32_t' (aka 'unsigned int') [-Wsign-conversion][0m
+              .weight_offset_factor = -32,
+[0;1;32m                                      ^~~
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:21545:7: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_31_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_23_L3_ff2weight_tensor_ref,
+[0;1;32m      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:21556:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_31_RequantizedPwConv_L3_ff2mul_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:21563:36: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+  pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_31_RequantizedPwConv_L3_ff2add_tensor_ref,
+[0;1;32m                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:21621:11: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+          DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_31_RequantizedPwConv__NEUREKA_ADJUST_WEIGHT_MEMORY_LAYOUT_PASS_23_L3_ff2weight_tensor_ref,
+[0;1;32m          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:21656:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_31_RequantizedPwConv_L3_ff2mul_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:21687:40: [0m[0;1;35mwarning: [0m[1mincompatible pointer to integer conversion passing 'void *' to parameter of type 'uint32_t' (aka 'unsigned int') [-Wint-conversion][0m
+      pi_cl_ram_copy_2d(get_ram_ptr(), DeeployNetwork_TILING_CODEGEN_L2__REQUANTIZED_GEMM_TO_PW_PASS_31_RequantizedPwConv_L3_ff2add_tensor_ref,
+[0;1;32m                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m[1m/app/install/pulp-sdk/rtos/pmsis/pmsis_bsp/include/bsp/ram.h:633:12: [0m[0;1;30mnote: [0mpassing argument to parameter 'pi_ram_addr' here[0m
+  uint32_t pi_ram_addr, void *addr, uint32_t size, uint32_t stride,
+[0;1;32m           ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:21991:9: [0m[0;1;35mwarning: [0m[1munused variable 'DeeployNetwork_L3_sm_isoftmax_lastDimBuffer' [-Wunused-variable][0m
+  void *DeeployNetwork_L3_sm_isoftmax_lastDimBuffer;
+[0;1;32m        ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:21989:9: [0m[0;1;35mwarning: [0m[1munused variable 'DeeployNetwork_L1_sm_isoftmax_lastDimBuffer' [-Wunused-variable][0m
+  void *DeeployNetwork_L1_sm_isoftmax_lastDimBuffer;
+[0;1;32m        ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:21990:9: [0m[0;1;35mwarning: [0m[1munused variable 'DeeployNetwork_L2_sm_isoftmax_lastDimBuffer' [-Wunused-variable][0m
+  void *DeeployNetwork_L2_sm_isoftmax_lastDimBuffer;
+[0;1;32m        ^
+[0m[1m/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.c:21988:9: [0m[0;1;35mwarning: [0m[1munused variable 'DeeployNetwork_L0_sm_isoftmax_lastDimBuffer' [-Wunused-variable][0m
+  void *DeeployNetwork_L0_sm_isoftmax_lastDimBuffer;
+[0;1;32m        ^
+[0m224 warnings generated.
+[100%] Built target network
+Consolidate compiler generated dependencies of target TinyStories_4L_AR32
+[100%] Building C object DeeployTest/Platforms/Siracusa/CMakeFiles/TinyStories_4L_AR32.dir/src/deeploytest.c.obj
+In file included from /app/Deeploy/DeeployTest/Platforms/Siracusa/src/deeploytest.c:8:
+In file included from /app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.h:9:
+[1m/app/Deeploy/TargetLibraries/third_party/pulp-nnx/neureka/gvsoc/neureka_gvsoc.h:45:23: [0m[0;1;35mwarning: [0m[1mpassing 'const hwpe_dev_t *' (aka 'const struct hwpe_dev_t *') to parameter of type 'hwpe_dev_t *' (aka 'struct hwpe_dev_t *') discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers][0m
+  hwpe_task_reg_write(&dev->hwpe_dev, NEUREKA_REG_GVSOC_LOG_LEVEL, log_level);
+[0;1;32m                      ^~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/third_party/pulp-nnx/util/hwpe.h:33:38: [0m[0;1;30mnote: [0mpassing argument to parameter 'dev' here[0m
+void hwpe_task_reg_write(hwpe_dev_t *dev, int reg, uint32_t value);
+[0;1;32m                                     ^
+[0mIn file included from /app/Deeploy/DeeployTest/Platforms/Siracusa/src/deeploytest.c:8:
+In file included from /app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.h:9:
+[1m/app/Deeploy/TargetLibraries/third_party/pulp-nnx/neureka/gvsoc/neureka_gvsoc.h:46:23: [0m[0;1;35mwarning: [0m[1mpassing 'const hwpe_dev_t *' (aka 'const struct hwpe_dev_t *') to parameter of type 'hwpe_dev_t *' (aka 'struct hwpe_dev_t *') discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers][0m
+  hwpe_task_reg_write(&dev->hwpe_dev, NEUREKA_REG_GVSOC_LOG_FORMAT, format);
+[0;1;32m                      ^~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/third_party/pulp-nnx/util/hwpe.h:33:38: [0m[0;1;30mnote: [0mpassing argument to parameter 'dev' here[0m
+void hwpe_task_reg_write(hwpe_dev_t *dev, int reg, uint32_t value);
+[0;1;32m                                     ^
+[0mIn file included from /app/Deeploy/DeeployTest/Platforms/Siracusa/src/deeploytest.c:8:
+In file included from /app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.h:9:
+[1m/app/Deeploy/TargetLibraries/third_party/pulp-nnx/neureka/gvsoc/neureka_gvsoc.h:50:23: [0m[0;1;35mwarning: [0m[1mpassing 'const hwpe_dev_t *' (aka 'const struct hwpe_dev_t *') to parameter of type 'hwpe_dev_t *' (aka 'struct hwpe_dev_t *') discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers][0m
+  hwpe_task_reg_write(&dev->hwpe_dev, NEUREKA_REG_GVSOC_LOG_LEVEL,
+[0;1;32m                      ^~~~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/third_party/pulp-nnx/util/hwpe.h:33:38: [0m[0;1;30mnote: [0mpassing argument to parameter 'dev' here[0m
+void hwpe_task_reg_write(hwpe_dev_t *dev, int reg, uint32_t value);
+[0;1;32m                                     ^
+[0mIn file included from /app/Deeploy/DeeployTest/Platforms/Siracusa/src/deeploytest.c:8:
+In file included from /app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32/Network.h:12:
+[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:98:61: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->cycles > 0 ? (float)stats->instr / stats->cycles : 0.0f);
+[0;1;32m                                                   ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:101:59: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->ld / stats->instr : 0.0f);
+[0;1;32m                                                 ~ ~~~~~~~^~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:101:47: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->ld / stats->instr : 0.0f);
+[0;1;32m                                     ~ ~~~~~~~^~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:103:59: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->st / stats->instr : 0.0f);
+[0;1;32m                                                 ~ ~~~~~~~^~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:103:47: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->st / stats->instr : 0.0f);
+[0;1;32m                                     ~ ~~~~~~~^~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:105:63: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->branch / stats->instr : 0.0f);
+[0;1;32m                                                     ~ ~~~~~~~^~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:105:47: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->branch / stats->instr : 0.0f);
+[0;1;32m                                     ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:107:70: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->branch > 0 ? 100.0f * stats->taken_branch / stats->branch
+[0;1;32m                                                            ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:107:48: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->branch > 0 ? 100.0f * stats->taken_branch / stats->branch
+[0;1;32m                                      ~ ~~~~~~~^~~~~~~~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:110:60: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->rvc / stats->instr : 0.0f);
+[0;1;32m                                                  ~ ~~~~~~~^~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:110:47: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->instr > 0 ? 100.0f * stats->rvc / stats->instr : 0.0f);
+[0;1;32m                                     ~ ~~~~~~~^~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:118:60: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->ld > 0 ? 100.0f * stats->ld_ext / stats->ld : 0.0f);
+[0;1;32m                                                  ~ ~~~~~~~^~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:118:44: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->ld > 0 ? 100.0f * stats->ld_ext / stats->ld : 0.0f);
+[0;1;32m                                  ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:120:60: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->st > 0 ? 100.0f * stats->st_ext / stats->st : 0.0f);
+[0;1;32m                                                  ~ ~~~~~~~^~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:120:44: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->st > 0 ? 100.0f * stats->st_ext / stats->st : 0.0f);
+[0;1;32m                                  ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:122:66: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->ld_ext > 0 ? (float)stats->ld_ext_cyc / stats->ld_ext : 0.0f);
+[0;1;32m                                                        ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/TargetLibraries/PULPOpen/inc/perf_utils.h:124:66: [0m[0;1;35mwarning: [0m[1mimplicit conversion from 'unsigned int' to 'float' may lose precision [-Wimplicit-int-float-conversion][0m
+           stats->st_ext > 0 ? (float)stats->st_ext_cyc / stats->st_ext : 0.0f);
+[0;1;32m                                                        ~ ~~~~~~~^~~~~~
+[0m[1m/app/Deeploy/DeeployTest/Platforms/Siracusa/src/deeploytest.c:44:46: [0m[0;1;35mwarning: [0m[1mimplicit declaration of function 'isnan' is invalid in C99 [-Wimplicit-function-declaration][0m
+      if ((diff < -1e-4) || (diff > 1e-4) || isnan(diff)) {
+[0;1;32m                                             ^
+[0m21 warnings generated.
+[100%] Linking C executable ../../../bin/TinyStories_4L_AR32
+clang-15: [0;1;35mwarning: [0m[1margument unused during compilation: '-nostartfiles' [-Wunused-command-line-argument][0m
+/app/install/llvm/bin/llvm-objdump: warning: '/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/build_master/bin/TinyStories_4L_AR32': failed to find source /app/toolchain/picolibc/build-rv32imf/../newlib/libc/string/memchr.c
+[100%] Built target TinyStories_4L_AR32
+
+[1m[96m═══════════════════════════════════════════════════════════════[0m
+[1m[96m                    Deeploy Test Configuration                 [0m
+[1m[96m═══════════════════════════════════════════════════════════════[0m
+
+[1mTest Configuration:[0m
+  Test Name           : TinyStories_4L_AR32
+  Test Directory      : /tmp/custom_models/TinyStories_4L_AR32
+  Generation Directory: /app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/TinyStories_4L_AR32
+  Build Directory     : /app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/build_master
+
+[1mPlatform Configuration:[0m
+  Platform            : Siracusa_w_neureka
+  Simulator           : gvsoc
+  Tiling Enabled      : Yes
+
+[1mBuild Configuration:[0m
+  Toolchain           : LLVM
+  Toolchain Directory : /app/install/llvm
+  CMake Arguments     : -DNUM_CORES=8
+
+[1mRuntime Configuration:[0m
+  Verbosity Level     : 0
+  Debug Mode          : Disabled
+  Generation Arguments: --defaultMemLevel=L3 --doublebuffer --l1=60000 --memAllocStrategy=TetrisRandom --searchStrategy=random-max
+
+[1m[96m═══════════════════════════════════════════════════════════════[0m
+
+[  1%] Built target pulp-nnx
+[  6%] Built target deeploybasic
+[ 10%] Built target pulp-sdk
+[ 97%] Built target pulp-nn-mixed
+[100%] Built target deeploypulp
+Consolidate compiler generated dependencies of target network
+[100%] Built target network
+Consolidate compiler generated dependencies of target TinyStories_4L_AR32
+[100%] Built target TinyStories_4L_AR32
+[100%] POST_BUILD
+Error copying file (if different) from "/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/build_master/*.bin" to "/app/Deeploy/DeeployTest/TEST_SIRACUSA_W_NEUREKA/build_master/gvsoc_workdir/".
+HELLO WORLD:
+Intializing
+Initialized
+Input copied
+Output:
+Runtime: 4150571 cycles
+Errors: 0 out of 256
+[100%] Built target gvsoc_TinyStories_4L_AR32
+
+[92m✓ Test TinyStories_4L_AR32 PASSED - No errors found[0m
+[92m  Runtime: 4150571 cycles[0m

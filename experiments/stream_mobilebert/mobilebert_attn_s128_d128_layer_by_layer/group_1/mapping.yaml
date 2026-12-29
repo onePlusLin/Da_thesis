@@ -1,0 +1,17 @@
+layers:
+- name: proj_q
+  core_allocation:
+  - - 0
+    - 1
+    - 2
+    - 3
+  inter_core_tiling:
+  - - dim: D2
+      split: 4
+fused_groups:
+- name: Fused_Group_1
+  layers:
+  - proj_q
+  intra_core_tiling:
+  - dim: proj_q.D4
+    tile: 32

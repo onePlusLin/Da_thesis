@@ -1,0 +1,4408 @@
+{
+    "nodes": [
+        {
+            "node_id": 0,
+            "name": "L00",
+            "start": 2048,
+            "end": 4096,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "0": 0,
+                "1": 0
+            }
+        },
+        {
+            "node_id": 2,
+            "name": "L02",
+            "start": 28944,
+            "end": 30992,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "3": 0,
+                "4": 0
+            }
+        },
+        {
+            "node_id": 3,
+            "name": "L03",
+            "start": 30992,
+            "end": 33040,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "4": 0,
+                "5": 0,
+                "6": 0
+            }
+        },
+        {
+            "node_id": 4,
+            "name": "L04",
+            "start": 33040,
+            "end": 35088,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "6": 0,
+                "7": 0
+            }
+        },
+        {
+            "node_id": 5,
+            "name": "L05",
+            "start": 35088,
+            "end": 37136,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "7": 0,
+                "8": 0
+            }
+        },
+        {
+            "node_id": 6,
+            "name": "L06",
+            "start": 37136,
+            "end": 39184,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "8": 0,
+                "9": 0
+            }
+        },
+        {
+            "node_id": 7,
+            "name": "L07",
+            "start": 0,
+            "end": 2048,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "0": 0,
+                "10": 0
+            }
+        },
+        {
+            "node_id": 9,
+            "name": "L09",
+            "start": 14608,
+            "end": 16656,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "12": 0,
+                "13": 0
+            }
+        },
+        {
+            "node_id": 10,
+            "name": "L10",
+            "start": 16656,
+            "end": 18704,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "13": 0,
+                "14": 0,
+                "15": 0
+            }
+        },
+        {
+            "node_id": 11,
+            "name": "L11",
+            "start": 18704,
+            "end": 20752,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "15": 0,
+                "16": 0
+            }
+        },
+        {
+            "node_id": 12,
+            "name": "L12",
+            "start": 20752,
+            "end": 22800,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "16": 0,
+                "17": 0
+            }
+        },
+        {
+            "node_id": 13,
+            "name": "L13",
+            "start": 22800,
+            "end": 24848,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "17": 0,
+                "18": 0
+            }
+        },
+        {
+            "node_id": 14,
+            "name": "L14",
+            "start": 24848,
+            "end": 26896,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "18": 0,
+                "19": 0
+            }
+        },
+        {
+            "node_id": 15,
+            "name": "L15",
+            "start": 26896,
+            "end": 28944,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "19": 0,
+                "20": 0
+            }
+        },
+        {
+            "node_id": 16,
+            "name": "L16",
+            "start": 39184,
+            "end": 71952,
+            "device": 0,
+            "super": false,
+            "chunks": 8,
+            "total_chunks": 8,
+            "tensors_segments": {
+                "9": 0,
+                "20": 0,
+                "21": 0
+            }
+        },
+        {
+            "node_id": 17,
+            "name": "L17",
+            "start": 71952,
+            "end": 74000,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "21": 0,
+                "22": 0
+            }
+        },
+        {
+            "node_id": 18,
+            "name": "L18",
+            "start": 74000,
+            "end": 76048,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "22": 0,
+                "23": 0,
+                "24": 0
+            }
+        },
+        {
+            "node_id": 19,
+            "name": "L19",
+            "start": 76048,
+            "end": 77048,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "24": 0,
+                "25": 0
+            }
+        },
+        {
+            "node_id": 20,
+            "name": "L20",
+            "start": 77048,
+            "end": 79096,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "25": 0,
+                "26": 0
+            }
+        },
+        {
+            "node_id": 21,
+            "name": "L21",
+            "start": 4096,
+            "end": 6144,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "0": 0,
+                "27": 0
+            }
+        },
+        {
+            "node_id": 23,
+            "name": "L23",
+            "start": 79096,
+            "end": 81144,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "29": 0,
+                "30": 0
+            }
+        },
+        {
+            "node_id": 24,
+            "name": "L24",
+            "start": 81144,
+            "end": 83192,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "30": 0,
+                "31": 0,
+                "32": 0
+            }
+        },
+        {
+            "node_id": 25,
+            "name": "L25",
+            "start": 83192,
+            "end": 85240,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "32": 0,
+                "33": 0
+            }
+        },
+        {
+            "node_id": 26,
+            "name": "L26",
+            "start": 85240,
+            "end": 87288,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "33": 0,
+                "34": 0
+            }
+        },
+        {
+            "node_id": 27,
+            "name": "L27",
+            "start": 87288,
+            "end": 89336,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "34": 0,
+                "35": 0
+            }
+        },
+        {
+            "node_id": 28,
+            "name": "L28",
+            "start": 89336,
+            "end": 91384,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "35": 0,
+                "36": 0
+            }
+        },
+        {
+            "node_id": 29,
+            "name": "L29",
+            "start": 91384,
+            "end": 93432,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "36": 0,
+                "37": 0
+            }
+        },
+        {
+            "node_id": 30,
+            "name": "L30",
+            "start": 93432,
+            "end": 126200,
+            "device": 0,
+            "super": false,
+            "chunks": 8,
+            "total_chunks": 8,
+            "tensors_segments": {
+                "26": 0,
+                "37": 0,
+                "38": 0
+            }
+        },
+        {
+            "node_id": 31,
+            "name": "L31",
+            "start": 126200,
+            "end": 128248,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "38": 0,
+                "39": 0
+            }
+        },
+        {
+            "node_id": 32,
+            "name": "L32",
+            "start": 128248,
+            "end": 130296,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "39": 0,
+                "40": 0
+            }
+        },
+        {
+            "node_id": 33,
+            "name": "L33",
+            "start": 130296,
+            "end": 132344,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "40": 0,
+                "41": 0
+            }
+        },
+        {
+            "node_id": 34,
+            "name": "L34",
+            "start": 132344,
+            "end": 134392,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "41": 0,
+                "42": 0
+            }
+        },
+        {
+            "node_id": 36,
+            "name": "L36",
+            "start": 146952,
+            "end": 149000,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "44": 0,
+                "45": 0
+            }
+        },
+        {
+            "node_id": 37,
+            "name": "L37",
+            "start": 149000,
+            "end": 151048,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "45": 0,
+                "46": 0,
+                "47": 0
+            }
+        },
+        {
+            "node_id": 38,
+            "name": "L38",
+            "start": 151048,
+            "end": 153096,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "0": 0,
+                "47": 0,
+                "48": 0
+            }
+        },
+        {
+            "node_id": 39,
+            "name": "L39",
+            "start": 153096,
+            "end": 154096,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "48": 0,
+                "49": 0
+            }
+        },
+        {
+            "node_id": 40,
+            "name": "L40",
+            "start": 157112,
+            "end": 158112,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "48": 0,
+                "49": 0,
+                "50": 0
+            }
+        },
+        {
+            "node_id": 41,
+            "name": "L41",
+            "start": 154096,
+            "end": 155096,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "48": 0,
+                "49": 0,
+                "52": 0
+            }
+        },
+        {
+            "node_id": 42,
+            "name": "L42",
+            "start": 155096,
+            "end": 155112,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "52": 0,
+                "53": 0,
+                "54": 0
+            }
+        },
+        {
+            "node_id": 43,
+            "name": "L43",
+            "start": 155112,
+            "end": 156112,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "54": 0,
+                "55": 0
+            }
+        },
+        {
+            "node_id": 44,
+            "name": "L44",
+            "start": 156112,
+            "end": 157112,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "51": 0,
+                "55": 0,
+                "56": 0
+            }
+        },
+        {
+            "node_id": 45,
+            "name": "L45",
+            "start": 158112,
+            "end": 160160,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "50": 0,
+                "56": 0,
+                "57": 0
+            }
+        },
+        {
+            "node_id": 46,
+            "name": "L46",
+            "start": 160160,
+            "end": 162208,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "57": 0,
+                "58": 0,
+                "59": 0
+            }
+        },
+        {
+            "node_id": 47,
+            "name": "L47",
+            "start": 162208,
+            "end": 164256,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "59": 0,
+                "60": 0,
+                "61": 0
+            }
+        },
+        {
+            "node_id": 48,
+            "name": "L48",
+            "start": 164256,
+            "end": 166304,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "61": 0,
+                "62": 0
+            }
+        },
+        {
+            "node_id": 50,
+            "name": "L50",
+            "start": 216544,
+            "end": 224736,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "64": 0,
+                "65": 0
+            }
+        },
+        {
+            "node_id": 51,
+            "name": "L51",
+            "start": 224736,
+            "end": 232928,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "65": 0,
+                "66": 0,
+                "67": 0
+            }
+        },
+        {
+            "node_id": 52,
+            "name": "L52",
+            "start": 232928,
+            "end": 241120,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "67": 0,
+                "68": 0
+            }
+        },
+        {
+            "node_id": 53,
+            "name": "L53",
+            "start": 241120,
+            "end": 249312,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "68": 0,
+                "69": 0
+            }
+        },
+        {
+            "node_id": 55,
+            "name": "L55",
+            "start": 299712,
+            "end": 301760,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "71": 0,
+                "72": 0
+            }
+        },
+        {
+            "node_id": 56,
+            "name": "L56",
+            "start": 301760,
+            "end": 303808,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "72": 0,
+                "73": 0,
+                "74": 0
+            }
+        },
+        {
+            "node_id": 57,
+            "name": "L57",
+            "start": 303808,
+            "end": 305856,
+            "device": 0,
+            "super": false,
+            "chunks": 1,
+            "total_chunks": 1,
+            "tensors_segments": {
+                "48": 0,
+                "74": 0,
+                "75": 0
+            }
+        },
+        {
+            "node_id": 58,
+            "name": "L58",
+            "start": 14337,
+            "end": 26625,
+            "device": 1,
+            "super": false,
+            "chunks": 48,
+            "total_chunks": 128,
+            "tensors_segments": {
+                "1": 0,
+                "2": 0,
+                "3": 0
+            }
+        },
+        {
+            "node_id": 59,
+            "name": "L59",
+            "start": 2049,
+            "end": 14337,
+            "device": 1,
+            "super": false,
+            "chunks": 48,
+            "total_chunks": 128,
+            "tensors_segments": {
+                "10": 0,
+                "11": 0,
+                "12": 0
+            }
+        },
+        {
+            "node_id": 60,
+            "name": "L60",
+            "start": 26625,
+            "end": 59393,
+            "device": 1,
+            "super": false,
+            "chunks": 128,
+            "total_chunks": 128,
+            "tensors_segments": {
+                "27": 0,
+                "28": 0,
+                "29": 0
+            }
+        },
+        {
+            "node_id": 61,
+            "name": "L61",
+            "start": 134392,
+            "end": 146680,
+            "device": 1,
+            "super": false,
+            "chunks": 48,
+            "total_chunks": 128,
+            "tensors_segments": {
+                "42": 0,
+                "43": 0,
+                "44": 0
+            }
+        },
+        {
+            "node_id": 62,
+            "name": "L62",
+            "start": 166304,
+            "end": 215456,
+            "device": 1,
+            "super": false,
+            "chunks": 192,
+            "total_chunks": 512,
+            "tensors_segments": {
+                "62": 0,
+                "63": 0,
+                "64": 0
+            }
+        },
+        {
+            "node_id": 63,
+            "name": "L63",
+            "start": 249312,
+            "end": 298464,
+            "device": 1,
+            "super": false,
+            "chunks": 48,
+            "total_chunks": 128,
+            "tensors_segments": {
+                "69": 0,
+                "70": 0,
+                "71": 0
+            }
+        },
+        {
+            "node_id": 66,
+            "name": "L66",
+            "start": 14608,
+            "end": 27168,
+            "device": 2,
+            "super": false,
+            "chunks": 80,
+            "total_chunks": 128,
+            "tensors_segments": {
+                "1": 0,
+                "2": 0,
+                "3": 0
+            }
+        },
+        {
+            "node_id": 67,
+            "name": "L67",
+            "start": 2048,
+            "end": 14608,
+            "device": 2,
+            "super": false,
+            "chunks": 80,
+            "total_chunks": 128,
+            "tensors_segments": {
+                "10": 0,
+                "11": 0,
+                "12": 0
+            }
+        },
+        {
+            "node_id": 69,
+            "name": "L69",
+            "start": 134392,
+            "end": 146952,
+            "device": 2,
+            "super": false,
+            "chunks": 80,
+            "total_chunks": 128,
+            "tensors_segments": {
+                "42": 0,
+                "43": 0,
+                "44": 0
+            }
+        },
+        {
+            "node_id": 70,
+            "name": "L70",
+            "start": 166304,
+            "end": 216544,
+            "device": 2,
+            "super": false,
+            "chunks": 320,
+            "total_chunks": 512,
+            "tensors_segments": {
+                "62": 0,
+                "63": 0,
+                "64": 0
+            }
+        },
+        {
+            "node_id": 71,
+            "name": "L71",
+            "start": 249312,
+            "end": 299712,
+            "device": 2,
+            "super": false,
+            "chunks": 80,
+            "total_chunks": 128,
+            "tensors_segments": {
+                "69": 0,
+                "70": 0,
+                "71": 0
+            }
+        }
+    ],
+    "comm": [],
+    "tensors": [
+        {
+            "id": 0,
+            "static_in_l2": true,
+            "static_in_l3": false,
+            "l2_offsets": [],
+            "l3_offsets": []
+        },
+        {
+            "id": 1,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 2,
+            "static_in_l2": true,
+            "static_in_l3": false,
+            "l2_offsets": [],
+            "l3_offsets": []
+        },
+        {
+            "id": 3,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 4,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 5,
+            "static_in_l2": true,
+            "static_in_l3": false,
+            "l2_offsets": [],
+            "l3_offsets": []
+        },
+        {
+            "id": 6,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 7,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 8,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 9,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 10,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 11,
+            "static_in_l2": true,
+            "static_in_l3": false,
+            "l2_offsets": [],
+            "l3_offsets": []
+        },
+        {
+            "id": 12,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 13,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 14,
+            "static_in_l2": true,
+            "static_in_l3": false,
+            "l2_offsets": [],
+            "l3_offsets": []
+        },
+        {
+            "id": 15,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 16,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 17,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 18,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 19,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 20,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 21,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 22,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 23,
+            "static_in_l2": true,
+            "static_in_l3": false,
+            "l2_offsets": [],
+            "l3_offsets": []
+        },
+        {
+            "id": 24,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 25,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 26,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 27,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 28,
+            "static_in_l2": true,
+            "static_in_l3": false,
+            "l2_offsets": [],
+            "l3_offsets": []
+        },
+        {
+            "id": 29,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 30,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 31,
+            "static_in_l2": true,
+            "static_in_l3": false,
+            "l2_offsets": [],
+            "l3_offsets": []
+        },
+        {
+            "id": 32,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 33,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 34,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 35,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 36,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 37,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 38,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 39,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 40,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 41,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 42,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 43,
+            "static_in_l2": true,
+            "static_in_l3": false,
+            "l2_offsets": [],
+            "l3_offsets": []
+        },
+        {
+            "id": 44,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 45,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 46,
+            "static_in_l2": true,
+            "static_in_l3": false,
+            "l2_offsets": [],
+            "l3_offsets": []
+        },
+        {
+            "id": 47,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 48,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 49,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 50,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 51,
+            "static_in_l2": true,
+            "static_in_l3": false,
+            "l2_offsets": [],
+            "l3_offsets": []
+        },
+        {
+            "id": 52,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 53,
+            "static_in_l2": true,
+            "static_in_l3": false,
+            "l2_offsets": [],
+            "l3_offsets": []
+        },
+        {
+            "id": 54,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 55,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 56,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 57,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 58,
+            "static_in_l2": true,
+            "static_in_l3": false,
+            "l2_offsets": [],
+            "l3_offsets": []
+        },
+        {
+            "id": 59,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 60,
+            "static_in_l2": true,
+            "static_in_l3": false,
+            "l2_offsets": [],
+            "l3_offsets": []
+        },
+        {
+            "id": 61,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 62,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 63,
+            "static_in_l2": true,
+            "static_in_l3": false,
+            "l2_offsets": [],
+            "l3_offsets": []
+        },
+        {
+            "id": 64,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 65,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 66,
+            "static_in_l2": true,
+            "static_in_l3": false,
+            "l2_offsets": [],
+            "l3_offsets": []
+        },
+        {
+            "id": 67,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 68,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 69,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 70,
+            "static_in_l2": true,
+            "static_in_l3": false,
+            "l2_offsets": [],
+            "l3_offsets": []
+        },
+        {
+            "id": 71,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 72,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 73,
+            "static_in_l2": true,
+            "static_in_l3": false,
+            "l2_offsets": [],
+            "l3_offsets": []
+        },
+        {
+            "id": 74,
+            "static_in_l2": false,
+            "static_in_l3": false,
+            "l2_offsets": [
+                0
+            ],
+            "l3_offsets": []
+        },
+        {
+            "id": 75,
+            "static_in_l2": true,
+            "static_in_l3": false,
+            "l2_offsets": [],
+            "l3_offsets": []
+        }
+    ],
+    "tensor_l2": [
+        {
+            "tensor_id": 1,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 3,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 128,
+            "total_chunks": 128
+        },
+        {
+            "tensor_id": 4,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 6,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 7,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 8,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 9,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 10,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 12,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 128,
+            "total_chunks": 128
+        },
+        {
+            "tensor_id": 13,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 15,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 16,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 17,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 18,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 19,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 20,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 21,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 8,
+            "total_chunks": 8
+        },
+        {
+            "tensor_id": 22,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 24,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 25,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 26,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 27,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 29,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 128,
+            "total_chunks": 128
+        },
+        {
+            "tensor_id": 30,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 32,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 33,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 34,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 35,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 36,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 37,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 38,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 8,
+            "total_chunks": 8
+        },
+        {
+            "tensor_id": 39,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 40,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 41,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 42,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 44,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 128,
+            "total_chunks": 128
+        },
+        {
+            "tensor_id": 45,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 47,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 48,
+            "start": 0,
+            "end": 305856,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 49,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 16,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 50,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 52,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 16,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 54,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 16,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 55,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 16,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 56,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 16,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 57,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 59,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 61,
+            "start": 0,
+            "end": 201464,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 62,
+            "start": 0,
+            "end": 216544,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 64,
+            "start": 0,
+            "end": 224736,
+            "addr_start": 0,
+            "size": 8192,
+            "type": "intermediate",
+            "chunks": 512,
+            "total_chunks": 512
+        },
+        {
+            "tensor_id": 65,
+            "start": 0,
+            "end": 232928,
+            "addr_start": 0,
+            "size": 8192,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 67,
+            "start": 0,
+            "end": 241120,
+            "addr_start": 0,
+            "size": 8192,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 68,
+            "start": 0,
+            "end": 249312,
+            "addr_start": 0,
+            "size": 8192,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 69,
+            "start": 0,
+            "end": 299712,
+            "addr_start": 0,
+            "size": 8192,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 71,
+            "start": 0,
+            "end": 301760,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 128,
+            "total_chunks": 128
+        },
+        {
+            "tensor_id": 72,
+            "start": 0,
+            "end": 303808,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 74,
+            "start": 0,
+            "end": 305856,
+            "addr_start": 0,
+            "size": 2048,
+            "type": "intermediate",
+            "chunks": 1,
+            "total_chunks": 1
+        }
+    ],
+    "tensor_static_l2": [
+        {
+            "tensor_id": 0,
+            "size": 2048,
+            "type": "input",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 2,
+            "size": 16384,
+            "type": "const",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 5,
+            "size": 128,
+            "type": "const",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 11,
+            "size": 16384,
+            "type": "const",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 14,
+            "size": 128,
+            "type": "const",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 23,
+            "size": 1,
+            "type": "const",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 28,
+            "size": 16384,
+            "type": "const",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 31,
+            "size": 128,
+            "type": "const",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 43,
+            "size": 16384,
+            "type": "const",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 46,
+            "size": 128,
+            "type": "const",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 51,
+            "size": 1,
+            "type": "const",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 53,
+            "size": 1,
+            "type": "const",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 58,
+            "size": 128,
+            "type": "const",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 60,
+            "size": 128,
+            "type": "const",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 63,
+            "size": 65536,
+            "type": "const",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 66,
+            "size": 512,
+            "type": "const",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 70,
+            "size": 65536,
+            "type": "const",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 73,
+            "size": 128,
+            "type": "const",
+            "chunks": 1,
+            "total_chunks": 1
+        },
+        {
+            "tensor_id": 75,
+            "size": 2048,
+            "type": "output",
+            "chunks": 1,
+            "total_chunks": 1
+        }
+    ],
+    "tensor_l3": [],
+    "tensor_static_l3": [],
+    "addr_scale": 2,
+    "time_scale": 1,
+    "graph": {
+        "nodes": [
+            {
+                "id": 0,
+                "total_chunks": 1,
+                "children": [
+                    1,
+                    58,
+                    66
+                ],
+                "inp_tensors": [
+                    0
+                ],
+                "out_tensors": [
+                    1
+                ]
+            },
+            {
+                "id": 1,
+                "total_chunks": 128,
+                "children": [
+                    2
+                ],
+                "inp_tensors": [
+                    1,
+                    2
+                ],
+                "out_tensors": [
+                    3
+                ]
+            },
+            {
+                "id": 2,
+                "total_chunks": 1,
+                "children": [
+                    3
+                ],
+                "inp_tensors": [
+                    3
+                ],
+                "out_tensors": [
+                    4
+                ]
+            },
+            {
+                "id": 3,
+                "total_chunks": 1,
+                "children": [
+                    4
+                ],
+                "inp_tensors": [
+                    4,
+                    5
+                ],
+                "out_tensors": [
+                    6
+                ]
+            },
+            {
+                "id": 4,
+                "total_chunks": 1,
+                "children": [
+                    5
+                ],
+                "inp_tensors": [
+                    6
+                ],
+                "out_tensors": [
+                    7
+                ]
+            },
+            {
+                "id": 5,
+                "total_chunks": 1,
+                "children": [
+                    6
+                ],
+                "inp_tensors": [
+                    7
+                ],
+                "out_tensors": [
+                    8
+                ]
+            },
+            {
+                "id": 6,
+                "total_chunks": 1,
+                "children": [
+                    16,
+                    72,
+                    64
+                ],
+                "inp_tensors": [
+                    8
+                ],
+                "out_tensors": [
+                    9
+                ]
+            },
+            {
+                "id": 7,
+                "total_chunks": 1,
+                "children": [
+                    8,
+                    67,
+                    59
+                ],
+                "inp_tensors": [
+                    0
+                ],
+                "out_tensors": [
+                    10
+                ]
+            },
+            {
+                "id": 8,
+                "total_chunks": 128,
+                "children": [
+                    9
+                ],
+                "inp_tensors": [
+                    10,
+                    11
+                ],
+                "out_tensors": [
+                    12
+                ]
+            },
+            {
+                "id": 9,
+                "total_chunks": 1,
+                "children": [
+                    10
+                ],
+                "inp_tensors": [
+                    12
+                ],
+                "out_tensors": [
+                    13
+                ]
+            },
+            {
+                "id": 10,
+                "total_chunks": 1,
+                "children": [
+                    11
+                ],
+                "inp_tensors": [
+                    13,
+                    14
+                ],
+                "out_tensors": [
+                    15
+                ]
+            },
+            {
+                "id": 11,
+                "total_chunks": 1,
+                "children": [
+                    12
+                ],
+                "inp_tensors": [
+                    15
+                ],
+                "out_tensors": [
+                    16
+                ]
+            },
+            {
+                "id": 12,
+                "total_chunks": 1,
+                "children": [
+                    13
+                ],
+                "inp_tensors": [
+                    16
+                ],
+                "out_tensors": [
+                    17
+                ]
+            },
+            {
+                "id": 13,
+                "total_chunks": 1,
+                "children": [
+                    14
+                ],
+                "inp_tensors": [
+                    17
+                ],
+                "out_tensors": [
+                    18
+                ]
+            },
+            {
+                "id": 14,
+                "total_chunks": 1,
+                "children": [
+                    15
+                ],
+                "inp_tensors": [
+                    18
+                ],
+                "out_tensors": [
+                    19
+                ]
+            },
+            {
+                "id": 15,
+                "total_chunks": 1,
+                "children": [
+                    16,
+                    72,
+                    64
+                ],
+                "inp_tensors": [
+                    19
+                ],
+                "out_tensors": [
+                    20
+                ]
+            },
+            {
+                "id": 16,
+                "total_chunks": 8,
+                "children": [
+                    17
+                ],
+                "inp_tensors": [
+                    9,
+                    20
+                ],
+                "out_tensors": [
+                    21
+                ]
+            },
+            {
+                "id": 17,
+                "total_chunks": 1,
+                "children": [
+                    18
+                ],
+                "inp_tensors": [
+                    21
+                ],
+                "out_tensors": [
+                    22
+                ]
+            },
+            {
+                "id": 18,
+                "total_chunks": 1,
+                "children": [
+                    19
+                ],
+                "inp_tensors": [
+                    22,
+                    23
+                ],
+                "out_tensors": [
+                    24
+                ]
+            },
+            {
+                "id": 19,
+                "total_chunks": 1,
+                "children": [
+                    20
+                ],
+                "inp_tensors": [
+                    24
+                ],
+                "out_tensors": [
+                    25
+                ]
+            },
+            {
+                "id": 20,
+                "total_chunks": 1,
+                "children": [
+                    73,
+                    65,
+                    30
+                ],
+                "inp_tensors": [
+                    25
+                ],
+                "out_tensors": [
+                    26
+                ]
+            },
+            {
+                "id": 21,
+                "total_chunks": 1,
+                "children": [
+                    60,
+                    22,
+                    68
+                ],
+                "inp_tensors": [
+                    0
+                ],
+                "out_tensors": [
+                    27
+                ]
+            },
+            {
+                "id": 22,
+                "total_chunks": 128,
+                "children": [
+                    23
+                ],
+                "inp_tensors": [
+                    27,
+                    28
+                ],
+                "out_tensors": [
+                    29
+                ]
+            },
+            {
+                "id": 23,
+                "total_chunks": 1,
+                "children": [
+                    24
+                ],
+                "inp_tensors": [
+                    29
+                ],
+                "out_tensors": [
+                    30
+                ]
+            },
+            {
+                "id": 24,
+                "total_chunks": 1,
+                "children": [
+                    25
+                ],
+                "inp_tensors": [
+                    30,
+                    31
+                ],
+                "out_tensors": [
+                    32
+                ]
+            },
+            {
+                "id": 25,
+                "total_chunks": 1,
+                "children": [
+                    26
+                ],
+                "inp_tensors": [
+                    32
+                ],
+                "out_tensors": [
+                    33
+                ]
+            },
+            {
+                "id": 26,
+                "total_chunks": 1,
+                "children": [
+                    27
+                ],
+                "inp_tensors": [
+                    33
+                ],
+                "out_tensors": [
+                    34
+                ]
+            },
+            {
+                "id": 27,
+                "total_chunks": 1,
+                "children": [
+                    28
+                ],
+                "inp_tensors": [
+                    34
+                ],
+                "out_tensors": [
+                    35
+                ]
+            },
+            {
+                "id": 28,
+                "total_chunks": 1,
+                "children": [
+                    29
+                ],
+                "inp_tensors": [
+                    35
+                ],
+                "out_tensors": [
+                    36
+                ]
+            },
+            {
+                "id": 29,
+                "total_chunks": 1,
+                "children": [
+                    73,
+                    65,
+                    30
+                ],
+                "inp_tensors": [
+                    36
+                ],
+                "out_tensors": [
+                    37
+                ]
+            },
+            {
+                "id": 30,
+                "total_chunks": 8,
+                "children": [
+                    31
+                ],
+                "inp_tensors": [
+                    26,
+                    37
+                ],
+                "out_tensors": [
+                    38
+                ]
+            },
+            {
+                "id": 31,
+                "total_chunks": 1,
+                "children": [
+                    32
+                ],
+                "inp_tensors": [
+                    38
+                ],
+                "out_tensors": [
+                    39
+                ]
+            },
+            {
+                "id": 32,
+                "total_chunks": 1,
+                "children": [
+                    33
+                ],
+                "inp_tensors": [
+                    39
+                ],
+                "out_tensors": [
+                    40
+                ]
+            },
+            {
+                "id": 33,
+                "total_chunks": 1,
+                "children": [
+                    34
+                ],
+                "inp_tensors": [
+                    40
+                ],
+                "out_tensors": [
+                    41
+                ]
+            },
+            {
+                "id": 34,
+                "total_chunks": 1,
+                "children": [
+                    35,
+                    69,
+                    61
+                ],
+                "inp_tensors": [
+                    41
+                ],
+                "out_tensors": [
+                    42
+                ]
+            },
+            {
+                "id": 35,
+                "total_chunks": 128,
+                "children": [
+                    36
+                ],
+                "inp_tensors": [
+                    42,
+                    43
+                ],
+                "out_tensors": [
+                    44
+                ]
+            },
+            {
+                "id": 36,
+                "total_chunks": 1,
+                "children": [
+                    37
+                ],
+                "inp_tensors": [
+                    44
+                ],
+                "out_tensors": [
+                    45
+                ]
+            },
+            {
+                "id": 37,
+                "total_chunks": 1,
+                "children": [
+                    38
+                ],
+                "inp_tensors": [
+                    45,
+                    46
+                ],
+                "out_tensors": [
+                    47
+                ]
+            },
+            {
+                "id": 38,
+                "total_chunks": 1,
+                "children": [
+                    40,
+                    41,
+                    57,
+                    39
+                ],
+                "inp_tensors": [
+                    0,
+                    47
+                ],
+                "out_tensors": [
+                    48
+                ]
+            },
+            {
+                "id": 39,
+                "total_chunks": 1,
+                "children": [
+                    40,
+                    41
+                ],
+                "inp_tensors": [
+                    48
+                ],
+                "out_tensors": [
+                    49
+                ]
+            },
+            {
+                "id": 40,
+                "total_chunks": 1,
+                "children": [
+                    45
+                ],
+                "inp_tensors": [
+                    48,
+                    49
+                ],
+                "out_tensors": [
+                    50
+                ]
+            },
+            {
+                "id": 41,
+                "total_chunks": 1,
+                "children": [
+                    42
+                ],
+                "inp_tensors": [
+                    48,
+                    49
+                ],
+                "out_tensors": [
+                    52
+                ]
+            },
+            {
+                "id": 42,
+                "total_chunks": 1,
+                "children": [
+                    43
+                ],
+                "inp_tensors": [
+                    52,
+                    53
+                ],
+                "out_tensors": [
+                    54
+                ]
+            },
+            {
+                "id": 43,
+                "total_chunks": 1,
+                "children": [
+                    44
+                ],
+                "inp_tensors": [
+                    54
+                ],
+                "out_tensors": [
+                    55
+                ]
+            },
+            {
+                "id": 44,
+                "total_chunks": 1,
+                "children": [
+                    45
+                ],
+                "inp_tensors": [
+                    51,
+                    55
+                ],
+                "out_tensors": [
+                    56
+                ]
+            },
+            {
+                "id": 45,
+                "total_chunks": 1,
+                "children": [
+                    46
+                ],
+                "inp_tensors": [
+                    50,
+                    56
+                ],
+                "out_tensors": [
+                    57
+                ]
+            },
+            {
+                "id": 46,
+                "total_chunks": 1,
+                "children": [
+                    47
+                ],
+                "inp_tensors": [
+                    57,
+                    58
+                ],
+                "out_tensors": [
+                    59
+                ]
+            },
+            {
+                "id": 47,
+                "total_chunks": 1,
+                "children": [
+                    48
+                ],
+                "inp_tensors": [
+                    59,
+                    60
+                ],
+                "out_tensors": [
+                    61
+                ]
+            },
+            {
+                "id": 48,
+                "total_chunks": 1,
+                "children": [
+                    49,
+                    62,
+                    70
+                ],
+                "inp_tensors": [
+                    61
+                ],
+                "out_tensors": [
+                    62
+                ]
+            },
+            {
+                "id": 49,
+                "total_chunks": 512,
+                "children": [
+                    50
+                ],
+                "inp_tensors": [
+                    62,
+                    63
+                ],
+                "out_tensors": [
+                    64
+                ]
+            },
+            {
+                "id": 50,
+                "total_chunks": 1,
+                "children": [
+                    51
+                ],
+                "inp_tensors": [
+                    64
+                ],
+                "out_tensors": [
+                    65
+                ]
+            },
+            {
+                "id": 51,
+                "total_chunks": 1,
+                "children": [
+                    52
+                ],
+                "inp_tensors": [
+                    65,
+                    66
+                ],
+                "out_tensors": [
+                    67
+                ]
+            },
+            {
+                "id": 52,
+                "total_chunks": 1,
+                "children": [
+                    53
+                ],
+                "inp_tensors": [
+                    67
+                ],
+                "out_tensors": [
+                    68
+                ]
+            },
+            {
+                "id": 53,
+                "total_chunks": 1,
+                "children": [
+                    71,
+                    54,
+                    63
+                ],
+                "inp_tensors": [
+                    68
+                ],
+                "out_tensors": [
+                    69
+                ]
+            },
+            {
+                "id": 54,
+                "total_chunks": 128,
+                "children": [
+                    55
+                ],
+                "inp_tensors": [
+                    69,
+                    70
+                ],
+                "out_tensors": [
+                    71
+                ]
+            },
+            {
+                "id": 55,
+                "total_chunks": 1,
+                "children": [
+                    56
+                ],
+                "inp_tensors": [
+                    71
+                ],
+                "out_tensors": [
+                    72
+                ]
+            },
+            {
+                "id": 56,
+                "total_chunks": 1,
+                "children": [
+                    57
+                ],
+                "inp_tensors": [
+                    72,
+                    73
+                ],
+                "out_tensors": [
+                    74
+                ]
+            },
+            {
+                "id": 57,
+                "total_chunks": 1,
+                "children": [],
+                "inp_tensors": [
+                    48,
+                    74
+                ],
+                "out_tensors": [
+                    75
+                ]
+            }
+        ],
+        "super_nodes": [
+            {
+                "id": 58,
+                "total_chunks": 128,
+                "children": [
+                    2
+                ],
+                "inp_tensors": [
+                    1,
+                    2
+                ],
+                "out_tensors": [
+                    3
+                ]
+            },
+            {
+                "id": 59,
+                "total_chunks": 128,
+                "children": [
+                    9
+                ],
+                "inp_tensors": [
+                    10,
+                    11
+                ],
+                "out_tensors": [
+                    12
+                ]
+            },
+            {
+                "id": 60,
+                "total_chunks": 128,
+                "children": [
+                    23
+                ],
+                "inp_tensors": [
+                    27,
+                    28
+                ],
+                "out_tensors": [
+                    29
+                ]
+            },
+            {
+                "id": 61,
+                "total_chunks": 128,
+                "children": [
+                    36
+                ],
+                "inp_tensors": [
+                    42,
+                    43
+                ],
+                "out_tensors": [
+                    44
+                ]
+            },
+            {
+                "id": 62,
+                "total_chunks": 512,
+                "children": [
+                    50
+                ],
+                "inp_tensors": [
+                    62,
+                    63
+                ],
+                "out_tensors": [
+                    64
+                ]
+            },
+            {
+                "id": 63,
+                "total_chunks": 128,
+                "children": [
+                    55
+                ],
+                "inp_tensors": [
+                    69,
+                    70
+                ],
+                "out_tensors": [
+                    71
+                ]
+            },
+            {
+                "id": 64,
+                "total_chunks": 8,
+                "children": [
+                    17
+                ],
+                "inp_tensors": [
+                    9,
+                    20
+                ],
+                "out_tensors": [
+                    21
+                ]
+            },
+            {
+                "id": 65,
+                "total_chunks": 8,
+                "children": [
+                    31
+                ],
+                "inp_tensors": [
+                    26,
+                    37
+                ],
+                "out_tensors": [
+                    38
+                ]
+            },
+            {
+                "id": 66,
+                "total_chunks": 128,
+                "children": [
+                    2
+                ],
+                "inp_tensors": [
+                    1,
+                    2
+                ],
+                "out_tensors": [
+                    3
+                ]
+            },
+            {
+                "id": 67,
+                "total_chunks": 128,
+                "children": [
+                    9
+                ],
+                "inp_tensors": [
+                    10,
+                    11
+                ],
+                "out_tensors": [
+                    12
+                ]
+            },
+            {
+                "id": 68,
+                "total_chunks": 128,
+                "children": [
+                    23
+                ],
+                "inp_tensors": [
+                    27,
+                    28
+                ],
+                "out_tensors": [
+                    29
+                ]
+            },
+            {
+                "id": 69,
+                "total_chunks": 128,
+                "children": [
+                    36
+                ],
+                "inp_tensors": [
+                    42,
+                    43
+                ],
+                "out_tensors": [
+                    44
+                ]
+            },
+            {
+                "id": 70,
+                "total_chunks": 512,
+                "children": [
+                    50
+                ],
+                "inp_tensors": [
+                    62,
+                    63
+                ],
+                "out_tensors": [
+                    64
+                ]
+            },
+            {
+                "id": 71,
+                "total_chunks": 128,
+                "children": [
+                    55
+                ],
+                "inp_tensors": [
+                    69,
+                    70
+                ],
+                "out_tensors": [
+                    71
+                ]
+            },
+            {
+                "id": 72,
+                "total_chunks": 8,
+                "children": [
+                    17
+                ],
+                "inp_tensors": [
+                    9,
+                    20
+                ],
+                "out_tensors": [
+                    21
+                ]
+            },
+            {
+                "id": 73,
+                "total_chunks": 8,
+                "children": [
+                    31
+                ],
+                "inp_tensors": [
+                    26,
+                    37
+                ],
+                "out_tensors": [
+                    38
+                ]
+            }
+        ],
+        "tensors": [
+            {
+                "id": 0,
+                "shape": [
+                    1,
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    0,
+                    7,
+                    21,
+                    38
+                ]
+            },
+            {
+                "id": 1,
+                "shape": [
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    0,
+                    1,
+                    58,
+                    66
+                ]
+            },
+            {
+                "id": 2,
+                "shape": [
+                    128,
+                    128
+                ],
+                "size": 16384,
+                "chunks": 1,
+                "node_ids": [
+                    1,
+                    58,
+                    66
+                ]
+            },
+            {
+                "id": 3,
+                "shape": [
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 128,
+                "node_ids": [
+                    1,
+                    2,
+                    58,
+                    66
+                ]
+            },
+            {
+                "id": 4,
+                "shape": [
+                    1,
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    2,
+                    3
+                ]
+            },
+            {
+                "id": 5,
+                "shape": [
+                    128
+                ],
+                "size": 128,
+                "chunks": 1,
+                "node_ids": [
+                    3
+                ]
+            },
+            {
+                "id": 6,
+                "shape": [
+                    1,
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    3,
+                    4
+                ]
+            },
+            {
+                "id": 7,
+                "shape": [
+                    1,
+                    16,
+                    8,
+                    16
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    4,
+                    5
+                ]
+            },
+            {
+                "id": 8,
+                "shape": [
+                    1,
+                    8,
+                    16,
+                    16
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    5,
+                    6
+                ]
+            },
+            {
+                "id": 9,
+                "shape": [
+                    8,
+                    16,
+                    16
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    6,
+                    16,
+                    64,
+                    72
+                ]
+            },
+            {
+                "id": 10,
+                "shape": [
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    7,
+                    8,
+                    59,
+                    67
+                ]
+            },
+            {
+                "id": 11,
+                "shape": [
+                    128,
+                    128
+                ],
+                "size": 16384,
+                "chunks": 1,
+                "node_ids": [
+                    8,
+                    59,
+                    67
+                ]
+            },
+            {
+                "id": 12,
+                "shape": [
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 128,
+                "node_ids": [
+                    8,
+                    9,
+                    59,
+                    67
+                ]
+            },
+            {
+                "id": 13,
+                "shape": [
+                    1,
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    9,
+                    10
+                ]
+            },
+            {
+                "id": 14,
+                "shape": [
+                    128
+                ],
+                "size": 128,
+                "chunks": 1,
+                "node_ids": [
+                    10
+                ]
+            },
+            {
+                "id": 15,
+                "shape": [
+                    1,
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    10,
+                    11
+                ]
+            },
+            {
+                "id": 16,
+                "shape": [
+                    1,
+                    16,
+                    8,
+                    16
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    11,
+                    12
+                ]
+            },
+            {
+                "id": 17,
+                "shape": [
+                    1,
+                    8,
+                    16,
+                    16
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    12,
+                    13
+                ]
+            },
+            {
+                "id": 18,
+                "shape": [
+                    8,
+                    16,
+                    16
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    13,
+                    14
+                ]
+            },
+            {
+                "id": 19,
+                "shape": [
+                    8,
+                    16,
+                    16
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    14,
+                    15
+                ]
+            },
+            {
+                "id": 20,
+                "shape": [
+                    8,
+                    16,
+                    16
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    15,
+                    16,
+                    64,
+                    72
+                ]
+            },
+            {
+                "id": 21,
+                "shape": [
+                    8,
+                    16,
+                    16
+                ],
+                "size": 2048,
+                "chunks": 8,
+                "node_ids": [
+                    16,
+                    17,
+                    64,
+                    72
+                ]
+            },
+            {
+                "id": 22,
+                "shape": [
+                    1,
+                    8,
+                    16,
+                    16
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    17,
+                    18
+                ]
+            },
+            {
+                "id": 23,
+                "shape": [],
+                "size": 1,
+                "chunks": 1,
+                "node_ids": [
+                    18
+                ]
+            },
+            {
+                "id": 24,
+                "shape": [
+                    1,
+                    8,
+                    16,
+                    16
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    18,
+                    19
+                ]
+            },
+            {
+                "id": 25,
+                "shape": [
+                    1,
+                    8,
+                    16,
+                    16
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    19,
+                    20
+                ]
+            },
+            {
+                "id": 26,
+                "shape": [
+                    8,
+                    16,
+                    16
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    20,
+                    30,
+                    65,
+                    73
+                ]
+            },
+            {
+                "id": 27,
+                "shape": [
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    21,
+                    22,
+                    60,
+                    68
+                ]
+            },
+            {
+                "id": 28,
+                "shape": [
+                    128,
+                    128
+                ],
+                "size": 16384,
+                "chunks": 1,
+                "node_ids": [
+                    22,
+                    60,
+                    68
+                ]
+            },
+            {
+                "id": 29,
+                "shape": [
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 128,
+                "node_ids": [
+                    22,
+                    23,
+                    60,
+                    68
+                ]
+            },
+            {
+                "id": 30,
+                "shape": [
+                    1,
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    23,
+                    24
+                ]
+            },
+            {
+                "id": 31,
+                "shape": [
+                    128
+                ],
+                "size": 128,
+                "chunks": 1,
+                "node_ids": [
+                    24
+                ]
+            },
+            {
+                "id": 32,
+                "shape": [
+                    1,
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    24,
+                    25
+                ]
+            },
+            {
+                "id": 33,
+                "shape": [
+                    1,
+                    16,
+                    8,
+                    16
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    25,
+                    26
+                ]
+            },
+            {
+                "id": 34,
+                "shape": [
+                    1,
+                    8,
+                    16,
+                    16
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    26,
+                    27
+                ]
+            },
+            {
+                "id": 35,
+                "shape": [
+                    8,
+                    16,
+                    16
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    27,
+                    28
+                ]
+            },
+            {
+                "id": 36,
+                "shape": [
+                    8,
+                    16,
+                    16
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    28,
+                    29
+                ]
+            },
+            {
+                "id": 37,
+                "shape": [
+                    8,
+                    16,
+                    16
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    29,
+                    30,
+                    65,
+                    73
+                ]
+            },
+            {
+                "id": 38,
+                "shape": [
+                    8,
+                    16,
+                    16
+                ],
+                "size": 2048,
+                "chunks": 8,
+                "node_ids": [
+                    30,
+                    31,
+                    65,
+                    73
+                ]
+            },
+            {
+                "id": 39,
+                "shape": [
+                    1,
+                    8,
+                    16,
+                    16
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    31,
+                    32
+                ]
+            },
+            {
+                "id": 40,
+                "shape": [
+                    1,
+                    16,
+                    8,
+                    16
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    32,
+                    33
+                ]
+            },
+            {
+                "id": 41,
+                "shape": [
+                    1,
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    33,
+                    34
+                ]
+            },
+            {
+                "id": 42,
+                "shape": [
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    34,
+                    35,
+                    61,
+                    69
+                ]
+            },
+            {
+                "id": 43,
+                "shape": [
+                    128,
+                    128
+                ],
+                "size": 16384,
+                "chunks": 1,
+                "node_ids": [
+                    35,
+                    61,
+                    69
+                ]
+            },
+            {
+                "id": 44,
+                "shape": [
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 128,
+                "node_ids": [
+                    35,
+                    36,
+                    61,
+                    69
+                ]
+            },
+            {
+                "id": 45,
+                "shape": [
+                    1,
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    36,
+                    37
+                ]
+            },
+            {
+                "id": 46,
+                "shape": [
+                    128
+                ],
+                "size": 128,
+                "chunks": 1,
+                "node_ids": [
+                    37
+                ]
+            },
+            {
+                "id": 47,
+                "shape": [
+                    1,
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    37,
+                    38
+                ]
+            },
+            {
+                "id": 48,
+                "shape": [
+                    1,
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    38,
+                    39,
+                    40,
+                    41,
+                    57
+                ]
+            },
+            {
+                "id": 49,
+                "shape": [
+                    1,
+                    16,
+                    1
+                ],
+                "size": 16,
+                "chunks": 1,
+                "node_ids": [
+                    39,
+                    40,
+                    41
+                ]
+            },
+            {
+                "id": 50,
+                "shape": [
+                    1,
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    40,
+                    45
+                ]
+            },
+            {
+                "id": 51,
+                "shape": [],
+                "size": 1,
+                "chunks": 1,
+                "node_ids": [
+                    44
+                ]
+            },
+            {
+                "id": 52,
+                "shape": [
+                    1,
+                    16,
+                    1
+                ],
+                "size": 16,
+                "chunks": 1,
+                "node_ids": [
+                    41,
+                    42
+                ]
+            },
+            {
+                "id": 53,
+                "shape": [],
+                "size": 1,
+                "chunks": 1,
+                "node_ids": [
+                    42
+                ]
+            },
+            {
+                "id": 54,
+                "shape": [
+                    1,
+                    16,
+                    1
+                ],
+                "size": 16,
+                "chunks": 1,
+                "node_ids": [
+                    42,
+                    43
+                ]
+            },
+            {
+                "id": 55,
+                "shape": [
+                    1,
+                    16,
+                    1
+                ],
+                "size": 16,
+                "chunks": 1,
+                "node_ids": [
+                    43,
+                    44
+                ]
+            },
+            {
+                "id": 56,
+                "shape": [
+                    1,
+                    16,
+                    1
+                ],
+                "size": 16,
+                "chunks": 1,
+                "node_ids": [
+                    44,
+                    45
+                ]
+            },
+            {
+                "id": 57,
+                "shape": [
+                    1,
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    45,
+                    46
+                ]
+            },
+            {
+                "id": 58,
+                "shape": [
+                    128
+                ],
+                "size": 128,
+                "chunks": 1,
+                "node_ids": [
+                    46
+                ]
+            },
+            {
+                "id": 59,
+                "shape": [
+                    1,
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    46,
+                    47
+                ]
+            },
+            {
+                "id": 60,
+                "shape": [
+                    128
+                ],
+                "size": 128,
+                "chunks": 1,
+                "node_ids": [
+                    47
+                ]
+            },
+            {
+                "id": 61,
+                "shape": [
+                    1,
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    47,
+                    48
+                ]
+            },
+            {
+                "id": 62,
+                "shape": [
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    48,
+                    49,
+                    62,
+                    70
+                ]
+            },
+            {
+                "id": 63,
+                "shape": [
+                    512,
+                    128
+                ],
+                "size": 65536,
+                "chunks": 1,
+                "node_ids": [
+                    49,
+                    62,
+                    70
+                ]
+            },
+            {
+                "id": 64,
+                "shape": [
+                    16,
+                    512
+                ],
+                "size": 8192,
+                "chunks": 512,
+                "node_ids": [
+                    49,
+                    50,
+                    62,
+                    70
+                ]
+            },
+            {
+                "id": 65,
+                "shape": [
+                    1,
+                    16,
+                    512
+                ],
+                "size": 8192,
+                "chunks": 1,
+                "node_ids": [
+                    50,
+                    51
+                ]
+            },
+            {
+                "id": 66,
+                "shape": [
+                    512
+                ],
+                "size": 512,
+                "chunks": 1,
+                "node_ids": [
+                    51
+                ]
+            },
+            {
+                "id": 67,
+                "shape": [
+                    1,
+                    16,
+                    512
+                ],
+                "size": 8192,
+                "chunks": 1,
+                "node_ids": [
+                    51,
+                    52
+                ]
+            },
+            {
+                "id": 68,
+                "shape": [
+                    1,
+                    16,
+                    512
+                ],
+                "size": 8192,
+                "chunks": 1,
+                "node_ids": [
+                    52,
+                    53
+                ]
+            },
+            {
+                "id": 69,
+                "shape": [
+                    16,
+                    512
+                ],
+                "size": 8192,
+                "chunks": 1,
+                "node_ids": [
+                    53,
+                    54,
+                    63,
+                    71
+                ]
+            },
+            {
+                "id": 70,
+                "shape": [
+                    128,
+                    512
+                ],
+                "size": 65536,
+                "chunks": 1,
+                "node_ids": [
+                    54,
+                    63,
+                    71
+                ]
+            },
+            {
+                "id": 71,
+                "shape": [
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 128,
+                "node_ids": [
+                    54,
+                    55,
+                    63,
+                    71
+                ]
+            },
+            {
+                "id": 72,
+                "shape": [
+                    1,
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    55,
+                    56
+                ]
+            },
+            {
+                "id": 73,
+                "shape": [
+                    128
+                ],
+                "size": 128,
+                "chunks": 1,
+                "node_ids": [
+                    56
+                ]
+            },
+            {
+                "id": 74,
+                "shape": [
+                    1,
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    56,
+                    57
+                ]
+            },
+            {
+                "id": 75,
+                "shape": [
+                    1,
+                    16,
+                    128
+                ],
+                "size": 2048,
+                "chunks": 1,
+                "node_ids": [
+                    57
+                ]
+            }
+        ]
+    },
+    "l2_peak_usage": 0,
+    "l3_peak_usage": 0,
+    "matched_patterns_gids": {
+        "21": [
+            3,
+            12,
+            29,
+            44,
+            64,
+            71
+        ],
+        "27": [
+            3,
+            12,
+            44,
+            64,
+            71
+        ]
+    },
+    "matched_patterns_chunks": {
+        "21": {
+            "3": 48,
+            "12": 48,
+            "29": 128,
+            "44": 48,
+            "64": 192,
+            "71": 48
+        },
+        "27": {
+            "3": 80,
+            "12": 80,
+            "44": 80,
+            "64": 320,
+            "71": 80
+        }
+    }
+}

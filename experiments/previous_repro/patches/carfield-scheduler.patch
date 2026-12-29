@@ -1,0 +1,23 @@
+diff --git a/match/matcha/optimize.py b/match/matcha/optimize.py
+--- a/match/matcha/optimize.py
++++ b/match/matcha/optimize.py
+@@ -87,5 +87,6 @@ def optimize(graph, devices, l2_size, l3_size, bandwidth, dtype_size, scale_time=T
+     # Add dependency constraints
+     for node in nodes + super_nodes:
+         for child_id in node.children_nids:
+-            model.add(node_vars[node.id][1] < node_vars[child_id][0]).only_enforce_if([node_active_vars[node.id], node_active_vars[child_id]])
++            # A consumer may start at the instant its producer finishes.
++            model.add(node_vars[node.id][1] <= node_vars[child_id][0]).only_enforce_if([node_active_vars[node.id], node_active_vars[child_id]])
+ 
+diff --git a/match/matcha/runtime.py b/match/matcha/runtime.py
+--- a/match/matcha/runtime.py
++++ b/match/matcha/runtime.py
+@@ -276,7 +276,7 @@ class RuntimeGraph:
+                 node_info=node,
+                 node_id=node_id,
+                 node_name=match_node_name,
+                 mapping=schedule,
+-                duration= int(schedule.latency) if schedule else estimate_latency_tvm(node["attrs"]["func_name"], inp_tids, out_tids),
++                duration=max(1, int(schedule.latency) if schedule else estimate_latency_tvm(node["attrs"]["func_name"], inp_tids, out_tids)),
+                 match_node=match_node,
+                 inp_tids=inp_tids,

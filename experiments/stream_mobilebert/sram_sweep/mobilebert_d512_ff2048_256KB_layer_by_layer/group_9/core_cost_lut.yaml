@@ -1,0 +1,47 @@
+nodes:
+- node: ffn2
+  cores:
+  - core_id: 0
+    core_type: zigzag.compute
+    latency_cycles: 4127
+    ideal_cycles: 2048
+    ideal_temporal_cycles: 2048
+    energy_pj: 1175588.864
+    metadata:
+      backend: zigzag
+      drain_cycles: 62
+      cost_backend: '(''zigzag'', {''mapping_objective'': ''latency'', ''spatial_mapping_search'':
+        ''shortlist''})'
+  - core_id: 1
+    core_type: zigzag.compute
+    latency_cycles: 4127
+    ideal_cycles: 2048
+    ideal_temporal_cycles: 2048
+    energy_pj: 1175588.864
+    metadata:
+      backend: zigzag
+      drain_cycles: 62
+      cost_backend: '(''zigzag'', {''mapping_objective'': ''latency'', ''spatial_mapping_search'':
+        ''shortlist''})'
+  - core_id: 2
+    core_type: zigzag.compute
+    latency_cycles: 4127
+    ideal_cycles: 2048
+    ideal_temporal_cycles: 2048
+    energy_pj: 1175588.864
+    metadata:
+      backend: zigzag
+      drain_cycles: 62
+      cost_backend: '(''zigzag'', {''mapping_objective'': ''latency'', ''spatial_mapping_search'':
+        ''shortlist''})'
+  - core_id: 3
+    core_type: zigzag.compute
+    latency_cycles: 4127
+    ideal_cycles: 2048
+    ideal_temporal_cycles: 2048
+    energy_pj: 1175588.864
+    metadata:
+      backend: zigzag
+      drain_cycles: 62
+      cost_backend: '(''zigzag'', {''mapping_objective'': ''latency'', ''spatial_mapping_search'':
+        ''shortlist''})'

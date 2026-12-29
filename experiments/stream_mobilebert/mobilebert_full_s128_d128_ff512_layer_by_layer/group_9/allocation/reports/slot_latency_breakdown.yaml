@@ -1,0 +1,180 @@
+totals:
+  iteration_latency_cycles: 4873
+  overlap_cycles: 265
+  initiation_interval_cycles: 4608
+  total_latency_cycles: 38727
+  fill_cycles: 1598
+  absent_wait_cycles: 0
+  epilogue_cycles: 1536
+  shared_busy_cycles: {}
+resource_slack:
+- resource: Bus(tpu_like_0,tpu_like_1,tpu_like_2,tpu_like_3,pooling,simd,offchip,
+    bw=128)
+  kind: link
+  slack_cycles: 265
+- resource: CL(tpu_like_1, tpu_like_2, bw=32)
+  kind: link
+  slack_cycles: 4361
+- resource: CL(tpu_like_0, tpu_like_1, bw=32)
+  kind: link
+  slack_cycles: 4361
+- resource: CL(tpu_like_1, tpu_like_0, bw=32)
+  kind: link
+  slack_cycles: 4361
+- resource: CL(tpu_like_3, tpu_like_0, bw=32)
+  kind: link
+  slack_cycles: 4361
+- resource: CL(tpu_like_2, tpu_like_1, bw=32)
+  kind: link
+  slack_cycles: 4361
+- resource: CL(tpu_like_3, tpu_like_2, bw=32)
+  kind: link
+  slack_cycles: 4361
+- resource: CL(tpu_like_2, tpu_like_3, bw=32)
+  kind: link
+  slack_cycles: 4361
+- resource: CL(tpu_like_0, tpu_like_3, bw=32)
+  kind: link
+  slack_cycles: 4361
+- resource: Core(0, zigzag.compute)
+  kind: core
+  slack_cycles: 4608
+- resource: Core(1, zigzag.compute)
+  kind: core
+  slack_cycles: 4608
+- resource: Core(2, zigzag.compute)
+  kind: core
+  slack_cycles: 4608
+- resource: Core(3, zigzag.compute)
+  kind: core
+  slack_cycles: 4608
+tensor_reuse:
+- tensor: W_ff2
+  size_bits: 262144
+  reuse_factor: 2
+  reuse_stop_level: 0
+  on_chip_tiles: 1
+  loop_nest_out_to_in:
+  - T(z0,4,V)
+  - T(z2,2,I)
+  - S(z0,4,V)
+  - K(z3,128,V)
+  - K(z2,64,I)
+  - K(z1,1,I)
+  - K(z0,32,V)
+- tensor: W_ff2_1
+  size_bits: 262144
+  reuse_factor: 2
+  reuse_stop_level: 0
+  on_chip_tiles: 1
+  loop_nest_out_to_in:
+  - T(z0,4,V)
+  - T(z2,2,I)
+  - S(z0,4,V)
+  - K(z3,128,V)
+  - K(z2,64,I)
+  - K(z1,1,I)
+  - K(z0,32,V)
+- tensor: h_ff1_relu
+  size_bits: 131072
+  reuse_factor: 1
+  reuse_stop_level: 0
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z0,4,V)
+  - T(z2,2,V)
+  - S(z0,4,V)
+  - K(z3,128,I)
+  - K(z2,64,V)
+  - K(z1,1,V)
+  - K(z0,32,V)
+- tensor: y_out_1
+  size_bits: 131072
+  reuse_factor: 4
+  reuse_stop_level: 1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z0,4,I)
+  - T(z2,2,V)
+  - S(z0,4,I)
+  - K(z3,128,V)
+  - K(z2,64,V)
+  - K(z1,1,V)
+  - K(z0,32,I)
+- tensor: h_ff1_relu_1
+  size_bits: 131072
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z0,4,V)
+  - T(z2,2,V)
+  - S(z0,4,V)
+  - K(z3,128,I)
+  - K(z2,64,V)
+  - K(z1,1,V)
+  - K(z0,32,V)
+- tensor: y_out
+  size_bits: 131072
+  reuse_factor: 4
+  reuse_stop_level: 1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z0,4,I)
+  - T(z2,2,V)
+  - ST(z0,4,A)
+  - K(z3,128,V)
+  - K(z2,64,V)
+  - K(z1,1,V)
+  - K(z0,32,I)
+slots:
+- slot: 0
+  slot_latency_cycles: 0
+  compute_contributors: []
+  transfer_contributors: []
+- slot: 1
+  slot_latency_cycles: 2048
+  compute_contributors: []
+  transfer_contributors:
+  - transfer: Transfer(h_ff1_relu)
+    tensor_bits: 131072
+    min_link_bandwidth_bits_per_cycle: 128
+    path_cycles: 1024
+    active_latency_cycles: 1024
+    reuse_factor: 1
+    latency_contribution_cycles: 1024
+- slot: 2
+  slot_latency_cycles: 2048
+  compute_contributors: []
+  transfer_contributors:
+  - transfer: Transfer(W_ff2)
+    tensor_bits: 262144
+    min_link_bandwidth_bits_per_cycle: 128
+    path_cycles: 2048
+    active_latency_cycles: 2048
+    reuse_factor: 2
+    latency_contribution_cycles: 1024
+- slot: 3
+  slot_latency_cycles: 265
+  compute_contributors:
+  - node: ffn2
+    cost_lut_core_count: 4
+    lut_latency_cycles: 265
+    active_fraction: 1
+    active_latency_cycles: 265.0
+  transfer_contributors: []
+- slot: 4
+  slot_latency_cycles: 512
+  compute_contributors: []
+  transfer_contributors:
+  - transfer: Transfer(y_out_1)
+    tensor_bits: 131072
+    min_link_bandwidth_bits_per_cycle: 32
+    path_cycles: 2048
+    active_latency_cycles: 2048
+    reuse_factor: 4
+    latency_contribution_cycles: 512
+- slot: 5
+  slot_latency_cycles: 0
+  compute_contributors: []
+  transfer_contributors: []

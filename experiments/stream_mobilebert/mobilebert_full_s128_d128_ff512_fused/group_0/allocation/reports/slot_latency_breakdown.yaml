@@ -1,0 +1,1309 @@
+totals:
+  iteration_latency_cycles: 7967
+  overlap_cycles: 3897
+  initiation_interval_cycles: 4070
+  total_latency_cycles: 77649
+  fill_cycles: 8632
+  absent_wait_cycles: 0
+  epilogue_cycles: 0
+  shared_busy_cycles: {}
+resource_slack:
+- resource: Bus(tpu_like_0,tpu_like_1,tpu_like_2,tpu_like_3,pooling,simd,offchip,
+    bw=128)
+  kind: link
+  slack_cycles: 1574
+- resource: CL(simd, tpu_like_3, bw=32)
+  kind: link
+  slack_cycles: 6431
+- resource: Core(0, zigzag.compute)
+  kind: core
+  slack_cycles: 6841
+- resource: Core(1, zigzag.compute)
+  kind: core
+  slack_cycles: 6841
+- resource: Core(2, zigzag.compute)
+  kind: core
+  slack_cycles: 6841
+- resource: Core(3, zigzag.compute)
+  kind: core
+  slack_cycles: 6841
+- resource: CL(tpu_like_3, simd, bw=32)
+  kind: link
+  slack_cycles: 6935
+- resource: CL(tpu_like_3, tpu_like_0, bw=32)
+  kind: link
+  slack_cycles: 6958
+- resource: CL(tpu_like_2, tpu_like_1, bw=32)
+  kind: link
+  slack_cycles: 7086
+- resource: CL(tpu_like_1, tpu_like_0, bw=32)
+  kind: link
+  slack_cycles: 7086
+- resource: CL(tpu_like_3, tpu_like_2, bw=32)
+  kind: link
+  slack_cycles: 7086
+- resource: CL(tpu_like_2, tpu_like_3, bw=32)
+  kind: link
+  slack_cycles: 7086
+- resource: CL(tpu_like_1, tpu_like_2, bw=32)
+  kind: link
+  slack_cycles: 7086
+- resource: Core(5, zigzag.compute)
+  kind: core
+  slack_cycles: 7454
+- resource: CL(pooling, tpu_like_0, bw=32)
+  kind: link
+  slack_cycles: 7455
+- resource: CL(tpu_like_3, pooling, bw=32)
+  kind: link
+  slack_cycles: 7455
+- resource: CL(pooling, tpu_like_1, bw=32)
+  kind: link
+  slack_cycles: 7455
+- resource: CL(tpu_like_2, pooling, bw=32)
+  kind: link
+  slack_cycles: 7455
+- resource: CL(tpu_like_0, tpu_like_3, bw=32)
+  kind: link
+  slack_cycles: 7711
+- resource: CL(tpu_like_0, tpu_like_1, bw=32)
+  kind: link
+  slack_cycles: 7711
+tensor_reuse:
+- tensor: W_ff1
+  size_bits: 1048576
+  reuse_factor: 16
+  reuse_stop_level: 0
+  on_chip_tiles: 1
+  loop_nest_out_to_in:
+  - T(z9,16,I)
+  - S(z7,4,V)
+  - ST(z9,4,A)
+  - ST(z4,4,A)
+  - K(z10,128,I)
+  - K(z9,2,I)
+  - K(z8,1,I)
+  - K(z7,128,V)
+  - K(z6,128,V)
+  - K(z5,32,I)
+  - K(z4,1,I)
+  - K(z3,128,I)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: W_ff2
+  size_bits: 1048576
+  reuse_factor: 16
+  reuse_stop_level: 0
+  on_chip_tiles: 1
+  loop_nest_out_to_in:
+  - T(z9,16,I)
+  - S(z7,4,V)
+  - ST(z9,4,A)
+  - ST(z4,4,A)
+  - K(z10,128,V)
+  - K(z9,2,I)
+  - K(z8,1,I)
+  - K(z7,128,V)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,I)
+  - K(z3,128,I)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: W_ff1_1
+  size_bits: 1048576
+  reuse_factor: 16
+  reuse_stop_level: 0
+  on_chip_tiles: 1
+  loop_nest_out_to_in:
+  - T(z9,16,I)
+  - S(z7,4,V)
+  - ST(z9,4,A)
+  - ST(z4,4,A)
+  - K(z10,128,I)
+  - K(z9,2,I)
+  - K(z8,1,I)
+  - K(z7,128,V)
+  - K(z6,128,V)
+  - K(z5,32,I)
+  - K(z4,1,I)
+  - K(z3,128,I)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: W_ff2_1
+  size_bits: 1048576
+  reuse_factor: 16
+  reuse_stop_level: 0
+  on_chip_tiles: 1
+  loop_nest_out_to_in:
+  - T(z9,16,I)
+  - S(z7,4,V)
+  - ST(z9,4,A)
+  - ST(z4,4,A)
+  - K(z10,128,V)
+  - K(z9,2,I)
+  - K(z8,1,I)
+  - K(z7,128,V)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,I)
+  - K(z3,128,I)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: Wk
+  size_bits: 262144
+  reuse_factor: 16
+  reuse_stop_level: -1
+  on_chip_tiles: 1
+  loop_nest_out_to_in:
+  - T(z9,16,A)
+  - ST(z7,4,A)
+  - ST(z9,4,A)
+  - S(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,I)
+  - K(z8,1,I)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,V)
+  - K(z3,128,I)
+  - K(z2,128,V)
+  - K(z1,32,V)
+  - K(z0,128,I)
+- tensor: Wo
+  size_bits: 262144
+  reuse_factor: 16
+  reuse_stop_level: 0
+  on_chip_tiles: 1
+  loop_nest_out_to_in:
+  - T(z9,16,I)
+  - ST(z7,4,A)
+  - S(z9,4,I)
+  - ST(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,I)
+  - K(z8,1,I)
+  - K(z7,128,I)
+  - K(z6,128,V)
+  - K(z5,32,V)
+  - K(z4,1,V)
+  - K(z3,128,I)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: Wq
+  size_bits: 262144
+  reuse_factor: 16
+  reuse_stop_level: 0
+  on_chip_tiles: 1
+  loop_nest_out_to_in:
+  - T(z9,16,I)
+  - ST(z7,4,A)
+  - S(z9,4,I)
+  - ST(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,I)
+  - K(z8,1,I)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,V)
+  - K(z3,128,I)
+  - K(z2,128,V)
+  - K(z1,32,V)
+  - K(z0,128,I)
+- tensor: Wv
+  size_bits: 262144
+  reuse_factor: 16
+  reuse_stop_level: -1
+  on_chip_tiles: 1
+  loop_nest_out_to_in:
+  - T(z9,16,A)
+  - ST(z7,4,A)
+  - ST(z9,4,A)
+  - S(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,I)
+  - K(z8,1,I)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,V)
+  - K(z4,1,V)
+  - K(z3,128,I)
+  - K(z2,128,V)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: x
+  size_bits: 262144
+  reuse_factor: 16
+  reuse_stop_level: 0
+  on_chip_tiles: 1
+  loop_nest_out_to_in:
+  - T(z9,16,I)
+  - ST(z7,4,A)
+  - ST(z9,4,A)
+  - S(z4,4,I)
+  - K(z10,128,I)
+  - K(z9,2,I)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,I)
+  - K(z3,128,I)
+  - K(z2,128,V)
+  - K(z1,32,I)
+  - K(z0,128,V)
+- tensor: k
+  size_bits: 262144
+  reuse_factor: 16
+  reuse_stop_level: -1
+  on_chip_tiles: 1
+  loop_nest_out_to_in:
+  - T(z9,16,A)
+  - ST(z7,4,A)
+  - ST(z9,4,A)
+  - S(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,I)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,V)
+  - K(z3,128,V)
+  - K(z2,128,I)
+  - K(z1,32,V)
+  - K(z0,128,I)
+- tensor: v
+  size_bits: 262144
+  reuse_factor: 16
+  reuse_stop_level: -1
+  on_chip_tiles: 1
+  loop_nest_out_to_in:
+  - T(z9,16,A)
+  - ST(z7,4,A)
+  - ST(z9,4,A)
+  - S(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,I)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,V)
+  - K(z4,1,V)
+  - K(z3,128,V)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: x_1.0
+  size_bits: 262144
+  reuse_factor: 16
+  reuse_stop_level: 0
+  on_chip_tiles: 1
+  loop_nest_out_to_in:
+  - T(z9,16,I)
+  - ST(z7,4,A)
+  - ST(z9,4,A)
+  - S(z4,4,I)
+  - K(z10,128,I)
+  - K(z9,2,I)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,I)
+  - K(z3,128,V)
+  - K(z2,128,V)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: x_1.1
+  size_bits: 262144
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - ST(z7,4,A)
+  - ST(z9,4,V)
+  - S(z4,4,I)
+  - K(z10,128,I)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,I)
+  - K(z3,128,I)
+  - K(z2,128,V)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: Wk_1
+  size_bits: 262144
+  reuse_factor: 16
+  reuse_stop_level: -1
+  on_chip_tiles: 1
+  loop_nest_out_to_in:
+  - T(z9,16,A)
+  - ST(z7,4,A)
+  - ST(z9,4,A)
+  - S(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,I)
+  - K(z8,1,I)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,V)
+  - K(z3,128,I)
+  - K(z2,128,V)
+  - K(z1,32,V)
+  - K(z0,128,I)
+- tensor: k_1
+  size_bits: 262144
+  reuse_factor: 16
+  reuse_stop_level: 0
+  on_chip_tiles: 1
+  loop_nest_out_to_in:
+  - T(z9,16,I)
+  - ST(z7,4,A)
+  - ST(z9,4,A)
+  - S(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,I)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,V)
+  - K(z3,128,V)
+  - K(z2,128,I)
+  - K(z1,32,V)
+  - K(z0,128,I)
+- tensor: Wq_1
+  size_bits: 262144
+  reuse_factor: 16
+  reuse_stop_level: 0
+  on_chip_tiles: 1
+  loop_nest_out_to_in:
+  - T(z9,16,I)
+  - ST(z7,4,A)
+  - S(z9,4,I)
+  - ST(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,I)
+  - K(z8,1,I)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,V)
+  - K(z3,128,I)
+  - K(z2,128,V)
+  - K(z1,32,V)
+  - K(z0,128,I)
+- tensor: Wv_1
+  size_bits: 262144
+  reuse_factor: 16
+  reuse_stop_level: -1
+  on_chip_tiles: 1
+  loop_nest_out_to_in:
+  - T(z9,16,A)
+  - ST(z7,4,A)
+  - ST(z9,4,A)
+  - S(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,I)
+  - K(z8,1,I)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,V)
+  - K(z4,1,V)
+  - K(z3,128,I)
+  - K(z2,128,V)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: v_1
+  size_bits: 262144
+  reuse_factor: 16
+  reuse_stop_level: 0
+  on_chip_tiles: 1
+  loop_nest_out_to_in:
+  - T(z9,16,I)
+  - ST(z7,4,A)
+  - ST(z9,4,A)
+  - S(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,I)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,V)
+  - K(z4,1,V)
+  - K(z3,128,V)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: Wo_1
+  size_bits: 262144
+  reuse_factor: 16
+  reuse_stop_level: 0
+  on_chip_tiles: 1
+  loop_nest_out_to_in:
+  - T(z9,16,I)
+  - ST(z7,4,A)
+  - S(z9,4,I)
+  - ST(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,I)
+  - K(z8,1,I)
+  - K(z7,128,I)
+  - K(z6,128,V)
+  - K(z5,32,V)
+  - K(z4,1,V)
+  - K(z3,128,I)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: scores
+  size_bits: 65536
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - ST(z7,4,A)
+  - ST(z9,4,V)
+  - S(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,V)
+  - K(z3,128,V)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: softmax_exp
+  size_bits: 65536
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - ST(z7,4,A)
+  - ST(z9,4,V)
+  - ST(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,V)
+  - K(z3,128,V)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: probs
+  size_bits: 65536
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - ST(z7,4,A)
+  - ST(z9,4,V)
+  - ST(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,V)
+  - K(z3,128,V)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: h_ff1
+  size_bits: 65536
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - S(z7,4,V)
+  - ST(z9,4,V)
+  - ST(z4,4,A)
+  - K(z10,128,I)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,V)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,I)
+  - K(z3,128,I)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: h_ff1_relu
+  size_bits: 65536
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - ST(z7,4,V)
+  - ST(z9,4,V)
+  - ST(z4,4,A)
+  - K(z10,128,I)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,V)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,I)
+  - K(z3,128,I)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: scores_1.0
+  size_bits: 65536
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - ST(z7,4,A)
+  - S(z9,4,V)
+  - ST(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,V)
+  - K(z3,128,V)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: scores_1.1
+  size_bits: 65536
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - ST(z7,4,A)
+  - S(z9,4,V)
+  - ST(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,V)
+  - K(z3,128,V)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: softmax_exp_1.0
+  size_bits: 65536
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - ST(z7,4,A)
+  - S(z9,4,V)
+  - ST(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,V)
+  - K(z3,128,V)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: softmax_exp_1.1
+  size_bits: 65536
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - ST(z7,4,A)
+  - S(z9,4,V)
+  - ST(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,V)
+  - K(z3,128,V)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: probs_1
+  size_bits: 65536
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - ST(z7,4,A)
+  - ST(z9,4,V)
+  - S(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,V)
+  - K(z3,128,V)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: h_ff1_1
+  size_bits: 65536
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - ST(z7,4,V)
+  - ST(z9,4,V)
+  - ST(z4,4,A)
+  - K(z10,128,I)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,V)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,I)
+  - K(z3,128,I)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: h_ff1_relu_1
+  size_bits: 65536
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - S(z7,4,V)
+  - ST(z9,4,V)
+  - ST(z4,4,A)
+  - K(z10,128,I)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,V)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,I)
+  - K(z3,128,I)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: q
+  size_bits: 16384
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - ST(z7,4,A)
+  - S(z9,4,V)
+  - ST(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,V)
+  - K(z3,128,I)
+  - K(z2,128,I)
+  - K(z1,32,V)
+  - K(z0,128,I)
+- tensor: context
+  size_bits: 16384
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - ST(z7,4,A)
+  - ST(z9,4,V)
+  - S(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,V)
+  - K(z4,1,V)
+  - K(z3,128,I)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: y
+  size_bits: 16384
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - ST(z7,4,A)
+  - S(z9,4,V)
+  - ST(z4,4,I)
+  - K(z10,128,I)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,V)
+  - K(z5,32,I)
+  - K(z4,1,I)
+  - K(z3,128,I)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: y_out_1
+  size_bits: 16384
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - S(z7,4,I)
+  - ST(z9,4,V)
+  - ST(z4,4,A)
+  - K(z10,128,V)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,I)
+  - K(z3,128,I)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: q_1
+  size_bits: 16384
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - ST(z7,4,A)
+  - ST(z9,4,V)
+  - S(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,V)
+  - K(z3,128,I)
+  - K(z2,128,I)
+  - K(z1,32,V)
+  - K(z0,128,I)
+- tensor: context_1
+  size_bits: 16384
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - ST(z7,4,A)
+  - S(z9,4,V)
+  - ST(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,V)
+  - K(z4,1,V)
+  - K(z3,128,I)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: y_1
+  size_bits: 16384
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - S(z7,4,I)
+  - ST(z9,4,V)
+  - ST(z4,4,A)
+  - K(z10,128,I)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,V)
+  - K(z5,32,I)
+  - K(z4,1,I)
+  - K(z3,128,I)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: y_out
+  size_bits: 16384
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - ST(z7,4,A)
+  - ST(z9,4,V)
+  - ST(z4,4,A)
+  - K(z10,128,V)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,I)
+  - K(z3,128,I)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: softmax_max
+  size_bits: 512
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - ST(z7,4,A)
+  - S(z9,4,V)
+  - ST(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,V)
+  - K(z3,128,I)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: softmax_sum
+  size_bits: 512
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - ST(z7,4,A)
+  - S(z9,4,V)
+  - ST(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,V)
+  - K(z3,128,I)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: softmax_max_1
+  size_bits: 512
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - ST(z7,4,A)
+  - ST(z9,4,V)
+  - ST(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,V)
+  - K(z3,128,I)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+- tensor: softmax_sum_1
+  size_bits: 512
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z9,16,V)
+  - ST(z7,4,A)
+  - ST(z9,4,V)
+  - ST(z4,4,V)
+  - K(z10,128,I)
+  - K(z9,2,V)
+  - K(z8,1,V)
+  - K(z7,128,I)
+  - K(z6,128,I)
+  - K(z5,32,I)
+  - K(z4,1,V)
+  - K(z3,128,I)
+  - K(z2,128,I)
+  - K(z1,32,I)
+  - K(z0,128,I)
+slots:
+- slot: 0
+  slot_latency_cycles: 0
+  compute_contributors: []
+  transfer_contributors: []
+- slot: 1
+  slot_latency_cycles: 1024
+  compute_contributors: []
+  transfer_contributors:
+  - transfer: Transfer(W_ff1)
+    tensor_bits: 1048576
+    min_link_bandwidth_bits_per_cycle: 128
+    path_cycles: 8192
+    active_latency_cycles: 8192
+    reuse_factor: 16
+    latency_contribution_cycles: 512
+- slot: 2
+  slot_latency_cycles: 1024
+  compute_contributors: []
+  transfer_contributors:
+  - transfer: Transfer(W_ff2)
+    tensor_bits: 1048576
+    min_link_bandwidth_bits_per_cycle: 128
+    path_cycles: 8192
+    active_latency_cycles: 8192
+    reuse_factor: 16
+    latency_contribution_cycles: 512
+- slot: 3
+  slot_latency_cycles: 256
+  compute_contributors: []
+  transfer_contributors:
+  - transfer: Transfer(Wk)
+    tensor_bits: 262144
+    min_link_bandwidth_bits_per_cycle: 128
+    path_cycles: 2048
+    active_latency_cycles: 128
+    reuse_factor: 16
+    latency_contribution_cycles: 128
+- slot: 4
+  slot_latency_cycles: 256
+  compute_contributors: []
+  transfer_contributors:
+  - transfer: Transfer(Wo)
+    tensor_bits: 262144
+    min_link_bandwidth_bits_per_cycle: 128
+    path_cycles: 2048
+    active_latency_cycles: 2048
+    reuse_factor: 16
+    latency_contribution_cycles: 128
+- slot: 5
+  slot_latency_cycles: 256
+  compute_contributors: []
+  transfer_contributors:
+  - transfer: Transfer(Wq)
+    tensor_bits: 262144
+    min_link_bandwidth_bits_per_cycle: 128
+    path_cycles: 2048
+    active_latency_cycles: 2048
+    reuse_factor: 16
+    latency_contribution_cycles: 128
+- slot: 6
+  slot_latency_cycles: 256
+  compute_contributors: []
+  transfer_contributors:
+  - transfer: Transfer(Wv)
+    tensor_bits: 262144
+    min_link_bandwidth_bits_per_cycle: 128
+    path_cycles: 2048
+    active_latency_cycles: 128
+    reuse_factor: 16
+    latency_contribution_cycles: 128
+- slot: 7
+  slot_latency_cycles: 256
+  compute_contributors: []
+  transfer_contributors:
+  - transfer: Transfer(x)
+    tensor_bits: 262144
+    min_link_bandwidth_bits_per_cycle: 128
+    path_cycles: 2048
+    active_latency_cycles: 2048
+    reuse_factor: 16
+    latency_contribution_cycles: 128
+- slot: 8
+  slot_latency_cycles: 65
+  compute_contributors:
+  - node: proj_k
+    cost_lut_core_count: 4
+    lut_latency_cycles: 1031
+    active_fraction: 0.0625
+    active_latency_cycles: 64.4375
+  transfer_contributors: []
+- slot: 9
+  slot_latency_cycles: 146
+  compute_contributors:
+  - node: proj_q
+    cost_lut_core_count: 4
+    lut_latency_cycles: 133
+    active_fraction: 1
+    active_latency_cycles: 133.0
+  transfer_contributors:
+  - transfer: Transfer(k)
+    tensor_bits: 262144
+    min_link_bandwidth_bits_per_cycle: null
+    path_cycles: 0
+    active_latency_cycles: 0
+    reuse_factor: 16
+    latency_contribution_cycles: 0
+- slot: 10
+  slot_latency_cycles: 65
+  compute_contributors:
+  - node: proj_v
+    cost_lut_core_count: 4
+    lut_latency_cycles: 1031
+    active_fraction: 0.0625
+    active_latency_cycles: 64.4375
+  transfer_contributors:
+  - transfer: Transfer(q)
+    tensor_bits: 16384
+    min_link_bandwidth_bits_per_cycle: 32
+    path_cycles: 48
+    active_latency_cycles: 48
+    reuse_factor: 1
+    latency_contribution_cycles: 48
+- slot: 11
+  slot_latency_cycles: 41
+  compute_contributors:
+  - node: scores
+    cost_lut_core_count: 4
+    lut_latency_cycles: 41
+    active_fraction: 1
+    active_latency_cycles: 41.0
+  transfer_contributors:
+  - transfer: Transfer(v)
+    tensor_bits: 262144
+    min_link_bandwidth_bits_per_cycle: null
+    path_cycles: 0
+    active_latency_cycles: 0
+    reuse_factor: 16
+    latency_contribution_cycles: 0
+- slot: 12
+  slot_latency_cycles: 512
+  compute_contributors: []
+  transfer_contributors:
+  - transfer: Transfer(scores)
+    tensor_bits: 65536
+    min_link_bandwidth_bits_per_cycle: 32
+    path_cycles: 512
+    active_latency_cycles: 512
+    reuse_factor: 1
+    latency_contribution_cycles: 512
+- slot: 13
+  slot_latency_cycles: 9
+  compute_contributors:
+  - node: softmax_max
+    cost_lut_core_count: 4
+    lut_latency_cycles: 9
+    active_fraction: 1
+    active_latency_cycles: 9.0
+  transfer_contributors: []
+- slot: 14
+  slot_latency_cycles: 4
+  compute_contributors: []
+  transfer_contributors:
+  - transfer: Transfer(softmax_max)
+    tensor_bits: 512
+    min_link_bandwidth_bits_per_cycle: 32
+    path_cycles: 4
+    active_latency_cycles: 4
+    reuse_factor: 1
+    latency_contribution_cycles: 4
+- slot: 15
+  slot_latency_cycles: 256
+  compute_contributors:
+  - node: softmax_exp
+    cost_lut_core_count: 1
+    lut_latency_cycles: 256
+    active_fraction: 1
+    active_latency_cycles: 256.0
+  transfer_contributors: []
+- slot: 16
+  slot_latency_cycles: 512
+  compute_contributors: []
+  transfer_contributors:
+  - transfer: Transfer(softmax_exp)
+    tensor_bits: 65536
+    min_link_bandwidth_bits_per_cycle: 32
+    path_cycles: 512
+    active_latency_cycles: 512
+    reuse_factor: 1
+    latency_contribution_cycles: 512
+- slot: 17
+  slot_latency_cycles: 9
+  compute_contributors:
+  - node: softmax_sum
+    cost_lut_core_count: 4
+    lut_latency_cycles: 9
+    active_fraction: 1
+    active_latency_cycles: 9.0
+  transfer_contributors: []
+- slot: 18
+  slot_latency_cycles: 4
+  compute_contributors: []
+  transfer_contributors:
+  - transfer: Transfer(softmax_sum)
+    tensor_bits: 512
+    min_link_bandwidth_bits_per_cycle: 32
+    path_cycles: 4
+    active_latency_cycles: 4
+    reuse_factor: 1
+    latency_contribution_cycles: 4
+- slot: 19
+  slot_latency_cycles: 129
+  compute_contributors:
+  - node: softmax_div
+    cost_lut_core_count: 1
+    lut_latency_cycles: 127
+    active_fraction: 1
+    active_latency_cycles: 127.0
+  transfer_contributors: []
+- slot: 20
+  slot_latency_cycles: 512
+  compute_contributors: []
+  transfer_contributors:
+  - transfer: Transfer(probs)
+    tensor_bits: 65536
+    min_link_bandwidth_bits_per_cycle: 32
+    path_cycles: 512
+    active_latency_cycles: 512
+    reuse_factor: 1
+    latency_contribution_cycles: 512
+- slot: 21
+  slot_latency_cycles: 71
+  compute_contributors:
+  - node: context
+    cost_lut_core_count: 4
+    lut_latency_cycles: 71
+    active_fraction: 1
+    active_latency_cycles: 71.0
+  transfer_contributors: []
+- slot: 22
+  slot_latency_cycles: 48
+  compute_contributors: []
+  transfer_contributors:
+  - transfer: Transfer(context)
+    tensor_bits: 16384
+    min_link_bandwidth_bits_per_cycle: 32
+    path_cycles: 48
+    active_latency_cycles: 48
+    reuse_factor: 1
+    latency_contribution_cycles: 48
+- slot: 23
+  slot_latency_cycles: 146
+  compute_contributors:
+  - node: out_proj
+    cost_lut_core_count: 4
+    lut_latency_cycles: 133
+    active_fraction: 1
+    active_latency_cycles: 133.0
+  transfer_contributors: []
+- slot: 24
+  slot_latency_cycles: 128
+  compute_contributors: []
+  transfer_contributors:
+  - transfer: Transfer(y)
+    tensor_bits: 16384
+    min_link_bandwidth_bits_per_cycle: 32
+    path_cycles: 128
+    active_latency_cycles: 128
+    reuse_factor: 1
+    latency_contribution_cycles: 128
+- slot: 25
+  slot_latency_cycles: 287
+  compute_contributors:
+  - node: ffn1
+    cost_lut_core_count: 4
+    lut_latency_cycles: 287
+    active_fraction: 1
+    active_latency_cycles: 287.0
+  transfer_contributors: []
+- slot: 26
+  slot_latency_cycles: 512
+  compute_contributors: []
+  transfer_contributors:
+  - transfer: Transfer(h_ff1)
+    tensor_bits: 65536
+    min_link_bandwidth_bits_per_cycle: 32
+    path_cycles: 512
+    active_latency_cycles: 512
+    reuse_factor: 1
+    latency_contribution_cycles: 512
+- slot: 27
+  slot_latency_cycles: 128
+  compute_contributors:
+  - node: ffn_relu
+    cost_lut_core_count: 1
+    lut_latency_cycles: 128
+    active_fraction: 1
+    active_latency_cycles: 128.0
+  transfer_contributors: []
+- slot: 28
+  slot_latency_cycles: 512
+  compute_contributors: []
+  transfer_contributors:
+  - transfer: Transfer(h_ff1_relu)
+    tensor_bits: 65536
+    min_link_bandwidth_bits_per_cycle: 32
+    path_cycles: 512
+    active_latency_cycles: 512
+    reuse_factor: 1
+    latency_contribution_cycles: 512
+- slot: 29
+  slot_latency_cycles: 287
+  compute_contributors:
+  - node: ffn2
+    cost_lut_core_count: 4
+    lut_latency_cycles: 287
+    active_fraction: 1
+    active_latency_cycles: 287.0
+  transfer_contributors: []
+- slot: 30
+  slot_latency_cycles: 256
+  compute_contributors: []
+  transfer_contributors:
+  - transfer: Transfer(y_out_1)
+    tensor_bits: 16384
+    min_link_bandwidth_bits_per_cycle: 32
+    path_cycles: 256
+    active_latency_cycles: 256
+    reuse_factor: 1
+    latency_contribution_cycles: 256
+- slot: 31
+  slot_latency_cycles: 0
+  compute_contributors: []
+  transfer_contributors: []

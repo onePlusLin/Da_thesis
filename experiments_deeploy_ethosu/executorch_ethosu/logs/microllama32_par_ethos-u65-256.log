@@ -1,0 +1,87 @@
+INFO :Tip - For more verbose logs, use --debug. Use -i <path> to save artifacts to a given directory.
+INFO :Load model file /tmp/et_models/microllama32_par.py Variable ModelUnderTest=<Model> ModelInputs=<ModelInput>
+INFO :Quantizing Model...
+INFO :
+----------------------------------------------------------------------------------------------------
+                                     FINAL QUANTIZATION REPORT                                      
+----------------------------------------------------------------------------------------------------
+PatternQuantizer using GlobalNodeFinder targeting all nodes
+Annotating with arm_quantizer.get_symmetric_quantization_config(per_channel=1, qat=0, dynamic=0, act_range=[-128, 127], weight_range=[-127, 127])
+Supported operators and patterns defined by None
+   Accepted nodes: 68
+   Rejected due to previous annotation: 0
+   Rejected nodes: 0
+
+----------------------------------------------------------------------------------------------------
+SharedQspecQuantizer using 
+Annotating with shared qparams for connected targeted nodes
+Supported operators and patterns defined by CUSTOM TARGETS: aten.clone.default, aten.lift_fresh_copy.default, aten.detach_.default, aten.alias.default, aten.alias_copy.default, aten.copy_.default, aten.detach_copy.default, aten.unfold_copy.default, aten.unbind.int, aten.minimum.default, aten.maximum.default, aten.min.dim, aten.max.dim, aten.amin.default, aten.amax.default, aten.permute.default, aten.permute_copy.default, aten.transpose.int, aten.swapaxes.default, aten.transpose_copy.int, aten.t_copy.default, aten.t.default, aten.repeat.default, aten.repeat_interleave.self_int, aten.expand_copy.default, aten.expand.default, aten.expand_as.default, aten.select.int, aten.select_copy.int, aten.slice.Tensor, aten.slice_copy.Tensor, aten.split.Tensor, aten.split_with_sizes.default, aten.split_copy.Tensor, aten.tile.default, aten.flip.default, aten.roll.default, aten.index_select.default, aten.index_put.default, aten.index_put_.default, aten.index_copy.default, aten.index_copy_.default, aten.contiguous.default, aten.as_strided_copy.default, aten.pixel_shuffle.default, aten.pixel_unshuffle.default, aten.cat.default, aten.concat.default, aten.concatenate.default, aten.stack.default, aten.dropout.default, aten.dropout_.default, aten.chunk.default, aten.index.Tensor, aten.gather.default, <built-in function getitem>, aten.squeeze.default, aten.squeeze_copy.default, aten.squeeze_copy.dim, aten.squeeze.dim, aten.squeeze.dims, aten.squeeze_.dim, aten.unsqueeze.default, aten.unsqueeze_copy.default, aten.reshape.default, aten.view.default, aten.view_as.default, aten.view_copy.default, aten._unsafe_view.default, aten.unflatten.int, aten.flatten.using_ints, aten.pad.default, aten.constant_pad_nd.default, aten.clamp.default, aten.clamp.Tensor, aten.clamp_min.default, aten.clamp_max.default, aten.clip.default, aten.hardtanh.default, aten.hardtanh_.default, aten.relu.default, aten.relu_.default, aten.eq.Scalar, aten.ne.Scalar, aten.ge.Scalar, aten.gt.Scalar, aten.le.Scalar, aten.lt.Scalar, aten.where.self, aten.where.default, while_loop, cond
+   Accepted nodes: 40
+   Rejected due to previous annotation: 0
+   Rejected nodes: 0
+
+----------------------------------------------------------------------------------------------------
+Non annotated nodes: 0
+----------------------------------------------------------------------------------------------------
+INFO :Lowering Model to Edge with delegation...
+INFO :Partitioning for EthosUBackend: TOSA-1.0+INT+int16+int4+u55
+INFO :The following nodes were rejected for TOSA-1.0+INT+int16+int4+u55:
+INFO :
+No nodes rejected.
+INFO :(Placeholders and outputs are not included in this list)
+INFO :ConvertExpandCopyToRepeatPass: removed 8 redundant expand_copy operator(s).
+INFO :Warning: Option --verbose-operators is deprecated and will be removed in a future release.
+
+Network summary for out
+Accelerator configuration               Ethos_U65_256
+System configuration               Ethos_U65_High_End
+Memory mode                      Dedicated_Sram_384KB
+Accelerator clock                                1000 MHz
+Design peak SRAM bandwidth                      14.90 GB/s
+Design peak DRAM bandwidth                       3.49 GB/s
+
+Total SRAM used                                 86.00 KiB
+Total DRAM used                                190.02 KiB
+
+CPU operators = 0 (0.0%)
+NPU operators = 100 (100.0%)
+
+Average SRAM bandwidth                           4.47 GB/s
+Input   SRAM bandwidth                           2.84 MB/batch
+Weight  SRAM bandwidth                           0.12 MB/batch
+Output  SRAM bandwidth                           1.60 MB/batch
+Total   SRAM bandwidth                           4.57 MB/batch
+Total   SRAM bandwidth            per input      4.57 MB/inference (batch size 1)
+
+Average DRAM bandwidth                           0.65 GB/s
+Input   DRAM bandwidth                           0.28 MB/batch
+Weight  DRAM bandwidth                           0.11 MB/batch
+Output  DRAM bandwidth                           0.27 MB/batch
+Total   DRAM bandwidth                           0.66 MB/batch
+Total   DRAM bandwidth            per input      0.66 MB/inference (batch size 1)
+
+Neural network macs                           3752960 MACs/batch
+
+Info: The numbers below are internal compiler estimates.
+For performance numbers the compiled network should be run on an FVP Model or FPGA.
+
+Network Tops/s                                   0.01 Tops/s
+
+NPU cycles                                    1006601 cycles/batch
+SRAM Access cycles                             295162 cycles/batch
+DRAM Access cycles                             172258 cycles/batch
+On-chip Flash Access cycles                         0 cycles/batch
+Off-chip Flash Access cycles                        0 cycles/batch
+Total cycles                                  1021490 cycles/batch
+
+Batch Inference time                 1.02 ms,  978.96 inferences/s (batch size 1)
+INFO :Lowering Model to ExecuTorch...
+Delegation summary:
+  Model was partially delegated.
+  Delegated partitions for silicon acceleration: 1
+  Non-delegated ops: 3
+  Non-delegated operators:
+    - cortex_m_dequantize_per_tensor_default: 1
+    - cortex_m_quantize_per_tensor_default: 1
+    - getitem: 1
+PTE file saved as /tmp/et_out/microllama32_par_ethos-u65-256.pte

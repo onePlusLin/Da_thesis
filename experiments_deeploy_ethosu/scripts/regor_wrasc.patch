@@ -1,0 +1,342 @@
+diff --git a/ethosu/regor/compiler/cascade_builder.cpp b/ethosu/regor/compiler/cascade_builder.cpp
+index 73ffc904..cd674080 100644
+--- a/ethosu/regor/compiler/cascade_builder.cpp
++++ b/ethosu/regor/compiler/cascade_builder.cpp
+@@ -120,6 +120,32 @@ CascadeBuilder::CascadeBuilder(vector_span<std::unique_ptr<SchedulerOperation>>
+ }
+ 
+ 
++namespace
++{
++
++int GetOpEncodedWeightBytes(const SchedulerOperation *op, const SchedulerOpInfo *refCost, const SchedulerOpInfo *fbCost)
++{
++    if ( refCost && refCost->bufferedWeightTensor.AllocatedSize() > 0 )
++    {
++        return refCost->bufferedWeightTensor.AllocatedSize();
++    }
++    if ( refCost && refCost->npuWeightsTensor )
++    {
++        return refCost->npuWeightsTensor->AllocationSizeBytes();
++    }
++    if ( fbCost && fbCost->npuWeightsTensor )
++    {
++        return fbCost->npuWeightsTensor->AllocationSizeBytes();
++    }
++    if ( const auto *wConn = op->TryInput(TensorUsage::Weights) )
++    {
++        return wConn->tensor->AllocationSizeBytes();
++    }
++    return 0;
++}
++
++}  // namespace
++
+ void CascadeBuilder::BuildCascades(Schedule *refSchedule, Schedule *fallbackSchedule, Address guidingStagingLimit)
+ {
+     BufferMap buffers;
+@@ -169,9 +195,10 @@ void CascadeBuilder::BuildCascades(Schedule *refSchedule, Schedule *fallbackSche
+         std::vector<SchedulerOperation *> opsInCascade = {op};
+         std::vector<SchedulerOperation *> opsInBestCascade = {op};
+ 
+-        // Get the size of the weight buffer
++        // Get the size of the weight buffer (and track unbuffered encoded weight footprint for Weight-First SRAM budgeting)
+         auto *refCost = refSchedule->Cost(op);
+         int weightBufferSize = refCost->bufferedWeightTensor.AllocatedSize();
++        int64_t pinnedUnbufferedWeights = (weightBufferSize > 0) ? 0 : GetOpEncodedWeightBytes(op, refCost, fallbackCost);
+ 
+         // The first IFM is stored in full unless spilling disables it.
+         const int ifmStoredSize = (ifm->tensor->memArea.memory == _stagingMemory) ? ifm->tensor->AllocationSizeBytes() : 0;
+@@ -302,22 +329,63 @@ void CascadeBuilder::BuildCascades(Schedule *refSchedule, Schedule *fallbackSche
+ 
+             if ( _spilling )
+             {
+-                // Set uncascadedStagingUsage to usage if the op where to be run fully in staging
++                auto *currentFbCost = fallbackSchedule->Cost(currentOp);
++                const int curFullWeightBytes = GetOpEncodedWeightBytes(currentOp, refCost, currentFbCost);
++                const int64_t curUnbufferedWeight = (opWeightBuffer > 0) ? 0 : curFullWeightBytes;
++
++                // Bottleneck contraction cut-point: if we already formed a valid >=2-op cascade and the contracted
++                // boundary feature map fits comfortably in SRAM alongside the next op pair's weights, close the
++                // current short cascade so FastStorageAllocator pins the boundary activation in SRAM while keeping
++                // large stripes and 100% SRAM weight residency in each short cascade.
++                const int producerFullIfmSize = producer->IFM(producer->PrimaryIfmIndex())->tensor->AllocationSizeBytes();
++                if ( opsInBestCascade.size() >= 2 && curFullWeightBytes > 0 && opFullIfmSize < producerFullIfmSize &&
++                     (int64_t(opFullIfmSize) + 2LL * int64_t(curFullWeightBytes) + NonLocalUsage(*currentOp) <= peakStagingUsage) )
++                {
++                    break;
++                }
++
++                // Set uncascadedStagingUsage to usage if the op were to be run standalone in staging (including its weight buffer)
+                 const CascadeBuffer fullIfmBuffer(currentIfm->shape, opFullIfmSize);
+                 const CascadeBuffer fullOfmBuffer(currentOfm->shape, opFullOfmSize);
+                 int uncascadedStagingUsage =
+-                    CanReuseCascadeRollingBuffer(currentOp, fallbackSchedule->Cost(currentOp), fullIfmBuffer, fullOfmBuffer) ?
+-                        opFullIfmSize + NonLocalUsage(*currentOp) :
+-                        opFullIfmSize + opFullOfmSize + NonLocalUsage(*currentOp);
++                    (CanReuseCascadeRollingBuffer(currentOp, currentFbCost, fullIfmBuffer, fullOfmBuffer) ?
++                            opFullIfmSize + NonLocalUsage(*currentOp) :
++                            opFullIfmSize + opFullOfmSize + NonLocalUsage(*currentOp)) +
++                    curFullWeightBytes;
+                 int cascadeLocalSize = ifmStoredSize + cascadeBuffersSize;
+                 int cascadeSize = cascadeLocalSize + segmentNonLocalMax;
+-                // Cascade until an Op fits in its entirety or the accumulated buffers no longer fit
+-                if ( (uncascadedStagingUsage < peakStagingUsage) || (cascadeSize > peakStagingUsage) )
++                int64_t weightPinnedCascadeSize = int64_t(cascadeSize) + pinnedUnbufferedWeights + curUnbufferedWeight;
++
++                if ( uncascadedStagingUsage < peakStagingUsage || cascadeSize > peakStagingUsage )
+                 {
+                     break;
+                 }
++                else if ( weightPinnedCascadeSize <= peakStagingUsage )
++                {
++                    // Weight-First Fast Path: all weights in the cascade + rolling buffers fit in SRAM (zero weight refetch)
++                    pinnedUnbufferedWeights += curUnbufferedWeight;
++                    opsInBestCascade = opsInCascade;
++                    bestCascadeSize = int(weightPinnedCascadeSize);
++                    bestCascadeLocalSize = cascadeLocalSize + int(pinnedUnbufferedWeights);
++                }
+                 else
+                 {
++                    // Weights cannot all reside in SRAM: check Weight-Reuse-Aware net off-chip DRAM criterion
++                    const int fullH = currentOp->OFM()->SliceShape().Height();
++                    const int stripeH = std::max(1, refCost->stripe.Height());
++                    const int64_t availForRolling = std::max<int64_t>(
++                        ifmBufferSize, int64_t(peakStagingUsage) - int64_t(ifmStoredSize + segmentNonLocalMax));
++                    const int maxFeasibleStripeH = int(std::min<int64_t>(
++                        fullH, std::max<int64_t>(stripeH, (availForRolling * stripeH) / std::max(1, ifmBufferSize))));
++                    const int minPossibleStripes = std::max(2, (fullH + maxFeasibleStripeH - 1) / maxFeasibleStripeH);
++
++                    const int64_t weightRefetchPenalty = int64_t(minPossibleStripes - 1) * int64_t(curFullWeightBytes);
++                    const int64_t singleEdgeActGain = 2LL * int64_t(opFullIfmSize);
++
++                    if ( weightRefetchPenalty >= singleEdgeActGain )
++                    {
++                        break;
++                    }
+                     opsInBestCascade = opsInCascade;
+                     bestCascadeSize = cascadeSize;
+                     bestCascadeLocalSize = cascadeLocalSize;
+diff --git a/ethosu/regor/compiler/faststorage_allocator.cpp b/ethosu/regor/compiler/faststorage_allocator.cpp
+index 0e23f984..7eeb972e 100644
+--- a/ethosu/regor/compiler/faststorage_allocator.cpp
++++ b/ethosu/regor/compiler/faststorage_allocator.cpp
+@@ -138,7 +138,9 @@ void FastStorageAllocator::AllocateFeatureMaps(const std::vector<std::unique_ptr
+         auto opGroup = schedOp->OpGroup();
+         assert(opGroup != nullptr);
+         auto cost = schedule->Cost(schedOp.get());
+-        if ( cost->cascade == 0 )
++        // Uncascaded ops AND the final op of a cascade produce a full feature map OFM (not a rolling buffer)
++        // that should be considered as a candidate for fast storage (SRAM) staging.
++        if ( cost->cascade == 0 || cost->cascade == schedOp->Index() )
+         {
+             SchedulerConnection *ofm = schedOp->OFM();
+             if ( !ofm->tensor->consumers.empty() && !ofm->tensor->hasCPUReaders && !ofm->tensor->isGraphOutput &&
+diff --git a/ethosu/regor/compiler/scheduler.cpp b/ethosu/regor/compiler/scheduler.cpp
+index be48112a..a6316ea8 100644
+--- a/ethosu/regor/compiler/scheduler.cpp
++++ b/ethosu/regor/compiler/scheduler.cpp
+@@ -1458,6 +1458,7 @@ bool Scheduler::ProposeSlicedWeightBuffering(SchedulerConnection *weights, Sched
+         const bool opcycleDominated = refCost->perf.opRunCycles > cyclesUnmoved;
+ 
+         // Pre-select a buffering method to shortcut wasteful weight encoding attempts.
++        bool cascadeWeightReuseBenefit = false;
+         {
+             const bool canFullDepthBuffer = (fullWeightsBytes <= bufferLimitBytes);
+             const unsigned weightConsumers = AdjacentWeightConsumers(_ops, weightTens, schedOp, cost, prevOp, prevCost, refSchedule);
+@@ -1476,11 +1477,13 @@ bool Scheduler::ProposeSlicedWeightBuffering(SchedulerConnection *weights, Sched
+                 }
+             }
+ 
+-            // Full depth buffer if we have to or if full buffering is sufficiently hidden (~95% covered,
+-            // or leaves less than 1/20th of the transfer cycles visible)
++            // Full depth buffer if we have to, if full buffering is sufficiently hidden (~95% covered,
++            // or leaves less than 1/20th of the transfer cycles visible), or if pinning weights in SRAM
++            // across multiple cascade stripes reduces total weight read cycles (Weight-Reuse-Aware Cascading).
+             int64_t staticTestCycles = DivRoundUp<int64_t>(visibleFullTransferCycles, stripeRepeats);
+             bool fullBufferingHidden = (visibleFullTransferCycles < (fullTransferCycles / 20)) || (staticTestCycles < STARTUP_DELAY_CYCLES);
+-            if ( canFullDepthBuffer && (weightConsumers > 1 || (!canSlice && (fullBufferingHidden || forceInitialBuffer))) )
++            cascadeWeightReuseBenefit = !canSlice && (stripeRepeats > 1) && (cyclesFullBuffered < cyclesUnmoved);
++            if ( canFullDepthBuffer && (weightConsumers > 1 || (!canSlice && (fullBufferingHidden || forceInitialBuffer)) || cascadeWeightReuseBenefit) )
+             {
+                 if ( (cyclesFullBuffered < cyclesUnmoved) || !opcycleDominated )
+                 {
+@@ -1697,8 +1700,9 @@ bool Scheduler::ProposeSlicedWeightBuffering(SchedulerConnection *weights, Sched
+                 }
+             }
+ 
+-            // Take the buffering option if it looks the SAME or BETTER
+-            if ( (originalPerf < newPerf) || (refetches == 1 && (fullTransferCycles + perf.weightReadCycles > originalPerf)) )
++            // Take the buffering option if it looks the SAME or BETTER (or if pinning weights across cascade stripes saves DRAM refetches)
++            if ( !cascadeWeightReuseBenefit &&
++                 ((originalPerf < newPerf) || (refetches == 1 && (fullTransferCycles + perf.weightReadCycles > originalPerf))) )
+             {
+                 return false;  // No buffering
+             }
+@@ -1836,10 +1840,108 @@ std::shared_ptr<Schedule> Scheduler::OptimizeSchedule(Schedule *schedule, const
+     // Update memory snapshot
+     UpdateOpMemorySnapshot(schedule);
+ 
++    // Reserve SRAM headroom at cascade timepoints for boundary IFM/OFM feature maps that FastStorageAllocator
++    // can promote to SRAM, preventing weight/rolling buffers from evicting heavily-reused boundary activations.
++    if ( _spilling && !schedule->cascades.empty() )
++    {
++        for ( const auto &kv : schedule->cascades )
++        {
++            const CascadeInfo &ci = kv.second;
++            auto *firstOp = _ops.at(ci.start).get();
++            auto *lastOp = _ops.at(ci.end).get();
++            auto *firstCost = schedule->Cost(firstOp);
++            if ( !firstCost ) continue;
++            int t = firstCost->timeIndex;
++            if ( t < 0 || t >= int(schedule->memorySnapshot.memory.size()) ) continue;
++
++            int reserveBytes = 0;
++            auto *inConn = firstOp->IFM(firstOp->PrimaryIfmIndex());
++            if ( inConn->tensor->memArea != _arch->StagingMemory() && !inConn->tensor->isPersistent &&
++                 !inConn->tensor->IsConstant() && !inConn->tensor->producers.empty() )
++            {
++                reserveBytes += inConn->tensor->AllocationSizeBytes();
++            }
++            auto *outConn = lastOp->OFM();
++            if ( outConn->tensor->memArea != _arch->StagingMemory() && !outConn->tensor->isPersistent &&
++                 !outConn->tensor->isGraphOutput && !outConn->tensor->consumers.empty() )
++            {
++                reserveBytes += outConn->tensor->AllocationSizeBytes();
++            }
++
++            int curUsed = schedule->memorySnapshot.memory[t].Used();
++            if ( reserveBytes > 0 && (curUsed + reserveBytes <= int(stagingLimitBytes)) )
++            {
++                schedule->memorySnapshot.memory[t].nonlocal += reserveBytes;
++            }
++        }
++    }
++
+     // Propose schedule buffering to the optimized schedule
+     auto optSchedule = ProposeScheduleBuffering(schedule, stagingLimitBytes);
+     optSchedule->cascades = std::move(schedule->cascades);  // TODO: Check this is okay
+-    // Copy the cascade's metadata from the unbuffered schedule
++
++    // Monotonic Cost-Model Fallback Gate: if any finalized cascade causes more off-chip weight re-fetch DRAM
++    // traffic than the intermediate activation DRAM traffic it eliminates, revert that segment to maxSchedule.
++    if ( _spilling && !optSchedule->cascades.empty() )
++    {
++        std::vector<int> cascadesToRevert;
++        for ( const auto &kv : optSchedule->cascades )
++        {
++            const CascadeInfo &ci = kv.second;
++            int64_t savedActDram = 0;
++            int64_t weightRefetchPenalty = 0;
++            for ( int i = ci.start; i <= ci.end; i++ )
++            {
++                auto *op = _ops.at(i).get();
++                if ( !op->IsNpuOp() ) continue;
++                auto *c = optSchedule->Cost(op);
++                if ( !c ) continue;
++                if ( i > ci.start )
++                {
++                    savedActDram += 2LL * int64_t(op->IFM(op->PrimaryIfmIndex())->tensor->AllocationSizeBytes());
++                }
++                if ( c->bufferedWeightTensor.buffering == Buffering::None && c->npuWeightsTensor )
++                {
++                    int fullH = op->OFM()->SliceShape().Height();
++                    int stripeH = std::max(1, c->stripe.Height());
++                    int stripes = (fullH + stripeH - 1) / stripeH;
++                    if ( stripes > 1 )
++                    {
++                        weightRefetchPenalty += int64_t(stripes - 1) * int64_t(c->npuWeightsTensor->AllocationSizeBytes());
++                    }
++                }
++            }
++            if ( weightRefetchPenalty >= savedActDram )
++            {
++                cascadesToRevert.push_back(kv.first);
++            }
++        }
++        if ( !cascadesToRevert.empty() )
++        {
++            for ( int cid : cascadesToRevert )
++            {
++                const CascadeInfo ci = optSchedule->cascades.at(cid);
++                optSchedule->cascades.erase(cid);
++                for ( int i = ci.start; i <= ci.end; i++ )
++                {
++                    auto *op = _ops.at(i).get();
++                    if ( auto *fb = maxSchedule->Cost(op) )
++                    {
++                        auto copy = std::make_unique<SchedulerOpInfo>(*fb);
++                        copy->cascade = 0;
++                        copy->firstInCascade = false;
++                        schedule->SetCost(*op, std::move(copy));
++                    }
++                }
++            }
++            schedule->cascades = optSchedule->cascades;
++            UpdateOpMemorySnapshot(schedule);
++            auto rebuffered = ProposeScheduleBuffering(schedule, stagingLimitBytes);
++            rebuffered->cascades = std::move(schedule->cascades);
++            optSchedule = std::move(rebuffered);
++        }
++    }
++
+     return optSchedule;
+ }
+ 
+@@ -2017,12 +2119,54 @@ std::shared_ptr<Schedule> Scheduler::OptimizeSubSchedule(const CascadeInfo &casc
+         persistentInitialIFM = firstOpIfm->tensor->AllocationSizeBytes();
+     }
+ 
++    // In spilling mode, reserve SRAM headroom for stageable boundary feature maps (cascade entry IFM & exit OFM)
++    // so rolling-buffer expansion does not evict boundary activations back to DRAM during FastStorageAllocator.
++    int boundaryStageReserve = 0;
++    if ( _spilling )
++    {
++        int inCand = 0;
++        if ( firstOpIfm->tensor->memArea != _arch->StagingMemory() && !firstOpIfm->tensor->isPersistent &&
++             !firstOpIfm->tensor->IsConstant() && !firstOpIfm->tensor->producers.empty() )
++        {
++            inCand = firstOpIfm->tensor->AllocationSizeBytes();
++        }
++        int outCand = 0;
++        auto *lastOpOfm = subOps.back()->OFM();
++        if ( lastOpOfm->tensor->memArea != _arch->StagingMemory() && !lastOpOfm->tensor->isPersistent &&
++             !lastOpOfm->tensor->isGraphOutput && !lastOpOfm->tensor->consumers.empty() )
++        {
++            outCand = lastOpOfm->tensor->AllocationSizeBytes();
++        }
++        const int minLocalNeed = cascadeInfo.localMemUsage;
++        const int firstWeightBytes = refSchedule->Cost(firstOp)->npuWeightsTensor ?
++                                         refSchedule->Cost(firstOp)->npuWeightsTensor->AllocationSizeBytes() :
++                                         0;
++        const int minOneWeightNeed = firstWeightBytes + 16384;
++        if ( memUsageParallelToSubSchedule + minLocalNeed + inCand + outCand <= int(stagingLimitBytes) )
++        {
++            boundaryStageReserve = inCand + outCand;
++        }
++        else if ( (inCand + outCand > 0) &&
++                  (memUsageParallelToSubSchedule + minOneWeightNeed + inCand + outCand <= int(stagingLimitBytes)) )
++        {
++            boundaryStageReserve = inCand + outCand;
++        }
++        else if ( memUsageParallelToSubSchedule + minLocalNeed + inCand <= int(stagingLimitBytes) )
++        {
++            boundaryStageReserve = inCand;
++        }
++    }
++
+     // Calculate non-local-mem-usage per Operator
+     std::unordered_map<UniqueId, int> nonLocalMemUsage;
+-    nonLocalMemUsage[*firstOp] = memUsageParallelToSubSchedule;
++    nonLocalMemUsage[*firstOp] = memUsageParallelToSubSchedule + boundaryStageReserve;
+     for ( int i = 1; i < subOps.size(); i++ )
+     {
+-        nonLocalMemUsage[*subOps[i]] = memUsageParallelToSubSchedule + persistentInitialIFM;
++        nonLocalMemUsage[*subOps[i]] = memUsageParallelToSubSchedule + persistentInitialIFM + boundaryStageReserve;
++    }
++    if ( boundaryStageReserve > 0 && timeForCascade >= 0 && timeForCascade < int(subSchedule->memorySnapshot.memory.size()) )
++    {
++        subSchedule->memorySnapshot.memory[timeForCascade].nonlocal += boundaryStageReserve;
+     }
+ 
+     std::unordered_map<UniqueId, LiveRangeSummary> liveRanges;

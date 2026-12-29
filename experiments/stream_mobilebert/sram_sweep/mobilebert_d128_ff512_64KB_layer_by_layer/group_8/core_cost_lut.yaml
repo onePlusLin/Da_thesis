@@ -1,0 +1,14 @@
+nodes:
+- node: ffn_relu
+  cores:
+  - core_id: 5
+    core_type: zigzag.compute
+    latency_cycles: 256
+    ideal_cycles: 128
+    ideal_temporal_cycles: 256
+    energy_pj: 35379.2
+    metadata:
+      backend: zigzag
+      drain_cycles: 0
+      cost_backend: '(''zigzag'', {''mapping_objective'': ''latency'', ''spatial_mapping_search'':
+        ''shortlist''})'

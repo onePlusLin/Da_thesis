@@ -1,0 +1,558 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="14719" height="1202" viewBox="0 0 14719 1202" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3ad"/></marker></defs>
+<rect width="14719" height="1202" fill="#fcfcfb"/>
+<path d="M121.9,49.0 C157.9,49.0 157.9,86.5 193.8,86.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M121.9,121.0 C157.9,121.0 157.9,233.5 193.8,233.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M126.5,193.0 C163.4,193.0 163.4,380.5 200.4,380.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M126.5,265.0 C163.4,265.0 163.4,527.5 200.4,527.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M126.5,337.0 C163.4,337.0 163.4,674.5 200.4,674.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M126.5,409.0 C163.4,409.0 163.4,821.5 200.4,821.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M129.8,481.0 C165.1,481.0 165.1,968.5 200.4,968.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1370.0,49.0 C1402.0,49.0 1402.0,86.5 1434.0,86.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1088.0,968.5 C1123.3,968.5 1123.3,49.0 1158.6,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1088.0,380.5 C1123.3,380.5 1123.3,49.0 1158.6,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1366.7,121.0 C1400.3,121.0 1400.3,233.5 1434.0,233.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1088.0,1115.5 C1124.9,1115.5 1124.9,121.0 1161.9,121.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1088.0,674.5 C1124.9,674.5 1124.9,121.0 1161.9,121.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1370.0,193.0 C1402.0,193.0 1402.0,380.5 1434.0,380.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1088.0,968.5 C1123.3,968.5 1123.3,193.0 1158.6,193.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1088.0,821.5 C1123.3,821.5 1123.3,193.0 1158.6,193.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M2577.2,49.0 C2609.2,49.0 2609.2,86.5 2641.2,86.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M2308.4,233.5 C2340.4,233.5 2340.4,49.0 2372.4,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M2308.4,86.5 C2340.4,86.5 2340.4,49.0 2372.4,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M3777.8,49.0 C3809.8,49.0 3809.8,86.5 3841.8,86.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M3548.6,86.5 C3580.6,86.5 3580.6,49.0 3612.6,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M5011.4,49.0 C5043.4,49.0 5043.4,86.5 5075.4,86.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M3548.6,233.5 C4197.4,233.5 4197.4,49.0 4846.2,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M4782.2,86.5 C4814.2,86.5 4814.2,49.0 4846.2,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M6245.0,49.0 C6277.0,49.0 6277.0,86.5 6309.0,86.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M6015.8,86.5 C6047.8,86.5 6047.8,49.0 6079.8,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M7478.6,49.0 C7510.6,49.0 7510.6,86.5 7542.6,86.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M6015.8,233.5 C6664.6,233.5 6664.6,49.0 7313.4,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M7249.4,86.5 C7281.4,86.5 7281.4,49.0 7313.4,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M8712.2,49.0 C8744.2,49.0 8744.2,86.5 8776.2,86.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M8443.4,86.5 C8475.4,86.5 8475.4,49.0 8507.4,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M2308.4,380.5 C5407.9,380.5 5407.9,49.0 8507.4,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M9959.0,49.0 C9991.0,49.0 9991.0,86.5 10023.0,86.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M9690.2,86.5 C9722.2,86.5 9722.2,49.0 9754.2,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1088.0,527.5 C5421.1,527.5 5421.1,49.0 9754.2,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M11093.6,49.0 C11125.6,49.0 11125.6,86.5 11157.6,86.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M10851.2,86.5 C10883.2,86.5 10883.2,49.0 10915.2,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1094.6,86.5 C6004.9,86.5 6004.9,49.0 10915.2,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M12281.0,49.0 C12313.0,49.0 12313.0,86.5 12345.0,86.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M12084.8,86.5 C12116.8,86.5 12116.8,49.0 12148.8,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M13554.2,49.0 C13586.2,49.0 13586.2,86.5 13618.2,86.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M13305.2,86.5 C13337.2,86.5 13337.2,49.0 13369.2,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1094.6,233.5 C7231.9,233.5 7231.9,49.0 13369.2,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M14532.2,86.5 C14564.2,86.5 14564.2,49.0 14596.2,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M746.6,481.0 C788.5,481.0 788.5,968.5 830.4,968.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M746.6,481.0 C788.5,481.0 788.5,1115.5 830.4,1115.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M458.0,968.5 C499.9,968.5 499.9,481.0 541.8,481.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M749.9,193.0 C790.1,193.0 790.1,380.5 830.4,380.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M458.0,380.5 C498.2,380.5 498.2,193.0 538.5,193.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1986.8,49.0 C2018.8,49.0 2018.8,86.5 2050.8,86.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1691.6,86.5 C1723.6,86.5 1723.6,49.0 1755.6,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M749.9,337.0 C790.1,337.0 790.1,674.5 830.4,674.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M458.0,674.5 C498.2,674.5 498.2,337.0 538.5,337.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1986.8,121.0 C2018.8,121.0 2018.8,233.5 2050.8,233.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1691.6,233.5 C1723.6,233.5 1723.6,121.0 1755.6,121.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M749.9,409.0 C790.1,409.0 790.1,821.5 830.4,821.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M458.0,821.5 C498.2,821.5 498.2,409.0 538.5,409.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1986.8,193.0 C2018.8,193.0 2018.8,380.5 2050.8,380.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1691.6,380.5 C1723.6,380.5 1723.6,193.0 1755.6,193.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M3227.0,49.0 C3259.0,49.0 3259.0,86.5 3291.0,86.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M3227.0,49.0 C3259.0,49.0 3259.0,233.5 3291.0,233.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M2898.8,86.5 C2930.8,86.5 2930.8,49.0 2962.8,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M4460.6,49.0 C4492.6,49.0 4492.6,86.5 4524.6,86.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M4099.4,86.5 C4131.4,86.5 4131.4,49.0 4163.4,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M5694.2,49.0 C5726.2,49.0 5726.2,86.5 5758.2,86.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M5694.2,49.0 C5726.2,49.0 5726.2,233.5 5758.2,233.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M5333.0,86.5 C5365.0,86.5 5365.0,49.0 5397.0,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M6927.8,49.0 C6959.8,49.0 6959.8,86.5 6991.8,86.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M6566.6,86.5 C6598.6,86.5 6598.6,49.0 6630.6,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M8121.8,49.0 C8153.8,49.0 8153.8,86.5 8185.8,86.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M7800.2,86.5 C7832.2,86.5 7832.2,49.0 7864.2,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M9368.6,49.0 C9400.6,49.0 9400.6,86.5 9432.6,86.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M9033.8,86.5 C9065.8,86.5 9065.8,49.0 9097.8,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M749.9,265.0 C790.1,265.0 790.1,527.5 830.4,527.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M458.0,527.5 C498.2,527.5 498.2,265.0 538.5,265.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M10575.8,49.0 C10607.8,49.0 10607.8,86.5 10639.8,86.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M10280.6,86.5 C10312.6,86.5 10312.6,49.0 10344.6,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M759.8,49.0 C791.8,49.0 791.8,86.5 823.8,86.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M464.6,86.5 C496.6,86.5 496.6,49.0 528.6,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M11750.0,49.0 C11782.0,49.0 11782.0,86.5 11814.0,86.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M11428.4,86.5 C11460.4,86.5 11460.4,49.0 11492.4,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M12970.4,49.0 C13002.4,49.0 13002.4,86.5 13034.4,86.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M12615.8,86.5 C12647.8,86.5 12647.8,49.0 12679.8,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M759.8,121.0 C791.8,121.0 791.8,233.5 823.8,233.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M464.6,233.5 C496.6,233.5 496.6,121.0 528.6,121.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M14197.4,49.0 C14229.4,49.0 14229.4,86.5 14261.4,86.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M13889.0,86.5 C13921.0,86.5 13921.0,49.0 13953.0,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="31.9" y="24.0" width="90.0" height="50.0" rx="9" fill="#fdf3c8" stroke="#b9992a" stroke-width="1.5"/>
+<text x="76.9" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">W_ff1</text>
+<text x="76.9" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(512, 128)</text>
+<rect x="31.9" y="96.0" width="90.0" height="50.0" rx="9" fill="#fdf3c8" stroke="#b9992a" stroke-width="1.5"/>
+<text x="76.9" y="117.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">W_ff2</text>
+<text x="76.9" y="132.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(128, 512)</text>
+<rect x="27.3" y="168.0" width="99.2" height="50.0" rx="9" fill="#fdf3c8" stroke="#b9992a" stroke-width="1.5"/>
+<text x="76.9" y="189.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Wk</text>
+<text x="76.9" y="204.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(512, 4, 64)</text>
+<rect x="27.3" y="240.0" width="99.2" height="50.0" rx="9" fill="#fdf3c8" stroke="#b9992a" stroke-width="1.5"/>
+<text x="76.9" y="261.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Wo</text>
+<text x="76.9" y="276.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(4, 64, 512)</text>
+<rect x="27.3" y="312.0" width="99.2" height="50.0" rx="9" fill="#fdf3c8" stroke="#b9992a" stroke-width="1.5"/>
+<text x="76.9" y="333.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Wq</text>
+<text x="76.9" y="348.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(512, 4, 64)</text>
+<rect x="27.3" y="384.0" width="99.2" height="50.0" rx="9" fill="#fdf3c8" stroke="#b9992a" stroke-width="1.5"/>
+<text x="76.9" y="405.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Wv</text>
+<text x="76.9" y="420.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(512, 4, 64)</text>
+<rect x="24.0" y="456.0" width="105.8" height="50.0" rx="9" fill="#fdf3c8" stroke="#b9992a" stroke-width="1.5"/>
+<text x="76.9" y="477.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">x</text>
+<text x="76.9" y="492.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 128, 512)</text>
+<rect x="1158.6" y="24.0" width="211.4" height="50.0" rx="9" fill="#dbeafe" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="1264.3" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">proj_k</text>
+<text x="1264.3" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z4=4 z3=128 z1=64 z2=512</text>
+<rect x="1161.9" y="96.0" width="204.8" height="50.0" rx="9" fill="#dbeafe" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="1264.3" y="117.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">proj_q</text>
+<text x="1264.3" y="132.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z4=4 z9=16 z1=64 z2=512</text>
+<rect x="1158.6" y="168.0" width="211.4" height="50.0" rx="9" fill="#dbeafe" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="1264.3" y="189.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">proj_v</text>
+<text x="1264.3" y="204.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z4=4 z3=128 z5=64 z2=512</text>
+<rect x="2372.4" y="24.0" width="204.8" height="50.0" rx="9" fill="#dbeafe" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="2474.8" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">scores</text>
+<text x="2474.8" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z4=4 z9=16 z3=128 z1=64</text>
+<rect x="3612.6" y="24.0" width="165.2" height="50.0" rx="9" fill="#dbeafe" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="3695.2" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">softmax_max</text>
+<text x="3695.2" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z4=4 z9=16 z3=128</text>
+<rect x="4846.2" y="24.0" width="165.2" height="50.0" rx="9" fill="#dbeafe" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="4928.8" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">softmax_exp</text>
+<text x="4928.8" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z4=4 z9=16 z3=128</text>
+<rect x="6079.8" y="24.0" width="165.2" height="50.0" rx="9" fill="#dbeafe" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="6162.4" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">softmax_sum</text>
+<text x="6162.4" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z4=4 z9=16 z3=128</text>
+<rect x="7313.4" y="24.0" width="165.2" height="50.0" rx="9" fill="#dbeafe" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="7396.0" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">softmax_div</text>
+<text x="7396.0" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z4=4 z9=16 z3=128</text>
+<rect x="8507.4" y="24.0" width="204.8" height="50.0" rx="9" fill="#dbeafe" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="8609.8" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">context</text>
+<text x="8609.8" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z4=4 z9=16 z5=64 z3=128</text>
+<rect x="9754.2" y="24.0" width="204.8" height="50.0" rx="9" fill="#dbeafe" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="9856.6" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">out_proj</text>
+<text x="9856.6" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z9=16 z6=512 z4=4 z5=64</text>
+<rect x="10915.2" y="24.0" width="178.4" height="50.0" rx="9" fill="#dbeafe" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="11004.4" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">ffn1</text>
+<text x="11004.4" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z9=16 z7=128 z6=512</text>
+<rect x="12148.8" y="24.0" width="132.2" height="50.0" rx="9" fill="#dbeafe" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="12214.9" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">ffn_relu</text>
+<text x="12214.9" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z9=16 z7=128</text>
+<rect x="13369.2" y="24.0" width="185.0" height="50.0" rx="9" fill="#dbeafe" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="13461.7" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">ffn2</text>
+<text x="13461.7" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z9=16 z10=512 z7=128</text>
+<rect x="14596.2" y="24.0" width="99.2" height="50.0" rx="9" fill="#d6f5e3" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="14645.8" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">y_out</text>
+<text x="14645.8" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 16, 512)</text>
+<rect x="541.8" y="456.0" width="204.8" height="50.0" rx="9" fill="#ffe6d1" stroke="#eb6834" stroke-width="1.5"/>
+<text x="644.2" y="477.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Transfer(x) · MEM_TO_COMPUTE</text>
+<text x="644.2" y="492.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z0=128 z2=512</text>
+<rect x="538.5" y="168.0" width="211.4" height="50.0" rx="9" fill="#ffe6d1" stroke="#eb6834" stroke-width="1.5"/>
+<text x="644.2" y="189.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Transfer(Wk) · MEM_TO_COMPUTE</text>
+<text x="644.2" y="204.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z2=512 z4=4 z1=64</text>
+<rect x="1755.6" y="24.0" width="231.2" height="50.0" rx="9" fill="#ffe6d1" stroke="#eb6834" stroke-width="1.5"/>
+<text x="1871.2" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Transfer(k) · COMPUTE_TO_COMPUTE</text>
+<text x="1871.2" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z4=4 z3=128 z1=64</text>
+<rect x="538.5" y="312.0" width="211.4" height="50.0" rx="9" fill="#ffe6d1" stroke="#eb6834" stroke-width="1.5"/>
+<text x="644.2" y="333.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Transfer(Wq) · MEM_TO_COMPUTE</text>
+<text x="644.2" y="348.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z2=512 z4=4 z1=64</text>
+<rect x="1755.6" y="96.0" width="231.2" height="50.0" rx="9" fill="#ffe6d1" stroke="#eb6834" stroke-width="1.5"/>
+<text x="1871.2" y="117.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Transfer(q) · COMPUTE_TO_COMPUTE</text>
+<text x="1871.2" y="132.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z4=4 z9=16 z1=64</text>
+<rect x="538.5" y="384.0" width="211.4" height="50.0" rx="9" fill="#ffe6d1" stroke="#eb6834" stroke-width="1.5"/>
+<text x="644.2" y="405.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Transfer(Wv) · MEM_TO_COMPUTE</text>
+<text x="644.2" y="420.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z2=512 z4=4 z5=64</text>
+<rect x="1755.6" y="168.0" width="231.2" height="50.0" rx="9" fill="#ffe6d1" stroke="#eb6834" stroke-width="1.5"/>
+<text x="1871.2" y="189.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Transfer(v) · COMPUTE_TO_COMPUTE</text>
+<text x="1871.2" y="204.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z4=4 z3=128 z5=64</text>
+<rect x="2962.8" y="24.0" width="264.2" height="50.0" rx="9" fill="#ffe6d1" stroke="#eb6834" stroke-width="1.5"/>
+<text x="3094.9" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Transfer(scores) · COMPUTE_TO_COMPUTE</text>
+<text x="3094.9" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z4=4 z9=16 z3=128</text>
+<rect x="4163.4" y="24.0" width="297.2" height="50.0" rx="9" fill="#ffe6d1" stroke="#eb6834" stroke-width="1.5"/>
+<text x="4312.0" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Transfer(softmax_max) · COMPUTE_TO_COMPUTE</text>
+<text x="4312.0" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z4=4 z9=16</text>
+<rect x="5397.0" y="24.0" width="297.2" height="50.0" rx="9" fill="#ffe6d1" stroke="#eb6834" stroke-width="1.5"/>
+<text x="5545.6" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Transfer(softmax_exp) · COMPUTE_TO_COMPUTE</text>
+<text x="5545.6" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z4=4 z9=16 z3=128</text>
+<rect x="6630.6" y="24.0" width="297.2" height="50.0" rx="9" fill="#ffe6d1" stroke="#eb6834" stroke-width="1.5"/>
+<text x="6779.2" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Transfer(softmax_sum) · COMPUTE_TO_COMPUTE</text>
+<text x="6779.2" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z4=4 z9=16</text>
+<rect x="7864.2" y="24.0" width="257.6" height="50.0" rx="9" fill="#ffe6d1" stroke="#eb6834" stroke-width="1.5"/>
+<text x="7993.0" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Transfer(probs) · COMPUTE_TO_COMPUTE</text>
+<text x="7993.0" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z4=4 z9=16 z3=128</text>
+<rect x="9097.8" y="24.0" width="270.8" height="50.0" rx="9" fill="#ffe6d1" stroke="#eb6834" stroke-width="1.5"/>
+<text x="9233.2" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Transfer(context) · COMPUTE_TO_COMPUTE</text>
+<text x="9233.2" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z4=4 z9=16 z5=64</text>
+<rect x="538.5" y="240.0" width="211.4" height="50.0" rx="9" fill="#ffe6d1" stroke="#eb6834" stroke-width="1.5"/>
+<text x="644.2" y="261.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Transfer(Wo) · MEM_TO_COMPUTE</text>
+<text x="644.2" y="276.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z4=4 z5=64 z6=512</text>
+<rect x="10344.6" y="24.0" width="231.2" height="50.0" rx="9" fill="#ffe6d1" stroke="#eb6834" stroke-width="1.5"/>
+<text x="10460.2" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Transfer(y) · COMPUTE_TO_COMPUTE</text>
+<text x="10460.2" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z9=16 z6=512</text>
+<rect x="528.6" y="24.0" width="231.2" height="50.0" rx="9" fill="#ffe6d1" stroke="#eb6834" stroke-width="1.5"/>
+<text x="644.2" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Transfer(W_ff1) · MEM_TO_COMPUTE</text>
+<text x="644.2" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z6=512 z7=128</text>
+<rect x="11492.4" y="24.0" width="257.6" height="50.0" rx="9" fill="#ffe6d1" stroke="#eb6834" stroke-width="1.5"/>
+<text x="11621.2" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Transfer(h_ff1) · COMPUTE_TO_COMPUTE</text>
+<text x="11621.2" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z9=16 z7=128</text>
+<rect x="12679.8" y="24.0" width="290.6" height="50.0" rx="9" fill="#ffe6d1" stroke="#eb6834" stroke-width="1.5"/>
+<text x="12825.1" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Transfer(h_ff1_relu) · COMPUTE_TO_COMPUTE</text>
+<text x="12825.1" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z9=16 z7=128</text>
+<rect x="528.6" y="96.0" width="231.2" height="50.0" rx="9" fill="#ffe6d1" stroke="#eb6834" stroke-width="1.5"/>
+<text x="644.2" y="117.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Transfer(W_ff2) · MEM_TO_COMPUTE</text>
+<text x="644.2" y="132.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z7=128 z10=512</text>
+<rect x="13953.0" y="24.0" width="244.4" height="50.0" rx="9" fill="#ffe6d1" stroke="#eb6834" stroke-width="1.5"/>
+<text x="14075.2" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Transfer(y_out_1) · COMPUTE_TO_MEM</text>
+<text x="14075.2" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z9=16 z10=512</text>
+<rect x="193.8" y="24.0" width="270.8" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="329.2" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">W_ff1</text>
+<text x="329.2" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(512, 128)</text>
+<text x="329.2" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z6=512 z7=128</text>
+<text x="329.2" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="329.2" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,V): 16; Reuse=No Reuse</text>
+<text x="329.2" y="120.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,I): 8; Reuse=Reuse</text>
+<text x="329.2" y="135.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,A): 2; Reuse=Not Applicable</text>
+<rect x="193.8" y="171.0" width="270.8" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="329.2" y="192.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">W_ff2</text>
+<text x="329.2" y="207.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(128, 512)</text>
+<text x="329.2" y="222.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z7=128 z10=512</text>
+<text x="329.2" y="237.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="329.2" y="252.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,V): 16; Reuse=No Reuse</text>
+<text x="329.2" y="267.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,I): 8; Reuse=Reuse</text>
+<text x="329.2" y="282.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,A): 2; Reuse=Not Applicable</text>
+<rect x="200.4" y="318.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="329.2" y="339.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Wk</text>
+<text x="329.2" y="354.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(512, 4, 64)</text>
+<text x="329.2" y="369.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z1=64 z2=512 z4=4</text>
+<text x="329.2" y="384.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="329.2" y="399.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="329.2" y="414.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,A): 8; Reuse=Not Applicable</text>
+<text x="329.2" y="429.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=Reuse</text>
+<rect x="200.4" y="465.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="329.2" y="486.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Wo</text>
+<text x="329.2" y="501.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(4, 64, 512)</text>
+<text x="329.2" y="516.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z4=4 z5=64 z6=512</text>
+<text x="329.2" y="531.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="329.2" y="546.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="329.2" y="561.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,I): 8; Reuse=Reuse</text>
+<text x="329.2" y="576.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=Reuse</text>
+<rect x="200.4" y="612.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="329.2" y="633.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Wq</text>
+<text x="329.2" y="648.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(512, 4, 64)</text>
+<text x="329.2" y="663.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z1=64 z2=512 z4=4</text>
+<text x="329.2" y="678.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="329.2" y="693.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="329.2" y="708.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,I): 8; Reuse=Reuse</text>
+<text x="329.2" y="723.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=Reuse</text>
+<rect x="200.4" y="759.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="329.2" y="780.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Wv</text>
+<text x="329.2" y="795.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(512, 4, 64)</text>
+<text x="329.2" y="810.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z2=512 z4=4 z5=64</text>
+<text x="329.2" y="825.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="329.2" y="840.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="329.2" y="855.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,A): 8; Reuse=Not Applicable</text>
+<text x="329.2" y="870.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=Reuse</text>
+<rect x="200.4" y="906.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="329.2" y="927.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">x</text>
+<text x="329.2" y="942.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 128, 512)</text>
+<text x="329.2" y="957.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z0=128 z2=512 z8=1</text>
+<text x="329.2" y="972.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="329.2" y="987.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="329.2" y="1002.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,I): 8; Reuse=Reuse</text>
+<text x="329.2" y="1017.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,I): 2; Reuse=Reuse</text>
+<rect x="1434.0" y="24.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="1562.8" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">k</text>
+<text x="1562.8" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 4, 128, 64)</text>
+<text x="1562.8" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z1=64 z3=128 z4=4 z8=1</text>
+<text x="1562.8" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="1562.8" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="1562.8" y="120.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,A): 8; Reuse=Not Applicable</text>
+<text x="1562.8" y="135.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=No Reuse</text>
+<rect x="830.4" y="906.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="959.2" y="927.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">x_1.0</text>
+<text x="959.2" y="942.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 128, 512)</text>
+<text x="959.2" y="957.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z2=512 z3=128 z8=1</text>
+<text x="959.2" y="972.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="959.2" y="987.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="959.2" y="1002.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,I): 8; Reuse=Reuse</text>
+<text x="959.2" y="1017.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,I): 2; Reuse=Reuse</text>
+<rect x="830.4" y="318.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="959.2" y="339.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Wk_1</text>
+<text x="959.2" y="354.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(512, 4, 64)</text>
+<text x="959.2" y="369.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z1=64 z2=512 z4=4</text>
+<text x="959.2" y="384.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="959.2" y="399.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="959.2" y="414.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,A): 8; Reuse=Not Applicable</text>
+<text x="959.2" y="429.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=No Reuse</text>
+<rect x="1434.0" y="171.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="1562.8" y="192.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">q</text>
+<text x="1562.8" y="207.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 4, 16, 64)</text>
+<text x="1562.8" y="222.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z1=64 z4=4 z8=1 z9=16</text>
+<text x="1562.8" y="237.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="1562.8" y="252.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="1562.8" y="267.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=No Reuse</text>
+<text x="1562.8" y="282.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=No Reuse</text>
+<rect x="830.4" y="1053.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="959.2" y="1074.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">x_1.1</text>
+<text x="959.2" y="1089.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 128, 512)</text>
+<text x="959.2" y="1104.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z2=512 z8=1 z9=16</text>
+<text x="959.2" y="1119.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="959.2" y="1134.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="959.2" y="1149.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=No Reuse</text>
+<text x="959.2" y="1164.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,I): 2; Reuse=Reuse</text>
+<rect x="830.4" y="612.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="959.2" y="633.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Wq_1</text>
+<text x="959.2" y="648.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(512, 4, 64)</text>
+<text x="959.2" y="663.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z1=64 z2=512 z4=4</text>
+<text x="959.2" y="678.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="959.2" y="693.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="959.2" y="708.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,I): 8; Reuse=Reuse</text>
+<text x="959.2" y="723.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=Reuse</text>
+<rect x="1434.0" y="318.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="1562.8" y="339.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">v</text>
+<text x="1562.8" y="354.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 4, 128, 64)</text>
+<text x="1562.8" y="369.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z3=128 z4=4 z5=64 z8=1</text>
+<text x="1562.8" y="384.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="1562.8" y="399.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="1562.8" y="414.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,A): 8; Reuse=Not Applicable</text>
+<text x="1562.8" y="429.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=No Reuse</text>
+<rect x="830.4" y="759.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="959.2" y="780.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Wv_1</text>
+<text x="959.2" y="795.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(512, 4, 64)</text>
+<text x="959.2" y="810.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z2=512 z4=4 z5=64</text>
+<text x="959.2" y="825.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="959.2" y="840.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="959.2" y="855.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,A): 8; Reuse=Not Applicable</text>
+<text x="959.2" y="870.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=No Reuse</text>
+<rect x="2641.2" y="24.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="2770.0" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">scores</text>
+<text x="2770.0" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 4, 16, 128)</text>
+<text x="2770.0" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z3=128 z4=4 z8=1 z9=16</text>
+<text x="2770.0" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="2770.0" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="2770.0" y="120.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=No Reuse</text>
+<text x="2770.0" y="135.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=Reuse</text>
+<rect x="2050.8" y="171.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="2179.6" y="192.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">q_1</text>
+<text x="2179.6" y="207.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 4, 16, 64)</text>
+<text x="2179.6" y="222.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z1=64 z4=4 z8=1 z9=16</text>
+<text x="2179.6" y="237.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="2179.6" y="252.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="2179.6" y="267.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=No Reuse</text>
+<text x="2179.6" y="282.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=Reuse</text>
+<rect x="2050.8" y="24.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="2179.6" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">k_1</text>
+<text x="2179.6" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 4, 128, 64)</text>
+<text x="2179.6" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z1=64 z3=128 z4=4 z8=1</text>
+<text x="2179.6" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="2179.6" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="2179.6" y="120.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,I): 8; Reuse=Reuse</text>
+<text x="2179.6" y="135.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=Reuse</text>
+<rect x="3841.8" y="24.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="3970.6" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">softmax_max</text>
+<text x="3970.6" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 4, 16)</text>
+<text x="3970.6" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z4=4 z8=1 z9=16</text>
+<text x="3970.6" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="3970.6" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="3970.6" y="120.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=No Reuse</text>
+<text x="3970.6" y="135.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=Reuse</text>
+<rect x="3291.0" y="24.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="3419.8" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">scores_1.0</text>
+<text x="3419.8" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 4, 16, 128)</text>
+<text x="3419.8" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z3=128 z4=4 z8=1 z9=16</text>
+<text x="3419.8" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="3419.8" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="3419.8" y="120.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=No Reuse</text>
+<text x="3419.8" y="135.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=Reuse</text>
+<rect x="5075.4" y="24.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="5204.2" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">softmax_exp</text>
+<text x="5204.2" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 4, 16, 128)</text>
+<text x="5204.2" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z3=128 z4=4 z8=1 z9=16</text>
+<text x="5204.2" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="5204.2" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="5204.2" y="120.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=No Reuse</text>
+<text x="5204.2" y="135.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=Reuse</text>
+<rect x="3291.0" y="171.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="3419.8" y="192.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">scores_1.1</text>
+<text x="3419.8" y="207.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 4, 16, 128)</text>
+<text x="3419.8" y="222.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z3=128 z4=4 z8=1 z9=16</text>
+<text x="3419.8" y="237.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="3419.8" y="252.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="3419.8" y="267.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=No Reuse</text>
+<text x="3419.8" y="282.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=No Reuse</text>
+<rect x="4524.6" y="24.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="4653.4" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">softmax_max_1</text>
+<text x="4653.4" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 4, 16)</text>
+<text x="4653.4" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z4=4 z8=1 z9=16</text>
+<text x="4653.4" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="4653.4" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="4653.4" y="120.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=No Reuse</text>
+<text x="4653.4" y="135.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=Reuse</text>
+<rect x="6309.0" y="24.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="6437.8" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">softmax_sum</text>
+<text x="6437.8" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 4, 16)</text>
+<text x="6437.8" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z4=4 z8=1 z9=16</text>
+<text x="6437.8" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="6437.8" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="6437.8" y="120.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=No Reuse</text>
+<text x="6437.8" y="135.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=Reuse</text>
+<rect x="5758.2" y="24.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="5887.0" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">softmax_exp_1.0</text>
+<text x="5887.0" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 4, 16, 128)</text>
+<text x="5887.0" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z3=128 z4=4 z8=1 z9=16</text>
+<text x="5887.0" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="5887.0" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="5887.0" y="120.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=No Reuse</text>
+<text x="5887.0" y="135.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=No Reuse</text>
+<rect x="7542.6" y="24.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="7671.4" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">probs</text>
+<text x="7671.4" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 4, 16, 128)</text>
+<text x="7671.4" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z3=128 z4=4 z8=1 z9=16</text>
+<text x="7671.4" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="7671.4" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="7671.4" y="120.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=No Reuse</text>
+<text x="7671.4" y="135.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=No Reuse</text>
+<rect x="5758.2" y="171.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="5887.0" y="192.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">softmax_exp_1.1</text>
+<text x="5887.0" y="207.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 4, 16, 128)</text>
+<text x="5887.0" y="222.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z3=128 z4=4 z8=1 z9=16</text>
+<text x="5887.0" y="237.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="5887.0" y="252.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="5887.0" y="267.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=No Reuse</text>
+<text x="5887.0" y="282.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=No Reuse</text>
+<rect x="6991.8" y="24.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="7120.6" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">softmax_sum_1</text>
+<text x="7120.6" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 4, 16)</text>
+<text x="7120.6" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z4=4 z8=1 z9=16</text>
+<text x="7120.6" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="7120.6" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="7120.6" y="120.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=No Reuse</text>
+<text x="7120.6" y="135.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=Reuse</text>
+<rect x="8776.2" y="24.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="8905.0" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">context</text>
+<text x="8905.0" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 4, 16, 64)</text>
+<text x="8905.0" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z4=4 z5=64 z8=1 z9=16</text>
+<text x="8905.0" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="8905.0" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="8905.0" y="120.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=No Reuse</text>
+<text x="8905.0" y="135.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=No Reuse</text>
+<rect x="8185.8" y="24.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="8314.6" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">probs_1</text>
+<text x="8314.6" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 4, 16, 128)</text>
+<text x="8314.6" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z3=128 z4=4 z8=1 z9=16</text>
+<text x="8314.6" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="8314.6" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="8314.6" y="120.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=No Reuse</text>
+<text x="8314.6" y="135.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=Reuse</text>
+<rect x="2050.8" y="318.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="2179.6" y="339.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">v_1</text>
+<text x="2179.6" y="354.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 4, 128, 64)</text>
+<text x="2179.6" y="369.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z3=128 z4=4 z5=64 z8=1</text>
+<text x="2179.6" y="384.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="2179.6" y="399.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="2179.6" y="414.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,I): 8; Reuse=Reuse</text>
+<text x="2179.6" y="429.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=Reuse</text>
+<rect x="10023.0" y="24.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="10151.8" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">y</text>
+<text x="10151.8" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 16, 512)</text>
+<text x="10151.8" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z6=512 z8=1 z9=16</text>
+<text x="10151.8" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="10151.8" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="10151.8" y="120.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=No Reuse</text>
+<text x="10151.8" y="135.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,I): 2; Reuse=Reuse</text>
+<rect x="9432.6" y="24.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="9561.4" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">context_1</text>
+<text x="9561.4" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 4, 16, 64)</text>
+<text x="9561.4" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z4=4 z5=64 z8=1 z9=16</text>
+<text x="9561.4" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="9561.4" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="9561.4" y="120.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=No Reuse</text>
+<text x="9561.4" y="135.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=Reuse</text>
+<rect x="830.4" y="465.0" width="257.6" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="959.2" y="486.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">Wo_1</text>
+<text x="959.2" y="501.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(4, 64, 512)</text>
+<text x="959.2" y="516.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z4=4 z5=64 z6=512</text>
+<text x="959.2" y="531.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="959.2" y="546.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,A): 16; Reuse=Not Applicable</text>
+<text x="959.2" y="561.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,I): 8; Reuse=Reuse</text>
+<text x="959.2" y="576.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,V): 2; Reuse=Reuse</text>
+<rect x="11157.6" y="24.0" width="270.8" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="11293.0" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">h_ff1</text>
+<text x="11293.0" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 16, 128)</text>
+<text x="11293.0" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z7=128 z8=1 z9=16</text>
+<text x="11293.0" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="11293.0" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,V): 16; Reuse=No Reuse</text>
+<text x="11293.0" y="120.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=No Reuse</text>
+<text x="11293.0" y="135.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,A): 2; Reuse=Not Applicable</text>
+<rect x="10639.8" y="24.0" width="211.4" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="10745.5" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">y_1</text>
+<text x="10745.5" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 16, 512)</text>
+<text x="10745.5" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z6=512 z8=1 z9=16</text>
+<text x="10745.5" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="10745.5" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,I): 16; Reuse=Reuse</text>
+<text x="10745.5" y="120.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=Reuse</text>
+<text x="10745.5" y="135.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,I): 2; Reuse=Reuse</text>
+<rect x="823.8" y="24.0" width="270.8" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="959.2" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">W_ff1_1</text>
+<text x="959.2" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(512, 128)</text>
+<text x="959.2" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z6=512 z7=128</text>
+<text x="959.2" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="959.2" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,V): 16; Reuse=No Reuse</text>
+<text x="959.2" y="120.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,I): 8; Reuse=Reuse</text>
+<text x="959.2" y="135.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,A): 2; Reuse=Not Applicable</text>
+<rect x="12345.0" y="24.0" width="270.8" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="12480.4" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">h_ff1_relu</text>
+<text x="12480.4" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 16, 128)</text>
+<text x="12480.4" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z7=128 z8=1 z9=16</text>
+<text x="12480.4" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="12480.4" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,V): 16; Reuse=No Reuse</text>
+<text x="12480.4" y="120.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=No Reuse</text>
+<text x="12480.4" y="135.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,A): 2; Reuse=Not Applicable</text>
+<rect x="11814.0" y="24.0" width="270.8" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="11949.4" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">h_ff1_1</text>
+<text x="11949.4" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 16, 128)</text>
+<text x="11949.4" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z7=128 z8=1 z9=16</text>
+<text x="11949.4" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="11949.4" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,V): 16; Reuse=No Reuse</text>
+<text x="11949.4" y="120.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=No Reuse</text>
+<text x="11949.4" y="135.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,A): 2; Reuse=Not Applicable</text>
+<rect x="13618.2" y="24.0" width="270.8" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="13753.6" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">y_out_1</text>
+<text x="13753.6" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 16, 512)</text>
+<text x="13753.6" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z9=16 z10=512</text>
+<text x="13753.6" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="13753.6" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,I): 16; Reuse=Reuse</text>
+<text x="13753.6" y="120.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=Reuse</text>
+<text x="13753.6" y="135.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,A): 2; Reuse=Not Applicable</text>
+<rect x="13034.4" y="24.0" width="270.8" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="13169.8" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">h_ff1_relu_1</text>
+<text x="13169.8" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 16, 128)</text>
+<text x="13169.8" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z7=128 z8=1 z9=16</text>
+<text x="13169.8" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="13169.8" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,V): 16; Reuse=No Reuse</text>
+<text x="13169.8" y="120.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=No Reuse</text>
+<text x="13169.8" y="135.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,A): 2; Reuse=Not Applicable</text>
+<rect x="823.8" y="171.0" width="270.8" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="959.2" y="192.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">W_ff2_1</text>
+<text x="959.2" y="207.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(128, 512)</text>
+<text x="959.2" y="222.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z7=128 z10=512</text>
+<text x="959.2" y="237.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="959.2" y="252.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,V): 16; Reuse=No Reuse</text>
+<text x="959.2" y="267.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,I): 8; Reuse=Reuse</text>
+<text x="959.2" y="282.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,A): 2; Reuse=Not Applicable</text>
+<rect x="14261.4" y="24.0" width="270.8" height="125.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="14396.8" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">y_out</text>
+<text x="14396.8" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 16, 512)</text>
+<text x="14396.8" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z8=1 z9=16 z10=512</text>
+<text x="14396.8" y="90.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">ForLoops:</text>
+<text x="14396.8" y="105.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">T(z7,16,I): 16; Reuse=Reuse</text>
+<text x="14396.8" y="120.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">  T(z9,8,V): 8; Reuse=Reuse</text>
+<text x="14396.8" y="135.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">    T(z4,2,A): 2; Reuse=Not Applicable</text>
+</svg>

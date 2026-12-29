@@ -1,0 +1,162 @@
+totals:
+  iteration_latency_cycles: 3203
+  overlap_cycles: 131
+  initiation_interval_cycles: 3072
+  total_latency_cycles: 25281
+  fill_cycles: 574
+  absent_wait_cycles: 0
+  epilogue_cycles: 512
+  shared_busy_cycles: {}
+resource_slack:
+- resource: Bus(tpu_like_0,tpu_like_1,tpu_like_2,tpu_like_3,pooling,simd,offchip,
+    bw=128)
+  kind: link
+  slack_cycles: 131
+- resource: Core(0, zigzag.compute)
+  kind: core
+  slack_cycles: 3072
+- resource: Core(1, zigzag.compute)
+  kind: core
+  slack_cycles: 3072
+- resource: Core(2, zigzag.compute)
+  kind: core
+  slack_cycles: 3072
+- resource: Core(3, zigzag.compute)
+  kind: core
+  slack_cycles: 3072
+tensor_reuse:
+- tensor: probs
+  size_bits: 131072
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z0,2,V)
+  - T(z3,4,V)
+  - S(z2,4,V)
+  - K(z4,32,I)
+  - K(z3,32,V)
+  - K(z2,1,V)
+  - K(z1,1,V)
+  - K(z0,64,V)
+- tensor: v
+  size_bits: 131072
+  reuse_factor: 4
+  reuse_stop_level: 0
+  on_chip_tiles: 1
+  loop_nest_out_to_in:
+  - T(z0,2,V)
+  - T(z3,4,I)
+  - S(z2,4,V)
+  - K(z4,32,V)
+  - K(z3,32,I)
+  - K(z2,1,V)
+  - K(z1,1,V)
+  - K(z0,64,V)
+- tensor: probs_1
+  size_bits: 131072
+  reuse_factor: 1
+  reuse_stop_level: -1
+  on_chip_tiles: 2
+  loop_nest_out_to_in:
+  - T(z0,2,V)
+  - T(z3,4,V)
+  - S(z2,4,V)
+  - K(z4,32,I)
+  - K(z3,32,V)
+  - K(z2,1,V)
+  - K(z1,1,V)
+  - K(z0,64,V)
+- tensor: v_1
+  size_bits: 131072
+  reuse_factor: 4
+  reuse_stop_level: 0
+  on_chip_tiles: 1
+  loop_nest_out_to_in:
+  - T(z0,2,V)
+  - T(z3,4,I)
+  - S(z2,4,V)
+  - K(z4,32,V)
+  - K(z3,32,I)
+  - K(z2,1,V)
+  - K(z1,1,V)
+  - K(z0,64,V)
+- tensor: context_1
+  size_bits: 65536
+  reuse_factor: 2
+  reuse_stop_level: 1
+  on_chip_tiles: 4
+  loop_nest_out_to_in:
+  - T(z0,2,I)
+  - T(z3,4,V)
+  - S(z2,4,V)
+  - K(z4,32,V)
+  - K(z3,32,V)
+  - K(z2,1,V)
+  - K(z1,1,V)
+  - K(z0,64,I)
+- tensor: context
+  size_bits: 65536
+  reuse_factor: 2
+  reuse_stop_level: 1
+  on_chip_tiles: 4
+  loop_nest_out_to_in:
+  - T(z0,2,I)
+  - T(z3,4,V)
+  - ST(z2,4,V)
+  - K(z4,32,V)
+  - K(z3,32,V)
+  - K(z2,1,V)
+  - K(z1,1,V)
+  - K(z0,64,I)
+slots:
+- slot: 0
+  slot_latency_cycles: 0
+  compute_contributors: []
+  transfer_contributors: []
+- slot: 1
+  slot_latency_cycles: 2048
+  compute_contributors: []
+  transfer_contributors:
+  - transfer: Transfer(probs)
+    tensor_bits: 131072
+    min_link_bandwidth_bits_per_cycle: 128
+    path_cycles: 1024
+    active_latency_cycles: 1024
+    reuse_factor: 1
+    latency_contribution_cycles: 1024
+- slot: 2
+  slot_latency_cycles: 512
+  compute_contributors: []
+  transfer_contributors:
+  - transfer: Transfer(v)
+    tensor_bits: 131072
+    min_link_bandwidth_bits_per_cycle: 128
+    path_cycles: 1024
+    active_latency_cycles: 1024
+    reuse_factor: 4
+    latency_contribution_cycles: 256
+- slot: 3
+  slot_latency_cycles: 131
+  compute_contributors:
+  - node: context
+    cost_lut_core_count: 4
+    lut_latency_cycles: 131
+    active_fraction: 1
+    active_latency_cycles: 131.0
+  transfer_contributors: []
+- slot: 4
+  slot_latency_cycles: 512
+  compute_contributors: []
+  transfer_contributors:
+  - transfer: Transfer(context_1)
+    tensor_bits: 65536
+    min_link_bandwidth_bits_per_cycle: 128
+    path_cycles: 512
+    active_latency_cycles: 512
+    reuse_factor: 2
+    latency_contribution_cycles: 256
+- slot: 5
+  slot_latency_cycles: 0
+  compute_contributors: []
+  transfer_contributors: []

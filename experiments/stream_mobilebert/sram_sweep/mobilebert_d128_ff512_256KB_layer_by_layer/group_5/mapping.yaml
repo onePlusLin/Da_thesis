@@ -1,0 +1,19 @@
+layers:
+- name: context
+  core_allocation:
+  - - 0
+    - 1
+    - 2
+    - 3
+  inter_core_tiling:
+  - - dim: D1
+      split: 4
+fused_groups:
+- name: Fused_Group_1
+  layers:
+  - context
+  intra_core_tiling:
+  - dim: context.D2
+    tile: 32
+  - dim: context.D4
+    tile: 64

@@ -1,0 +1,57 @@
+diff --git a/match/matcha/optimize.py b/match/matcha/optimize.py
+--- a/match/matcha/optimize.py
++++ b/match/matcha/optimize.py
+@@ -1,4 +1,5 @@
+ import math
++import os
+ 
+ from .graph import Tensor, TensorType
+ 
+@@ -378,15 +379,16 @@
+     # Solve
+     
+     solver = cp.CpSolver()
+-    solver.parameters.log_search_progress = False
+-    solver.parameters.num_workers = 32
++    solver.parameters.log_search_progress = True
++    solver.parameters.num_workers = 8
++    solver.parameters.max_time_in_seconds = float(os.environ["MATCHA_SOLVER_TIMEOUT"])
+     
+     print("  Optimizing...")
+     
+     status = solver.solve(model)
+     
+     if status != cp.OPTIMAL and status != cp.FEASIBLE:
+-        raise Exception("No feasible solution found")
++        raise RuntimeError(f"Scheduling ended with {solver.status_name(status)}: {model.validate()}")
+ 
+     print(f"  {solver.status_name(status)} solution found.")
+     
+@@ -394,8 +396,16 @@
+     if True:
+         print("Now minimizing L2 and L3 usage...")
+         model.add(makespan <= solver.value(makespan))  # fix previous objective
++        # Reuse the feasible schedule while optimizing memory within its makespan.
++        for index in range(len(model.proto.variables)):
++            variable = model.get_int_var_from_proto_index(index)
++            model.add_hint(variable, solver.value(variable))
+         peak_l2_usage = model.new_int_var(0, l2_size, "peak_l2_usage")
+         peak_l3_usage = model.new_int_var(0, l3_size, "peak_l3_usage")
++        for layouts, peak in ((tensor_addrs_l2, peak_l2_usage), (tensor_addrs_l3, peak_l3_usage)):
++            peak_value = max((solver.value(end) for addresses in layouts
++                              for _, end, _, _, active in addresses if solver.boolean_value(active)), default=0)
++            model.add_hint(peak, peak_value)
+         # Calculate peak L2 usage
+         for t, tensor in enumerate(tensors):
+             for i, (l2_start, l2_end, l2_duration, l2_interval, active) in enumerate(tensor_addrs_l2[t]):
+@@ -404,7 +414,9 @@
+                 model.add(peak_l3_usage >= l3_end).only_enforce_if(active)
+         model.minimize(10*peak_l3_usage + peak_l2_usage + num_loads + num_stores)  # optimize for second objective
+         status = solver.solve(model)
+-        assert status == cp.OPTIMAL
++        if status not in (cp.OPTIMAL, cp.FEASIBLE):
++            raise RuntimeError(f"Memory planning ended with {solver.status_name(status)}: {model.validate()}")
++        print(f"  Memory planning: {solver.status_name(status)}")
+     
+     # Extract solution
+     print("  Extracting solution...")

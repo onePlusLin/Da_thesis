@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="925" height="113" viewBox="0 0 925 113" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3ad"/></marker></defs>
+<rect width="925" height="113" fill="#fcfcfb"/>
+<path d="M123.2,49.0 C155.2,49.0 155.2,56.5 187.2,56.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M515.6,49.0 C547.6,49.0 547.6,56.5 579.6,56.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M319.4,56.5 C351.4,56.5 351.4,49.0 383.4,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M711.8,56.5 C743.8,56.5 743.8,49.0 775.8,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="24.0" y="24.0" width="99.2" height="50.0" rx="9" fill="#fdf3c8" stroke="#b9992a" stroke-width="1.5"/>
+<text x="73.6" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">ffn1_cut_in</text>
+<text x="73.6" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 64, 128)</text>
+<rect x="383.4" y="24.0" width="132.2" height="50.0" rx="9" fill="#dbeafe" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="449.5" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">ffn_relu</text>
+<text x="449.5" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z0=1 z1=64 z2=128</text>
+<rect x="775.8" y="24.0" width="125.6" height="50.0" rx="9" fill="#d6f5e3" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="838.6" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">ffn_relu_cut_out</text>
+<text x="838.6" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 64, 128)</text>
+<rect x="187.2" y="24.0" width="132.2" height="65.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="253.3" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">h_ff1</text>
+<text x="253.3" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 64, 128)</text>
+<text x="253.3" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z0=1 z1=64 z2=128</text>
+<rect x="579.6" y="24.0" width="132.2" height="65.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="645.7" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">h_ff1_relu</text>
+<text x="645.7" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 64, 128)</text>
+<text x="645.7" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z0=1 z1=64 z2=128</text>
+</svg>

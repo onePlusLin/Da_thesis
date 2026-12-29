@@ -1,0 +1,109 @@
+diff --git a/examples/targets/carfield/carfield.py b/examples/targets/carfield/carfield.py
+--- a/examples/targets/carfield/carfield.py
++++ b/examples/targets/carfield/carfield.py
+@@ -46,7 +46,7 @@ class Carfield(MatchTarget):
+         self.set_paths()
+         self.set_apis()
+         
+-        # self.enable_device_parallelism = LAYER_SPLIT
++        self.enable_device_parallelism = LAYER_SPLIT
+ 
+     def set_target_host(self):
+         self.cpu_type = "riscv_cpu -march=riscv64"
+diff --git a/match/matcha/graph.py b/match/matcha/graph.py
+--- a/match/matcha/graph.py
++++ b/match/matcha/graph.py
+@@ -64,7 +64,7 @@ class Graph():
+         
+         
+         # TODO move this to exec_module or target
+-        self.device_speeds = [0.5, 8] # remove hardcoded device speeds
++        self.device_speeds = [0.5, 8, 8] # calibrated PULP/Spatz throughput balance
+         self.mod = mod
+         self.patterns = patterns
+         
+diff --git a/match/matcha/optimize.py b/match/matcha/optimize.py
+--- a/match/matcha/optimize.py
++++ b/match/matcha/optimize.py
+@@ -7,7 +7,7 @@ import networkx as nx
+ 
+ 
+ 
+-def optimize(graph, devices, l2_size, l3_size, bandwidth, dtype_size, scale_time=True, scale_addr=False, tiling=False):
++def optimize(graph, devices, l2_size, l3_size, bandwidth, dtype_size, scale_time=True, scale_addr=False, tiling=False, optimize_space=True):
+     model = cp.CpModel()
+     
+     nodes = graph.nodes
+@@ -52,7 +52,12 @@ def optimize(graph, devices, l2_size, l3_size, bandwidth, dtype_size, scale_time
+         end   = model.new_int_var(0, horizon, f"node_{n}_end")
+         
+         duration = model.new_int_var(0, horizon, f"node_{n}_duration")
+-        chunks = model.new_int_var(0, node.chunks, f"node_{n}_chunks")
++        if tiling and node.chunks >= 32 and node.chunks % 16 == 0:
++            chunk_units = model.new_int_var(0, node.chunks // 16, f"node_{n}_chunk_units")
++            chunks = model.new_int_var(0, node.chunks, f"node_{n}_chunks")
++            model.add(chunks == 16 * chunk_units)
++        else:
++            chunks = model.new_int_var(0, node.chunks, f"node_{n}_chunks")
+         model.add(duration == node.chunk_duration * chunks)
+         
+         active = model.new_bool_var(f"node_{n}_active")
+@@ -73,6 +78,16 @@ def optimize(graph, devices, l2_size, l3_size, bandwidth, dtype_size, scale_time
+         if not tiling:
+             actives = sum(node_active_vars[sid] for sid in graph.nid_to_sid[n]) + node_active_vars[n]
+             model.add(actives == 1)  # Only one node can be active at a time in the same pattern
++        elif graph.nid_to_sid[n]:
++            # At most one super-node pattern per accelerator device for a given base node.
++            sids_by_dev = {}
++            for sid in graph.nid_to_sid[n]:
++                dev = super_nodes[sid - len(nodes)].device_id
++                sids_by_dev.setdefault(dev, []).append(sid)
++            for dev_sids in sids_by_dev.values():
++                model.add(sum(node_active_vars[sid] for sid in dev_sids) <= 1)
++            # Do not split an accelerator-matched layer onto scalar Host fallback.
++            model.add(node_active_vars[n] == 0)
+     
+     # Makespan
+     makespan = model.new_int_var(0, horizon, "makespan")
+@@ -291,13 +306,14 @@ def optimize(graph, devices, l2_size, l3_size, bandwidth, dtype_size, scale_time
+             
+     # Tensor 2D bin packing in L2 and L3
+     
+-    t_lives_l2flat = [interval[3] for sublist in tensor_lives_l2 for interval in sublist]
+-    t_addrs_l2flat = [addr[3] for sublist in tensor_addrs_l2 for addr in sublist]
+-    model.add_no_overlap_2d(t_lives_l2flat, t_addrs_l2flat)
+-    
+-    t_lives_l3flat = [interval[3] for sublist in tensor_lives_l3 for interval in sublist]
+-    t_addrs_l3flat = [addr[3] for sublist in tensor_addrs_l3 for addr in sublist]
+-    model.add_no_overlap_2d(t_lives_l3flat, t_addrs_l3flat)
++    if optimize_space:
++        t_lives_l2flat = [interval[3] for sublist in tensor_lives_l2 for interval in sublist]
++        t_addrs_l2flat = [addr[3] for sublist in tensor_addrs_l2 for addr in sublist]
++        model.add_no_overlap_2d(t_lives_l2flat, t_addrs_l2flat)
++        
++        t_lives_l3flat = [interval[3] for sublist in tensor_lives_l3 for interval in sublist]
++        t_addrs_l3flat = [addr[3] for sublist in tensor_addrs_l3 for addr in sublist]
++        model.add_no_overlap_2d(t_lives_l3flat, t_addrs_l3flat)
+ 
+     # Node and supernode - Tensor relation constraints
+     node_needed_tensors_segment_ids = []
+@@ -392,7 +408,7 @@ def optimize(graph, devices, l2_size, l3_size, bandwidth, dtype_size, scale_time
+     print(f"  {solver.status_name(status)} solution found.")
+     
+     # Fix makespan minimize l2_usage
+-    if True:
++    if optimize_space:
+         print("Now minimizing L2 and L3 usage...")
+         model.add(makespan <= solver.value(makespan))  # fix previous objective
+         # Reuse the feasible schedule while optimizing memory within its makespan.
+@@ -579,8 +595,8 @@ def optimize(graph, devices, l2_size, l3_size, bandwidth, dtype_size, scale_time
+         'addr_scale': addr_scale,
+         'time_scale': time_scale,
+         'graph': graph_data,
+-        'l2_peak_usage': solver.value(peak_l2_usage),
+-        'l3_peak_usage': solver.value(peak_l3_usage),
++        'l2_peak_usage': solver.value(peak_l2_usage) if optimize_space else 0,
++        'l3_peak_usage': solver.value(peak_l3_usage) if optimize_space else 0,
+         'matched_patterns_gids': matched_patterns_gids,
+         'matched_patterns_chunks': matched_patterns_chunks
+     }

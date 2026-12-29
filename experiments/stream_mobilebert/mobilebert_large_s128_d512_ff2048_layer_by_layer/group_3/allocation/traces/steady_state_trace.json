@@ -1,0 +1,751 @@
+{
+  "traceEvents": [
+    {
+      "name": "thread_name",
+      "ph": "M",
+      "pid": "steady_state_schedule",
+      "tid": 0,
+      "args": {
+        "name": "Core 0 [zigzag.compute] (col=0, row=0)"
+      }
+    },
+    {
+      "name": "thread_sort_index",
+      "ph": "M",
+      "pid": "steady_state_schedule",
+      "tid": 0,
+      "args": {
+        "sort_index": 0
+      }
+    },
+    {
+      "name": "thread_name",
+      "ph": "M",
+      "pid": "steady_state_schedule",
+      "tid": 1,
+      "args": {
+        "name": "Core 3 [zigzag.compute] (col=0, row=1)"
+      }
+    },
+    {
+      "name": "thread_sort_index",
+      "ph": "M",
+      "pid": "steady_state_schedule",
+      "tid": 1,
+      "args": {
+        "sort_index": 1
+      }
+    },
+    {
+      "name": "thread_name",
+      "ph": "M",
+      "pid": "steady_state_schedule",
+      "tid": 2,
+      "args": {
+        "name": "Core 1 [zigzag.compute] (col=1, row=0)"
+      }
+    },
+    {
+      "name": "thread_sort_index",
+      "ph": "M",
+      "pid": "steady_state_schedule",
+      "tid": 2,
+      "args": {
+        "sort_index": 1000
+      }
+    },
+    {
+      "name": "thread_name",
+      "ph": "M",
+      "pid": "steady_state_schedule",
+      "tid": 3,
+      "args": {
+        "name": "Core 2 [zigzag.compute] (col=1, row=1)"
+      }
+    },
+    {
+      "name": "thread_sort_index",
+      "ph": "M",
+      "pid": "steady_state_schedule",
+      "tid": 3,
+      "args": {
+        "sort_index": 1001
+      }
+    },
+    {
+      "name": "thread_name",
+      "ph": "M",
+      "pid": "steady_state_schedule",
+      "tid": 4,
+      "args": {
+        "name": "Link Bus(tpu_like_0,tpu_like_1,tpu_like_2,tpu_like_3,pooling,simd,offchip, bw=128)"
+      }
+    },
+    {
+      "name": "thread_sort_index",
+      "ph": "M",
+      "pid": "steady_state_schedule",
+      "tid": 4,
+      "args": {
+        "sort_index": 1000001
+      }
+    },
+    {
+      "name": "scores [i-1]",
+      "cat": "computation",
+      "ph": "X",
+      "ts": 4096.0,
+      "dur": 527.0,
+      "pid": "steady_state_schedule",
+      "tid": 0,
+      "cname": "good",
+      "args": {
+        "iteration": "i-1",
+        "slot": 3,
+        "slot_latency_cycles": 527,
+        "total_latency_cycles": 527,
+        "active_latency_cycles": 527.0,
+        "core_id": 0,
+        "core_type": "zigzag.compute",
+        "col": 0,
+        "row": 0
+      }
+    },
+    {
+      "name": "scores [i-1]",
+      "cat": "computation",
+      "ph": "X",
+      "ts": 4096.0,
+      "dur": 527.0,
+      "pid": "steady_state_schedule",
+      "tid": 2,
+      "cname": "good",
+      "args": {
+        "iteration": "i-1",
+        "slot": 3,
+        "slot_latency_cycles": 527,
+        "total_latency_cycles": 527,
+        "active_latency_cycles": 527.0,
+        "core_id": 1,
+        "core_type": "zigzag.compute",
+        "col": 1,
+        "row": 0
+      }
+    },
+    {
+      "name": "scores [i-1]",
+      "cat": "computation",
+      "ph": "X",
+      "ts": 4096.0,
+      "dur": 527.0,
+      "pid": "steady_state_schedule",
+      "tid": 3,
+      "cname": "good",
+      "args": {
+        "iteration": "i-1",
+        "slot": 3,
+        "slot_latency_cycles": 527,
+        "total_latency_cycles": 527,
+        "active_latency_cycles": 527.0,
+        "core_id": 2,
+        "core_type": "zigzag.compute",
+        "col": 1,
+        "row": 1
+      }
+    },
+    {
+      "name": "scores [i-1]",
+      "cat": "computation",
+      "ph": "X",
+      "ts": 4096.0,
+      "dur": 527.0,
+      "pid": "steady_state_schedule",
+      "tid": 1,
+      "cname": "good",
+      "args": {
+        "iteration": "i-1",
+        "slot": 3,
+        "slot_latency_cycles": 527,
+        "total_latency_cycles": 527,
+        "active_latency_cycles": 527.0,
+        "core_id": 3,
+        "core_type": "zigzag.compute",
+        "col": 0,
+        "row": 1
+      }
+    },
+    {
+      "name": "scores [i]",
+      "cat": "computation",
+      "ph": "X",
+      "ts": 12288.0,
+      "dur": 527.0,
+      "pid": "steady_state_schedule",
+      "tid": 0,
+      "cname": "good",
+      "args": {
+        "iteration": "i",
+        "slot": 3,
+        "slot_latency_cycles": 527,
+        "total_latency_cycles": 527,
+        "active_latency_cycles": 527.0,
+        "core_id": 0,
+        "core_type": "zigzag.compute",
+        "col": 0,
+        "row": 0
+      }
+    },
+    {
+      "name": "scores [i]",
+      "cat": "computation",
+      "ph": "X",
+      "ts": 12288.0,
+      "dur": 527.0,
+      "pid": "steady_state_schedule",
+      "tid": 2,
+      "cname": "good",
+      "args": {
+        "iteration": "i",
+        "slot": 3,
+        "slot_latency_cycles": 527,
+        "total_latency_cycles": 527,
+        "active_latency_cycles": 527.0,
+        "core_id": 1,
+        "core_type": "zigzag.compute",
+        "col": 1,
+        "row": 0
+      }
+    },
+    {
+      "name": "scores [i]",
+      "cat": "computation",
+      "ph": "X",
+      "ts": 12288.0,
+      "dur": 527.0,
+      "pid": "steady_state_schedule",
+      "tid": 3,
+      "cname": "good",
+      "args": {
+        "iteration": "i",
+        "slot": 3,
+        "slot_latency_cycles": 527,
+        "total_latency_cycles": 527,
+        "active_latency_cycles": 527.0,
+        "core_id": 2,
+        "core_type": "zigzag.compute",
+        "col": 1,
+        "row": 1
+      }
+    },
+    {
+      "name": "scores [i]",
+      "cat": "computation",
+      "ph": "X",
+      "ts": 12288.0,
+      "dur": 527.0,
+      "pid": "steady_state_schedule",
+      "tid": 1,
+      "cname": "good",
+      "args": {
+        "iteration": "i",
+        "slot": 3,
+        "slot_latency_cycles": 527,
+        "total_latency_cycles": 527,
+        "active_latency_cycles": 527.0,
+        "core_id": 3,
+        "core_type": "zigzag.compute",
+        "col": 0,
+        "row": 1
+      }
+    },
+    {
+      "name": "scores [i+1]",
+      "cat": "computation",
+      "ph": "X",
+      "ts": 20480.0,
+      "dur": 527.0,
+      "pid": "steady_state_schedule",
+      "tid": 0,
+      "cname": "good",
+      "args": {
+        "iteration": "i+1",
+        "slot": 3,
+        "slot_latency_cycles": 527,
+        "total_latency_cycles": 527,
+        "active_latency_cycles": 527.0,
+        "core_id": 0,
+        "core_type": "zigzag.compute",
+        "col": 0,
+        "row": 0
+      }
+    },
+    {
+      "name": "scores [i+1]",
+      "cat": "computation",
+      "ph": "X",
+      "ts": 20480.0,
+      "dur": 527.0,
+      "pid": "steady_state_schedule",
+      "tid": 2,
+      "cname": "good",
+      "args": {
+        "iteration": "i+1",
+        "slot": 3,
+        "slot_latency_cycles": 527,
+        "total_latency_cycles": 527,
+        "active_latency_cycles": 527.0,
+        "core_id": 1,
+        "core_type": "zigzag.compute",
+        "col": 1,
+        "row": 0
+      }
+    },
+    {
+      "name": "scores [i+1]",
+      "cat": "computation",
+      "ph": "X",
+      "ts": 20480.0,
+      "dur": 527.0,
+      "pid": "steady_state_schedule",
+      "tid": 3,
+      "cname": "good",
+      "args": {
+        "iteration": "i+1",
+        "slot": 3,
+        "slot_latency_cycles": 527,
+        "total_latency_cycles": 527,
+        "active_latency_cycles": 527.0,
+        "core_id": 2,
+        "core_type": "zigzag.compute",
+        "col": 1,
+        "row": 1
+      }
+    },
+    {
+      "name": "scores [i+1]",
+      "cat": "computation",
+      "ph": "X",
+      "ts": 20480.0,
+      "dur": 527.0,
+      "pid": "steady_state_schedule",
+      "tid": 1,
+      "cname": "good",
+      "args": {
+        "iteration": "i+1",
+        "slot": 3,
+        "slot_latency_cycles": 527,
+        "total_latency_cycles": 527,
+        "active_latency_cycles": 527.0,
+        "core_id": 3,
+        "core_type": "zigzag.compute",
+        "col": 0,
+        "row": 1
+      }
+    },
+    {
+      "name": "Transfer(q) [i-1]",
+      "cat": "transfer_const",
+      "ph": "X",
+      "ts": 0.0,
+      "dur": 2048,
+      "pid": "steady_state_schedule",
+      "tid": 4,
+      "cname": "bad",
+      "args": {
+        "iteration": "i-1",
+        "slot": 1,
+        "slot_latency_cycles": 2048,
+        "one_transfer_latency_cycles": 2048.0,
+        "active_transfer_latency_cycles": 1024,
+        "is_const_io": true,
+        "is_const_input": true,
+        "is_const_output": false,
+        "input_of": [
+          "scores"
+        ],
+        "output_of": [],
+        "full_path": "Path from offchip: Bus(tpu_like_0,tpu_like_1,tpu_like_2,tpu_like_3,pooling,simd,offchip, bw=128)",
+        "this_link": "Link Bus(tpu_like_0,tpu_like_1,tpu_like_2,tpu_like_3,pooling,simd,offchip, bw=128)",
+        "reuse": {
+          "reuse_factor": 1,
+          "loops": [
+            {
+              "dim": "z3",
+              "size": 4,
+              "relevant": true,
+              "reuse": "Not Set"
+            },
+            {
+              "dim": "z4",
+              "size": 2,
+              "relevant": false,
+              "reuse": "Not Set"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Transfer(q) [i]",
+      "cat": "transfer_const",
+      "ph": "X",
+      "ts": 8192.0,
+      "dur": 2048,
+      "pid": "steady_state_schedule",
+      "tid": 4,
+      "cname": "bad",
+      "args": {
+        "iteration": "i",
+        "slot": 1,
+        "slot_latency_cycles": 2048,
+        "one_transfer_latency_cycles": 2048.0,
+        "active_transfer_latency_cycles": 1024,
+        "is_const_io": true,
+        "is_const_input": true,
+        "is_const_output": false,
+        "input_of": [
+          "scores"
+        ],
+        "output_of": [],
+        "full_path": "Path from offchip: Bus(tpu_like_0,tpu_like_1,tpu_like_2,tpu_like_3,pooling,simd,offchip, bw=128)",
+        "this_link": "Link Bus(tpu_like_0,tpu_like_1,tpu_like_2,tpu_like_3,pooling,simd,offchip, bw=128)",
+        "reuse": {
+          "reuse_factor": 1,
+          "loops": [
+            {
+              "dim": "z3",
+              "size": 4,
+              "relevant": true,
+              "reuse": "Not Set"
+            },
+            {
+              "dim": "z4",
+              "size": 2,
+              "relevant": false,
+              "reuse": "Not Set"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Transfer(q) [i+1]",
+      "cat": "transfer_const",
+      "ph": "X",
+      "ts": 16384.0,
+      "dur": 2048,
+      "pid": "steady_state_schedule",
+      "tid": 4,
+      "cname": "bad",
+      "args": {
+        "iteration": "i+1",
+        "slot": 1,
+        "slot_latency_cycles": 2048,
+        "one_transfer_latency_cycles": 2048.0,
+        "active_transfer_latency_cycles": 1024,
+        "is_const_io": true,
+        "is_const_input": true,
+        "is_const_output": false,
+        "input_of": [
+          "scores"
+        ],
+        "output_of": [],
+        "full_path": "Path from offchip: Bus(tpu_like_0,tpu_like_1,tpu_like_2,tpu_like_3,pooling,simd,offchip, bw=128)",
+        "this_link": "Link Bus(tpu_like_0,tpu_like_1,tpu_like_2,tpu_like_3,pooling,simd,offchip, bw=128)",
+        "reuse": {
+          "reuse_factor": 1,
+          "loops": [
+            {
+              "dim": "z3",
+              "size": 4,
+              "relevant": true,
+              "reuse": "Not Set"
+            },
+            {
+              "dim": "z4",
+              "size": 2,
+              "relevant": false,
+              "reuse": "Not Set"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Transfer(k) [i-1]",
+      "cat": "transfer_const",
+      "ph": "X",
+      "ts": 2048.0,
+      "dur": 2048,
+      "pid": "steady_state_schedule",
+      "tid": 4,
+      "cname": "bad",
+      "args": {
+        "iteration": "i-1",
+        "slot": 2,
+        "slot_latency_cycles": 2048,
+        "one_transfer_latency_cycles": 4096.0,
+        "active_transfer_latency_cycles": 1024,
+        "is_const_io": true,
+        "is_const_input": true,
+        "is_const_output": false,
+        "input_of": [
+          "scores"
+        ],
+        "output_of": [],
+        "full_path": "Path from offchip: Bus(tpu_like_0,tpu_like_1,tpu_like_2,tpu_like_3,pooling,simd,offchip, bw=128)",
+        "this_link": "Link Bus(tpu_like_0,tpu_like_1,tpu_like_2,tpu_like_3,pooling,simd,offchip, bw=128)",
+        "reuse": {
+          "reuse_factor": 1,
+          "loops": [
+            {
+              "dim": "z3",
+              "size": 4,
+              "relevant": false,
+              "reuse": "Not Set"
+            },
+            {
+              "dim": "z4",
+              "size": 2,
+              "relevant": true,
+              "reuse": "Not Set"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Transfer(k) [i]",
+      "cat": "transfer_const",
+      "ph": "X",
+      "ts": 10240.0,
+      "dur": 2048,
+      "pid": "steady_state_schedule",
+      "tid": 4,
+      "cname": "bad",
+      "args": {
+        "iteration": "i",
+        "slot": 2,
+        "slot_latency_cycles": 2048,
+        "one_transfer_latency_cycles": 4096.0,
+        "active_transfer_latency_cycles": 1024,
+        "is_const_io": true,
+        "is_const_input": true,
+        "is_const_output": false,
+        "input_of": [
+          "scores"
+        ],
+        "output_of": [],
+        "full_path": "Path from offchip: Bus(tpu_like_0,tpu_like_1,tpu_like_2,tpu_like_3,pooling,simd,offchip, bw=128)",
+        "this_link": "Link Bus(tpu_like_0,tpu_like_1,tpu_like_2,tpu_like_3,pooling,simd,offchip, bw=128)",
+        "reuse": {
+          "reuse_factor": 1,
+          "loops": [
+            {
+              "dim": "z3",
+              "size": 4,
+              "relevant": false,
+              "reuse": "Not Set"
+            },
+            {
+              "dim": "z4",
+              "size": 2,
+              "relevant": true,
+              "reuse": "Not Set"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Transfer(k) [i+1]",
+      "cat": "transfer_const",
+      "ph": "X",
+      "ts": 18432.0,
+      "dur": 2048,
+      "pid": "steady_state_schedule",
+      "tid": 4,
+      "cname": "bad",
+      "args": {
+        "iteration": "i+1",
+        "slot": 2,
+        "slot_latency_cycles": 2048,
+        "one_transfer_latency_cycles": 4096.0,
+        "active_transfer_latency_cycles": 1024,
+        "is_const_io": true,
+        "is_const_input": true,
+        "is_const_output": false,
+        "input_of": [
+          "scores"
+        ],
+        "output_of": [],
+        "full_path": "Path from offchip: Bus(tpu_like_0,tpu_like_1,tpu_like_2,tpu_like_3,pooling,simd,offchip, bw=128)",
+        "this_link": "Link Bus(tpu_like_0,tpu_like_1,tpu_like_2,tpu_like_3,pooling,simd,offchip, bw=128)",
+        "reuse": {
+          "reuse_factor": 1,
+          "loops": [
+            {
+              "dim": "z3",
+              "size": 4,
+              "relevant": false,
+              "reuse": "Not Set"
+            },
+            {
+              "dim": "z4",
+              "size": 2,
+              "relevant": true,
+              "reuse": "Not Set"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Transfer(scores_1) [i-1]",
+      "cat": "transfer_const",
+      "ph": "X",
+      "ts": 4623.0,
+      "dur": 4096,
+      "pid": "steady_state_schedule",
+      "tid": 4,
+      "cname": "bad",
+      "args": {
+        "iteration": "i-1",
+        "slot": 4,
+        "slot_latency_cycles": 4096,
+        "one_transfer_latency_cycles": 2048.0,
+        "active_transfer_latency_cycles": 2048,
+        "is_const_io": true,
+        "is_const_input": false,
+        "is_const_output": true,
+        "input_of": [],
+        "output_of": [
+          "scores"
+        ],
+        "full_path": "Path from tpu_like_0, tpu_like_1, tpu_like_2, tpu_like_3: Bus(tpu_like_0,tpu_like_1,tpu_like_2,tpu_like_3,pooling,simd,offchip, bw=128)",
+        "this_link": "Link Bus(tpu_like_0,tpu_like_1,tpu_like_2,tpu_like_3,pooling,simd,offchip, bw=128)",
+        "reuse": {
+          "reuse_factor": 1,
+          "loops": [
+            {
+              "dim": "z3",
+              "size": 4,
+              "relevant": true,
+              "reuse": "Not Set"
+            },
+            {
+              "dim": "z4",
+              "size": 2,
+              "relevant": true,
+              "reuse": "Not Set"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Transfer(scores_1) [i]",
+      "cat": "transfer_const",
+      "ph": "X",
+      "ts": 12815.0,
+      "dur": 4096,
+      "pid": "steady_state_schedule",
+      "tid": 4,
+      "cname": "bad",
+      "args": {
+        "iteration": "i",
+        "slot": 4,
+        "slot_latency_cycles": 4096,
+        "one_transfer_latency_cycles": 2048.0,
+        "active_transfer_latency_cycles": 2048,
+        "is_const_io": true,
+        "is_const_input": false,
+        "is_const_output": true,
+        "input_of": [],
+        "output_of": [
+          "scores"
+        ],
+        "full_path": "Path from tpu_like_0, tpu_like_1, tpu_like_2, tpu_like_3: Bus(tpu_like_0,tpu_like_1,tpu_like_2,tpu_like_3,pooling,simd,offchip, bw=128)",
+        "this_link": "Link Bus(tpu_like_0,tpu_like_1,tpu_like_2,tpu_like_3,pooling,simd,offchip, bw=128)",
+        "reuse": {
+          "reuse_factor": 1,
+          "loops": [
+            {
+              "dim": "z3",
+              "size": 4,
+              "relevant": true,
+              "reuse": "Not Set"
+            },
+            {
+              "dim": "z4",
+              "size": 2,
+              "relevant": true,
+              "reuse": "Not Set"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Transfer(scores_1) [i+1]",
+      "cat": "transfer_const",
+      "ph": "X",
+      "ts": 21007.0,
+      "dur": 4096,
+      "pid": "steady_state_schedule",
+      "tid": 4,
+      "cname": "bad",
+      "args": {
+        "iteration": "i+1",
+        "slot": 4,
+        "slot_latency_cycles": 4096,
+        "one_transfer_latency_cycles": 2048.0,
+        "active_transfer_latency_cycles": 2048,
+        "is_const_io": true,
+        "is_const_input": false,
+        "is_const_output": true,
+        "input_of": [],
+        "output_of": [
+          "scores"
+        ],
+        "full_path": "Path from tpu_like_0, tpu_like_1, tpu_like_2, tpu_like_3: Bus(tpu_like_0,tpu_like_1,tpu_like_2,tpu_like_3,pooling,simd,offchip, bw=128)",
+        "this_link": "Link Bus(tpu_like_0,tpu_like_1,tpu_like_2,tpu_like_3,pooling,simd,offchip, bw=128)",
+        "reuse": {
+          "reuse_factor": 1,
+          "loops": [
+            {
+              "dim": "z3",
+              "size": 4,
+              "relevant": true,
+              "reuse": "Not Set"
+            },
+            {
+              "dim": "z4",
+              "size": 2,
+              "relevant": true,
+              "reuse": "Not Set"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "displayTimeUnit": "ns",
+  "otherData": {
+    "note": "Timestamps and durations are in hardware clock cycles. Three representative iterations are shown: i-1 at t=0, i at t=iter_step, i+1 at t=2*iter_step. displayTimeUnit='ns' is used as a Perfetto label approximation.",
+    "total_iterations": 8,
+    "latency_per_iteration_cycles": 8719,
+    "overlap_cycles": 527,
+    "iter_step_cycles": 8192,
+    "total_latency_cycles": 66063,
+    "slot_latencies_cycles": {
+      "0": 0,
+      "1": 2048,
+      "2": 2048,
+      "3": 527,
+      "4": 4096,
+      "5": 0
+    },
+    "compact": false
+  }
+}

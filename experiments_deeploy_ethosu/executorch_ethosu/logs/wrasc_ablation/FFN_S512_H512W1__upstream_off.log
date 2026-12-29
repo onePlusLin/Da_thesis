@@ -1,0 +1,173 @@
+Warning: Option --disable-cascading is deprecated and will be removed in a future release.
+Warning: No configuration file specified. Using a default of ['/home/zj/Apps/executorch/.venv/lib/python3.12/site-packages/ethosu/config_files/Arm/vela.ini']. Compilation may be invalid or non-optimal.
+Schedule: 'graph_MAX_BUFFERED'
+	0: Operation Transpose  - OFM 1, 512, 1, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 0
+		Operator Config = OFM Block=[16, 16, 16], IFM Block=[1, 16, 16, 16], OFM UBlock=[1, 2, 16] Traversal=DepthFirst, AccType=Acc32
+		IFM Stripe   = [1, 128, 512, 1]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 512, 1, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=65536 Cycles=66672
+		Memory Used: 65536 bytes (op=65536, buf=0, ccd=0, nl=0)
+	1: Operation Conv2D  - OFM 1, 512, 1, 512 (in Dram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 2
+		Operator Config = OFM Block=[1, 32, 2, 32], IFM Block=[1, 32, 2, 64], OFM UBlock=[2, 2, 8] Traversal=DepthFirst, AccType=Acc32
+		IFM Stripe   = [1, 512, 1, 128]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 512, 1, 512]
+		Assigned Cascade = 0
+		Encoded Weights = 70672 bytes
+		Weight buffer = 70672 bytes (Single)
+		Depth slices = [0, 512]
+		sub-operations: -
+		Estimated Perf: Macs=33554432 Cycles=264542
+		Memory Used: 136208 bytes (op=0, buf=70672, ccd=0, nl=65536)
+	2: Operation Conv2D  - OFM 1, 512, 1, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 4
+		Operator Config = OFM Block=[1, 32, 2, 32], IFM Block=[1, 32, 2, 64], OFM UBlock=[2, 2, 8] Traversal=DepthFirst, AccType=Acc32
+		IFM Stripe   = [1, 512, 1, 512]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 512, 1, 128]
+		Assigned Cascade = 0
+		Encoded Weights = 66832 bytes
+		Weight buffer = 66832 bytes (Single)
+		Depth slices = [0, 128]
+		sub-operations: -
+		Estimated Perf: Macs=33554432 Cycles=265245
+		Memory Used: 132368 bytes (op=65536, buf=66832, ccd=0, nl=0)
+	3: Operation Conv2D  - OFM 1, 512, 1, 512 (in Dram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 6
+		Operator Config = OFM Block=[1, 32, 2, 32], IFM Block=[1, 32, 2, 64], OFM UBlock=[2, 2, 8] Traversal=DepthFirst, AccType=Acc32
+		IFM Stripe   = [1, 512, 1, 128]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 512, 1, 512]
+		Assigned Cascade = 0
+		Encoded Weights = 70672 bytes
+		Weight buffer = 70672 bytes (Single)
+		Depth slices = [0, 512]
+		sub-operations: -
+		Estimated Perf: Macs=33554432 Cycles=264542
+		Memory Used: 136208 bytes (op=0, buf=70672, ccd=0, nl=65536)
+	4: Operation Conv2D  - OFM 1, 512, 1, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 8
+		Operator Config = OFM Block=[1, 32, 2, 32], IFM Block=[1, 32, 2, 64], OFM UBlock=[2, 2, 8] Traversal=DepthFirst, AccType=Acc32
+		IFM Stripe   = [1, 512, 1, 512]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 512, 1, 128]
+		Assigned Cascade = 0
+		Encoded Weights = 66832 bytes
+		Weight buffer = 66832 bytes (Single)
+		Depth slices = [0, 128]
+		sub-operations: -
+		Estimated Perf: Macs=33554432 Cycles=265245
+		Memory Used: 132368 bytes (op=65536, buf=66832, ccd=0, nl=0)
+	5: Operation Conv2D  - OFM 1, 512, 1, 512 (in Dram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 10
+		Operator Config = OFM Block=[1, 32, 2, 32], IFM Block=[1, 32, 2, 64], OFM UBlock=[2, 2, 8] Traversal=DepthFirst, AccType=Acc32
+		IFM Stripe   = [1, 512, 1, 128]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 512, 1, 512]
+		Assigned Cascade = 0
+		Encoded Weights = 70672 bytes
+		Weight buffer = 70672 bytes (Single)
+		Depth slices = [0, 512]
+		sub-operations: -
+		Estimated Perf: Macs=33554432 Cycles=264542
+		Memory Used: 136208 bytes (op=0, buf=70672, ccd=0, nl=65536)
+	6: Operation Conv2D  - OFM 1, 512, 1, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 12
+		Operator Config = OFM Block=[1, 32, 2, 32], IFM Block=[1, 32, 2, 64], OFM UBlock=[2, 2, 8] Traversal=DepthFirst, AccType=Acc32
+		IFM Stripe   = [1, 512, 1, 512]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 512, 1, 128]
+		Assigned Cascade = 0
+		Encoded Weights = 66832 bytes
+		Weight buffer = 66832 bytes (Single)
+		Depth slices = [0, 128]
+		sub-operations: -
+		Estimated Perf: Macs=33554432 Cycles=265245
+		Memory Used: 132368 bytes (op=65536, buf=66832, ccd=0, nl=0)
+	7: Operation Conv2D  - OFM 1, 512, 1, 512 (in Dram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 14
+		Operator Config = OFM Block=[1, 32, 2, 32], IFM Block=[1, 32, 2, 64], OFM UBlock=[2, 2, 8] Traversal=DepthFirst, AccType=Acc32
+		IFM Stripe   = [1, 512, 1, 128]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 512, 1, 512]
+		Assigned Cascade = 0
+		Encoded Weights = 70672 bytes
+		Weight buffer = 70672 bytes (Single)
+		Depth slices = [0, 512]
+		sub-operations: -
+		Estimated Perf: Macs=33554432 Cycles=264542
+		Memory Used: 136208 bytes (op=0, buf=70672, ccd=0, nl=65536)
+	8: Operation Conv2D  - OFM 1, 128, 512, 1 (in Dram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 16
+		Operator Config = OFM Block=[1, 32, 2, 32], IFM Block=[1, 32, 2, 64], OFM UBlock=[2, 2, 8] Traversal=DepthFirst, AccType=Acc32
+		IFM Stripe   = [1, 512, 1, 512]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 128, 512, 1]
+		Assigned Cascade = 0
+		Encoded Weights = 66832 bytes
+		Weight buffer = 66832 bytes (Single)
+		Depth slices = [0, 1]
+		sub-operations: [ Transpose ]
+		Estimated Perf: Macs=33554432 Cycles=1050533
+		Memory Used: 66832 bytes (op=0, buf=66832, ccd=0, nl=0)
+	Cascades:
+
+################################################################################
+Performance for NPU Grap /home/zj/Apps/Da_thesis/experiments_deeploy_ethosu/executorch_ethosu/logs/wrasc_ablation/FFN_S512_H512W1__upstream_off/out
+Original Operator    NNG Operator         NPU_OP                   Target Staging Usage  Peak% (Staging)  Op Cycles Network% (cycles)        NPU    SRAM AC    DRAM AC OnFlash AC OffFlash AC  MAC Count Network% (MAC)  Util% (MAC) Name                 
+-------------------- -------------------- ------------------------ ------ ------------- ---------------- ---------- ----------------- ---------- ---------- ---------- ---------- ----------- ---------- -------------- ------------ -------------------- 
+Transpose            Transpose            NPU_OP_POOL              NPU            65536            32.28      66499              0.26      66499       2925      20000          0           0      65536           0.02         0.38 tosa_transpose_default 
+Conv2D               Conv2D               NPU_OP_CONV              NPU           136208            67.08     263322              1.04     263322      98312     200000          0           0   33554432          12.50        49.78 tosa_rescale_default 
+Conv2D               Conv2D               NPU_OP_CONV              NPU           132368            65.19    1280000              5.03     264781      46822    1280000          0           0   33554432          12.50        10.24 tosa_rescale_default_1 
+Conv2D               Conv2D               NPU_OP_CONV              NPU           136208            67.08     263322              1.04     263322      98312     200000          0           0   33554432          12.50        49.78 tosa_rescale_default_2 
+Conv2D               Conv2D               NPU_OP_CONV              NPU           132368            65.19    1280000              5.03     264781      46822    1280000          0           0   33554432          12.50        10.24 tosa_rescale_default_3 
+Conv2D               Conv2D               NPU_OP_CONV              NPU           136208            67.08     263322              1.04     263322      98312     200000          0           0   33554432          12.50        49.78 tosa_rescale_default_4 
+Conv2D               Conv2D               NPU_OP_CONV              NPU           132368            65.19    1280000              5.03     264781      46822    1280000          0           0   33554432          12.50        10.24 tosa_rescale_default_5 
+Conv2D               Conv2D               NPU_OP_CONV              NPU           136208            67.08     263322              1.04     263322      98312     200000          0           0   33554432          12.50        49.78 tosa_rescale_default_6 
+Conv2D               Conv2D               NPU_OP_CONV              NPU            66832            32.92   20480000             80.50   16542491    2996663   20480000          0           0   33554432          12.50         0.64 tosa_transpose_default_1 
+Transpose            Transpose            N/A                      NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_transpose_default_1 
+
+Network summary for out
+Accelerator configuration               Ethos_U85_256
+System configuration             Ethos_U85_SYS_DRAM_Mid
+Memory mode                      Dedicated_Sram_384KB
+Accelerator clock                                1000 MHz
+Design peak SRAM bandwidth                      29.80 GB/s
+Design peak DRAM bandwidth                      11.18 GB/s
+
+Total SRAM used                                198.28 KiB
+Total DRAM used                                857.12 KiB
+
+CPU operators = 0 (0.0%)
+NPU operators = 9 (100.0%)
+
+Average SRAM bandwidth                           3.21 GB/s
+Input   SRAM bandwidth                           8.00 MB/batch
+Weight  SRAM bandwidth                          71.54 MB/batch
+Output  SRAM bandwidth                           0.44 MB/batch
+Total   SRAM bandwidth                          81.60 MB/batch
+Total   SRAM bandwidth            per input     81.60 MB/inference (batch size 1)
+
+Average DRAM bandwidth                           3.19 GB/s
+Input   DRAM bandwidth                          76.06 MB/batch
+Weight  DRAM bandwidth                           0.52 MB/batch
+Output  DRAM bandwidth                           4.50 MB/batch
+Total   DRAM bandwidth                          81.09 MB/batch
+Total   DRAM bandwidth            per input     81.09 MB/inference (batch size 1)
+
+Neural network macs                         268500992 MACs/batch
+

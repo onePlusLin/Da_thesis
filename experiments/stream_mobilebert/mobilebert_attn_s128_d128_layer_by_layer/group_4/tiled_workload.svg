@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2347" height="113" viewBox="0 0 2347 113" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3ad"/></marker></defs>
+<rect width="2347" height="113" fill="#fcfcfb"/>
+<path d="M143.0,49.0 C175.0,49.0 175.0,56.5 207.0,56.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M601.4,49.0 C633.4,49.0 633.4,56.5 665.4,56.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M372.2,56.5 C404.2,56.5 404.2,49.0 436.2,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1013.6,49.0 C1045.6,49.0 1045.6,56.5 1077.6,56.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M372.2,56.5 C610.3,56.5 610.3,49.0 848.4,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M784.4,56.5 C816.4,56.5 816.4,49.0 848.4,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1472.0,49.0 C1504.0,49.0 1504.0,56.5 1536.0,56.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1242.8,56.5 C1274.8,56.5 1274.8,49.0 1306.8,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1884.2,49.0 C1916.2,49.0 1916.2,56.5 1948.2,56.5" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1242.8,56.5 C1480.9,56.5 1480.9,49.0 1719.0,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M1655.0,56.5 C1687.0,56.5 1687.0,49.0 1719.0,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M2113.4,56.5 C2145.4,56.5 2145.4,49.0 2177.4,49.0" fill="none" stroke="#9aa3ad" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="24.0" y="24.0" width="119.0" height="50.0" rx="9" fill="#fdf3c8" stroke="#b9992a" stroke-width="1.5"/>
+<text x="83.5" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">scores_cut_in</text>
+<text x="83.5" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 1, 64, 128)</text>
+<rect x="436.2" y="24.0" width="165.2" height="50.0" rx="9" fill="#dbeafe" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="518.8" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">softmax_max</text>
+<text x="518.8" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z0=1 z1=1 z2=64 z3=128</text>
+<rect x="848.4" y="24.0" width="165.2" height="50.0" rx="9" fill="#dbeafe" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="931.0" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">softmax_exp</text>
+<text x="931.0" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z0=1 z1=1 z2=64 z3=128</text>
+<rect x="1306.8" y="24.0" width="165.2" height="50.0" rx="9" fill="#dbeafe" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="1389.4" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">softmax_sum</text>
+<text x="1389.4" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z0=1 z1=1 z2=64 z3=128</text>
+<rect x="1719.0" y="24.0" width="165.2" height="50.0" rx="9" fill="#dbeafe" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="1801.6" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">softmax_div</text>
+<text x="1801.6" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z0=1 z1=1 z2=64 z3=128</text>
+<rect x="2177.4" y="24.0" width="145.4" height="50.0" rx="9" fill="#d6f5e3" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="2250.1" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">softmax_div_cut_out</text>
+<text x="2250.1" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 1, 64, 128)</text>
+<rect x="207.0" y="24.0" width="165.2" height="65.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="289.6" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">scores</text>
+<text x="289.6" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 1, 64, 128)</text>
+<text x="289.6" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z0=1 z1=1 z2=64 z3=128</text>
+<rect x="665.4" y="24.0" width="119.0" height="65.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="724.9" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">softmax_max</text>
+<text x="724.9" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 1, 64)</text>
+<text x="724.9" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z0=1 z1=1 z2=64</text>
+<rect x="1077.6" y="24.0" width="165.2" height="65.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="1160.2" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">softmax_exp</text>
+<text x="1160.2" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 1, 64, 128)</text>
+<text x="1160.2" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z0=1 z1=1 z2=64 z3=128</text>
+<rect x="1536.0" y="24.0" width="119.0" height="65.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="1595.5" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">softmax_sum</text>
+<text x="1595.5" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 1, 64)</text>
+<text x="1595.5" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z0=1 z1=1 z2=64</text>
+<rect x="1948.2" y="24.0" width="165.2" height="65.0" rx="9" fill="#f1f3f5" stroke="#8a929b" stroke-width="1.5"/>
+<text x="2030.8" y="45.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0b0b0b">probs</text>
+<text x="2030.8" y="60.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">(1, 1, 64, 128)</text>
+<text x="2030.8" y="75.0" text-anchor="middle" font-size="10" font-weight="400" fill="#52514e">z0=1 z1=1 z2=64 z3=128</text>
+</svg>

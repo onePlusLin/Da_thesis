@@ -1,0 +1,204 @@
+W1225 11:10:29.673000 117 torch/utils/_pytree.py:646] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1225 11:10:30.457000 117 torch/utils/_pytree.py:646] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+INFO:executorch.backends.cortex_m:Using default logging level INFO for executorch.backends.cortex_m. Override with logging.getLogger('executorch.backends.cortex_m').setLevel(logging.DEBUG).
+INFO:executorch.backends.cortex_m.quantizer_reporter:
+----------------------------------------------------------------------------------------------------
+                                     FINAL QUANTIZATION REPORT                                      
+----------------------------------------------------------------------------------------------------
+PatternQuantizer using GlobalNodeFinder targeting all nodes
+Annotating with arm_quantizer.get_symmetric_quantization_config(per_channel=1, qat=0, dynamic=0, act_range=[-128, 127], weight_range=[-127, 127])
+Supported operators and patterns defined by None
+   Accepted nodes: 18
+   Rejected due to previous annotation: 0
+   Rejected nodes: 0
+
+----------------------------------------------------------------------------------------------------
+SharedQspecQuantizer using 
+Annotating with shared qparams for connected targeted nodes
+Supported operators and patterns defined by CUSTOM TARGETS: aten.clone.default, aten.lift_fresh_copy.default, aten.detach_.default, aten.alias.default, aten.alias_copy.default, aten.copy_.default, aten.detach_copy.default, aten.unfold_copy.default, aten.unbind.int, aten.minimum.default, aten.maximum.default, aten.min.dim, aten.max.dim, aten.amin.default, aten.amax.default, aten.permute.default, aten.permute_copy.default, aten.transpose.int, aten.swapaxes.default, aten.transpose_copy.int, aten.t_copy.default, aten.t.default, aten.repeat.default, aten.repeat_interleave.self_int, aten.expand_copy.default, aten.expand.default, aten.expand_as.default, aten.select.int, aten.select_copy.int, aten.slice.Tensor, aten.slice_copy.Tensor, aten.split.Tensor, aten.split_with_sizes.default, aten.split_copy.Tensor, aten.tile.default, aten.flip.default, aten.roll.default, aten.index_select.default, aten.index_put.default, aten.index_put_.default, aten.index_copy.default, aten.index_copy_.default, aten.contiguous.default, aten.as_strided_copy.default, aten.pixel_shuffle.default, aten.pixel_unshuffle.default, aten.cat.default, aten.concat.default, aten.concatenate.default, aten.stack.default, aten.dropout.default, aten.dropout_.default, aten.chunk.default, aten.index.Tensor, aten.gather.default, <built-in function getitem>, aten.squeeze.default, aten.squeeze_copy.default, aten.squeeze_copy.dim, aten.squeeze.dim, aten.squeeze.dims, aten.squeeze_.dim, aten.unsqueeze.default, aten.unsqueeze_copy.default, aten.reshape.default, aten.view.default, aten.view_as.default, aten.view_copy.default, aten._unsafe_view.default, aten.unflatten.int, aten.flatten.using_ints, aten.pad.default, aten.constant_pad_nd.default, aten.clamp.default, aten.clamp.Tensor, aten.clamp_min.default, aten.clamp_max.default, aten.clip.default, aten.hardtanh.default, aten.hardtanh_.default, aten.relu.default, aten.relu_.default, aten.eq.Scalar, aten.ne.Scalar, aten.ge.Scalar, aten.gt.Scalar, aten.le.Scalar, aten.lt.Scalar, aten.where.self, aten.where.default, while_loop, cond
+   No patterns accepted or rejected.
+
+----------------------------------------------------------------------------------------------------
+Non annotated nodes: 0
+----------------------------------------------------------------------------------------------------
+INFO:executorch.backends.arm.quantizer.arm_quantizer:Saved quantization report to /home/zj/Apps/Da_thesis/experiments_deeploy_ethosu/executorch_ethosu/logs/mobilebert_cascade/ffn_H128_perf/quantization_report.txt.
+INFO:executorch.backends.arm.tosa.partitioner:Partitioning for EthosUBackend: TOSA-1.0+INT+int16+int4+cf
+INFO:executorch.backends.arm.tosa.partitioner:The following nodes were rejected for TOSA-1.0+INT+int16+int4+cf:
+INFO:executorch.backends.arm.tosa.partitioner:
+No nodes rejected.
+INFO:executorch.backends.arm.tosa.partitioner:(Placeholders and outputs are not included in this list)
+INFO:executorch.backends.arm.tosa.partitioner:Saved partition report to /home/zj/Apps/Da_thesis/experiments_deeploy_ethosu/executorch_ethosu/logs/mobilebert_cascade/ffn_H128_perf/partition_report.txt.
+INFO:executorch.backends.arm.common.debug:Emitting debug output to: path='/home/zj/Apps/Da_thesis/experiments_deeploy_ethosu/executorch_ethosu/logs/mobilebert_cascade/ffn_H128_perf', suffix='_tag0_TOSA-1.0+INT+int16+int4+cf'
+INFO:executorch.backends.arm.arm_vela:Schedule: 'graph_MIN_BUFFERED'
+	0: Operation Transpose  - OFM 1, 128, 1, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 0
+		Operator Config = OFM Block=[16, 16, 16], IFM Block=[1, 16, 16, 16], OFM UBlock=[1, 2, 16] Traversal=DepthFirst, AccType=Acc32
+		IFM Stripe   = [1, 128, 128, 1]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 128, 1, 128]
+		Assigned Cascade = 0
+		sub-operations: -
+		Estimated Perf: Macs=16384 Cycles=17520
+		Memory Used: 16384 bytes (op=16384, buf=0, ccd=0, nl=0)
+	1: Operation Conv2D  - OFM 1, 128, 1, 512 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 2
+		Operator Config = OFM Block=[1, 32, 2, 32], IFM Block=[1, 32, 2, 64], OFM UBlock=[2, 2, 8] Traversal=DepthFirst, AccType=Acc32
+		IFM Stripe   = [1, 128, 1, 128]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 128, 1, 512]
+		Assigned Cascade = 0
+		Encoded Weights = 70688 bytes
+		Weight buffer = 70688 bytes (Double)
+		Depth slices = [0, 320, 512]
+		sub-operations: -
+		Estimated Perf: Macs=8388608 Cycles=67934
+		Memory Used: 152608 bytes (op=65536, buf=70688, ccd=0, nl=16384)
+	2: Operation Conv2D  - OFM 1, 128, 1, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 4
+		Operator Config = OFM Block=[1, 32, 2, 32], IFM Block=[1, 32, 2, 64], OFM UBlock=[2, 2, 8] Traversal=DepthFirst, AccType=Acc32
+		IFM Stripe   = [1, 128, 1, 512]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 128, 1, 128]
+		Assigned Cascade = 0
+		Encoded Weights = 66832 bytes
+		Weight buffer = 66832 bytes (Single)
+		Depth slices = [0, 128]
+		sub-operations: -
+		Estimated Perf: Macs=8388608 Cycles=68637
+		Memory Used: 148752 bytes (op=16384, buf=66832, ccd=0, nl=65536)
+	3: Operation Conv2D  - OFM 1, 128, 1, 512 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 6
+		Operator Config = OFM Block=[1, 32, 2, 32], IFM Block=[1, 32, 2, 64], OFM UBlock=[2, 2, 8] Traversal=DepthFirst, AccType=Acc32
+		IFM Stripe   = [1, 128, 1, 128]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 128, 1, 512]
+		Assigned Cascade = 0
+		Encoded Weights = 70672 bytes
+		Weight buffer = 70672 bytes (Single)
+		Depth slices = [0, 512]
+		sub-operations: -
+		Estimated Perf: Macs=8388608 Cycles=67934
+		Memory Used: 152592 bytes (op=65536, buf=70672, ccd=0, nl=16384)
+	4: Operation Conv2D  - OFM 1, 128, 1, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 8
+		Operator Config = OFM Block=[1, 32, 2, 32], IFM Block=[1, 32, 2, 64], OFM UBlock=[2, 2, 8] Traversal=DepthFirst, AccType=Acc32
+		IFM Stripe   = [1, 128, 1, 512]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 128, 1, 128]
+		Assigned Cascade = 0
+		Encoded Weights = 66832 bytes
+		Weight buffer = 66832 bytes (Single)
+		Depth slices = [0, 128]
+		sub-operations: -
+		Estimated Perf: Macs=8388608 Cycles=68637
+		Memory Used: 148752 bytes (op=16384, buf=66832, ccd=0, nl=65536)
+	5: Operation Conv2D  - OFM 1, 128, 1, 512 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 10
+		Operator Config = OFM Block=[1, 32, 2, 32], IFM Block=[1, 32, 2, 64], OFM UBlock=[2, 2, 8] Traversal=DepthFirst, AccType=Acc32
+		IFM Stripe   = [1, 128, 1, 128]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 128, 1, 512]
+		Assigned Cascade = 0
+		Encoded Weights = 70672 bytes
+		Weight buffer = 70672 bytes (Single)
+		Depth slices = [0, 512]
+		sub-operations: -
+		Estimated Perf: Macs=8388608 Cycles=67934
+		Memory Used: 152592 bytes (op=65536, buf=70672, ccd=0, nl=16384)
+	6: Operation Conv2D  - OFM 1, 128, 1, 128 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 12
+		Operator Config = OFM Block=[1, 32, 2, 32], IFM Block=[1, 32, 2, 64], OFM UBlock=[2, 2, 8] Traversal=DepthFirst, AccType=Acc32
+		IFM Stripe   = [1, 128, 1, 512]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 128, 1, 128]
+		Assigned Cascade = 0
+		Encoded Weights = 66832 bytes
+		Weight buffer = 66832 bytes (Single)
+		Depth slices = [0, 128]
+		sub-operations: -
+		Estimated Perf: Macs=8388608 Cycles=68637
+		Memory Used: 148752 bytes (op=16384, buf=66832, ccd=0, nl=65536)
+	7: Operation Conv2D  - OFM 1, 128, 1, 512 (in Sram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 14
+		Operator Config = OFM Block=[1, 32, 2, 32], IFM Block=[1, 32, 2, 64], OFM UBlock=[2, 2, 8] Traversal=DepthFirst, AccType=Acc32
+		IFM Stripe   = [1, 128, 1, 128]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 128, 1, 512]
+		Assigned Cascade = 0
+		Encoded Weights = 70672 bytes
+		Weight buffer = 70672 bytes (Single)
+		Depth slices = [0, 512]
+		sub-operations: -
+		Estimated Perf: Macs=8388608 Cycles=67934
+		Memory Used: 152592 bytes (op=65536, buf=70672, ccd=0, nl=16384)
+	8: Operation Conv2D  - OFM 1, 128, 128, 1 (in Dram)
+		Kernel: size=1,1 stride=1,1, dilation=1,1 padding=[t:0,l:0,b:0,r:0,n:0,f:0]
+		Time index = 16
+		Operator Config = OFM Block=[1, 32, 2, 32], IFM Block=[1, 32, 2, 64], OFM UBlock=[2, 2, 8] Traversal=DepthFirst, AccType=Acc32
+		IFM Stripe   = [1, 128, 1, 512]
+		IFM2 Stripe  = []
+		OFM Stripe   = [1, 128, 128, 1]
+		Assigned Cascade = 0
+		Encoded Weights = 66832 bytes
+		Weight buffer = 66832 bytes (Single)
+		Depth slices = [0, 1]
+		sub-operations: [ Transpose ]
+		Estimated Perf: Macs=8388608 Cycles=264101
+		Memory Used: 132368 bytes (op=0, buf=66832, ccd=0, nl=65536)
+	Cascades:
+
+################################################################################
+Performance for NPU Grap /home/zj/Apps/Da_thesis/experiments_deeploy_ethosu/executorch_ethosu/logs/mobilebert_cascade/ffn_H128_perf/output/out
+Original Operator    NNG Operator         NPU_OP                   Target Staging Usage  Peak% (Staging)  Op Cycles Network% (cycles)        NPU    SRAM AC    DRAM AC OnFlash AC OffFlash AC  MAC Count Network% (MAC)  Util% (MAC) Name                 
+-------------------- -------------------- ------------------------ ------ ------------- ---------------- ---------- ----------------- ---------- ---------- ---------- ---------- ----------- ---------- -------------- ------------ -------------------- 
+Transpose            Transpose            NPU_OP_POOL              NPU            16384             7.47      17347              0.37      17347        731       5000          0           0      16384           0.02         0.37 tosa_transpose_default 
+Conv2D               Conv2D               NPU_OP_CONV x 2          NPU           152608            69.55      66128              1.43      66128      29344      50000          0           0    8388608          12.50        49.55 tosa_rescale_default 
+Conv2D               Conv2D               NPU_OP_CONV              NPU           148752            67.79      68512              1.48      68512      25602      12500          0           0    8388608          12.50        47.83 tosa_rescale_default_1 
+Conv2D               Conv2D               NPU_OP_CONV              NPU           152592            69.54      66128              1.43      66128      28674      50000          0           0    8388608          12.50        49.55 tosa_rescale_default_2 
+Conv2D               Conv2D               NPU_OP_CONV              NPU           148752            67.79      66896              1.44      66896      25602      12500          0           0    8388608          12.50        48.98 tosa_rescale_default_3 
+Conv2D               Conv2D               NPU_OP_CONV              NPU           152592            69.54      66128              1.43      66128      28674      50000          0           0    8388608          12.50        49.55 tosa_rescale_default_4 
+Conv2D               Conv2D               NPU_OP_CONV              NPU           148752            67.79      66896              1.44      66896      25602      12500          0           0    8388608          12.50        48.98 tosa_rescale_default_5 
+Conv2D               Conv2D               NPU_OP_CONV              NPU           152592            69.54      66128              1.43      66128      28674      50000          0           0    8388608          12.50        49.55 tosa_rescale_default_6 
+Conv2D               Conv2D               NPU_OP_CONV              NPU           132368            60.33    4156187             89.57    4156187     786560     800000          0           0    8388608          12.50         0.79 tosa_transpose_default_1 
+Transpose            Transpose            N/A                      NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_transpose_default_1 
+
+Network summary for out
+Accelerator configuration               Ethos_U85_256
+System configuration             Ethos_U85_SYS_DRAM_Mid
+Memory mode                      Dedicated_Sram_384KB
+Accelerator clock                                1000 MHz
+Design peak SRAM bandwidth                      29.80 GB/s
+Design peak DRAM bandwidth                      11.18 GB/s
+
+Total SRAM used                                214.28 KiB
+Total DRAM used                                553.14 KiB
+
+CPU operators = 0 (0.0%)
+NPU operators = 9 (100.0%)
+
+Average SRAM bandwidth                           6.64 GB/s
+Input   SRAM bandwidth                          11.50 MB/batch
+Weight  SRAM bandwidth                          18.28 MB/batch
+Output  SRAM bandwidth                           0.61 MB/batch
+Total   SRAM bandwidth                          30.79 MB/batch
+Total   SRAM bandwidth            per input     30.79 MB/inference (batch size 1)
+
+Average DRAM bandwidth                           0.14 GB/s
+Input   DRAM bandwidth                           0.02 MB/batch
+Weight  DRAM bandwidth                           0.52 MB/batch
+Output  DRAM bandwidth                           0.12 MB/batch
+Total   DRAM bandwidth                           0.67 MB/batch
+Total   DRAM bandwidth            per input      0.67 MB/inference (batch size 1)
+
+Neural network macs                          67125248 MACs/batch
+
+================ ffn_H128_perf (params=526,848, shape=[1, 128, 128, 1], opt=Performance) ================
+DONE ffn_H128_perf: PTE bytes=554,064

@@ -1,0 +1,16 @@
+model,config,exp,group,total_cycles,host_cycles,pulp_cycles,spatz_cycles,gap_cycles,overlap_12_cycles,host_nodes,pulp_nodes,spatz_nodes,total_nodes,label,exact_matches,total_outputs,max_diff_vs_base,mean_diff_vs_base
+AutoEncoder,PULP-only,autoencoder-baseline-wfix,previous_repro,303380,36440,242820,0,24120,0,27,10,0,37,3,640,640,0.0,0.0
+AutoEncoder,Spatz-only,autoencoder-spatz-only,single_device,210190,36440,0,149670,24080,0,27,0,10,37,3,640,640,0.0,0.0
+AutoEncoder,Parallel 8:8,autoencoder-tiling-16-wfix,previous_repro,252790,48400,160250,122520,43060,121440,37,10,10,57,3,640,640,0.0,0.0
+AutoEncoder,Parallel 8:13,autoencoder-tiling-16-8-13,calibrated_8_13,229530,47570,134720,122980,40480,116220,36,9,10,55,3,3,640,6.9375,2.341101
+DS-CNN,PULP-only,dscnn-baseline,previous_repro,3686300,952600,2723900,0,9800,0,13,10,0,23,11,12,12,0.0,0.0
+DS-CNN,Spatz-only,dscnn-spatz-only,single_device,10120760,8994880,0,1110150,15730,0,23,0,5,28,11,12,12,0.0,0.0
+DS-CNN,Parallel 8:8,dscnn-tiling-sfix,previous_repro,3495960,1416730,2112980,567480,21650,507750,26,10,5,41,8,7,12,1.0,0.166667
+DS-CNN,Parallel 8:13,dscnn-tiling-8-13,calibrated_8_13,3545080,1416730,1939260,720660,21920,467160,26,10,5,41,6,7,12,1.0,0.1667
+MobileNet,Baseline (mixed),mobilenet-baseline,previous_repro,12656620,2790380,7025800,2796870,43570,0,30,23,5,58,0,2,2,0.0,0.0
+ResNet-8,Baseline (mixed),resnet8-baseline,previous_repro,9698440,1266340,2794730,5774930,8600,0,13,5,5,23,3,10,10,0.0,0.0
+ResNet-8,Parallel 8:8,resnet8-tiling,previous_repro,6960010,2215390,4730170,3613350,22170,3220160,31,8,8,47,9,0,10,3.21875,1.300586
+Transformer,PULP-only,transformer-baseline,previous_repro,3738170,2209920,1695230,0,14480,0,25,6,0,31,808,2048,2048,0.0,0.0
+Transformer,Spatz-only,transformer-spatz-only,single_device,2524360,2212690,0,340410,15150,0,25,0,6,31,134,129,2048,175.159668,22.894468
+Transformer,Parallel 8:8,transformer-tiling,previous_repro,3103790,2324190,795960,220010,21620,220010,30,5,6,41,739,128,2048,130.821045,35.842791
+Transformer,Parallel 8:13,transformer-tiling-8-13,calibrated_8_13,2917150,2324720,752460,210310,17880,210310,30,6,5,41,739,131,2048,138.977539,25.116939
