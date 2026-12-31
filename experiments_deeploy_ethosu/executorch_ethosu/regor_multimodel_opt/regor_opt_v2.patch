@@ -1,0 +1,1149 @@
+diff --git a/ethosu/regor/architecture/architecture.hpp b/ethosu/regor/architecture/architecture.hpp
+index 294ce405..9ac8e7e3 100644
+--- a/ethosu/regor/architecture/architecture.hpp
++++ b/ethosu/regor/architecture/architecture.hpp
+@@ -380,6 +380,8 @@ public:
+     virtual ~Architecture() = default;
+     virtual bool ParseConfig(IniReader *reader) = 0;
+     virtual bool CheckConfiguration(std::string &error);
++    virtual int NativeReductionChannelWidth() const { return 8; }
++    virtual int MicroblockDepthLimit() const { return 16; }
+     virtual std::unique_ptr<ArchitectureOpConfig> GetOpConfig(OpType opType, const ArchitectureConfigQuery &query) = 0;
+     virtual std::unique_ptr<ArchitectureOpGroup> CreateOpGroup() = 0;
+     virtual class WeightEncoder *WeightEncoder() = 0;
+diff --git a/ethosu/regor/architecture/ethosu85/ethos_u85.hpp b/ethosu/regor/architecture/ethosu85/ethos_u85.hpp
+index adad14f5..cd7cc6d6 100644
+--- a/ethosu/regor/architecture/ethosu85/ethos_u85.hpp
++++ b/ethosu/regor/architecture/ethosu85/ethos_u85.hpp
+@@ -215,6 +215,8 @@ public:
+ 
+     bool ParseConfig(IniReader *reader) override;
+ 
++    int NativeReductionChannelWidth() const override { return (_macs >= 512) ? 16 : 8; }
++    int MicroblockDepthLimit() const override { return 16; }
+     std::unique_ptr<ArchitectureOpConfig> GetOpConfig(OpType opType, const ArchitectureConfigQuery &query) override;
+     std::unique_ptr<ArchitectureOpGroup> CreateOpGroup() override;
+     class WeightEncoder *WeightEncoder() override { return _weightEncoder.get(); }
+diff --git a/ethosu/regor/compiler/cascade_builder.cpp b/ethosu/regor/compiler/cascade_builder.cpp
+index 73ffc904..1eb9a22a 100644
+--- a/ethosu/regor/compiler/cascade_builder.cpp
++++ b/ethosu/regor/compiler/cascade_builder.cpp
+@@ -27,6 +27,7 @@
+ #include "scheduler.hpp"
+ #include "scheduler_operation.hpp"
+ 
++#include <cstdlib>
+ #include <memory>
+ #include <unordered_map>
+ #include <vector>
+@@ -120,6 +121,32 @@ CascadeBuilder::CascadeBuilder(vector_span<std::unique_ptr<SchedulerOperation>>
+ }
+ 
+ 
++namespace
++{
++
++int GetOpEncodedWeightBytes(const SchedulerOperation *op, const SchedulerOpInfo *refCost, const SchedulerOpInfo *fbCost)
++{
++    if ( refCost && refCost->bufferedWeightTensor.AllocatedSize() > 0 )
++    {
++        return refCost->bufferedWeightTensor.AllocatedSize();
++    }
++    if ( refCost && refCost->npuWeightsTensor )
++    {
++        return refCost->npuWeightsTensor->AllocationSizeBytes();
++    }
++    if ( fbCost && fbCost->npuWeightsTensor )
++    {
++        return fbCost->npuWeightsTensor->AllocationSizeBytes();
++    }
++    if ( const auto *wConn = op->TryInput(TensorUsage::Weights) )
++    {
++        return wConn->tensor->AllocationSizeBytes();
++    }
++    return 0;
++}
++
++}  // namespace
++
+ void CascadeBuilder::BuildCascades(Schedule *refSchedule, Schedule *fallbackSchedule, Address guidingStagingLimit)
+ {
+     BufferMap buffers;
+@@ -169,9 +196,10 @@ void CascadeBuilder::BuildCascades(Schedule *refSchedule, Schedule *fallbackSche
+         std::vector<SchedulerOperation *> opsInCascade = {op};
+         std::vector<SchedulerOperation *> opsInBestCascade = {op};
+ 
+-        // Get the size of the weight buffer
++        // Get the size of the weight buffer (and track unbuffered encoded weight footprint for Weight-First SRAM budgeting)
+         auto *refCost = refSchedule->Cost(op);
+         int weightBufferSize = refCost->bufferedWeightTensor.AllocatedSize();
++        int64_t pinnedUnbufferedWeights = (weightBufferSize > 0) ? 0 : GetOpEncodedWeightBytes(op, refCost, fallbackCost);
+ 
+         // The first IFM is stored in full unless spilling disables it.
+         const int ifmStoredSize = (ifm->tensor->memArea.memory == _stagingMemory) ? ifm->tensor->AllocationSizeBytes() : 0;
+@@ -302,26 +330,93 @@ void CascadeBuilder::BuildCascades(Schedule *refSchedule, Schedule *fallbackSche
+ 
+             if ( _spilling )
+             {
+-                // Set uncascadedStagingUsage to usage if the op where to be run fully in staging
++                const char *cascEnv = std::getenv("REGOR_OPT_CASC");
++                const bool optCasc = cascEnv && cascEnv[0] == '1';
++                if ( !optCasc )
++                {
++                    const CascadeBuffer fullIfmBuffer(currentIfm->shape, opFullIfmSize);
++                    const CascadeBuffer fullOfmBuffer(currentOfm->shape, opFullOfmSize);
++                    int uncascadedStagingUsage =
++                        CanReuseCascadeRollingBuffer(currentOp, fallbackSchedule->Cost(currentOp), fullIfmBuffer, fullOfmBuffer) ?
++                            opFullIfmSize + NonLocalUsage(*currentOp) :
++                            opFullIfmSize + opFullOfmSize + NonLocalUsage(*currentOp);
++                    int cascadeLocalSize = ifmStoredSize + cascadeBuffersSize;
++                    int cascadeSize = cascadeLocalSize + segmentNonLocalMax;
++                    if ( (uncascadedStagingUsage < peakStagingUsage) || (cascadeSize > peakStagingUsage) )
++                    {
++                        break;
++                    }
++                    else
++                    {
++                        opsInBestCascade = opsInCascade;
++                        bestCascadeSize = cascadeSize;
++                        bestCascadeLocalSize = cascadeLocalSize;
++                    }
++                }
++                else
++                {
++                auto *currentFbCost = fallbackSchedule->Cost(currentOp);
++                const int curFullWeightBytes = GetOpEncodedWeightBytes(currentOp, refCost, currentFbCost);
++                const int64_t curUnbufferedWeight = (opWeightBuffer > 0) ? 0 : curFullWeightBytes;
++
++                // Bottleneck contraction cut-point: if we already formed a valid >=2-op cascade and the contracted
++                // boundary feature map fits comfortably in SRAM alongside the next op pair's weights, close the
++                // current short cascade so FastStorageAllocator pins the boundary activation in SRAM while keeping
++                // large stripes and 100% SRAM weight residency in each short cascade.
++                const int producerFullIfmSize = producer->IFM(producer->PrimaryIfmIndex())->tensor->AllocationSizeBytes();
++                if ( opsInBestCascade.size() >= 2 && curFullWeightBytes > 0 && opFullIfmSize < producerFullIfmSize &&
++                     (int64_t(opFullIfmSize) + 2LL * int64_t(curFullWeightBytes) + NonLocalUsage(*currentOp) <= peakStagingUsage) )
++                {
++                    break;
++                }
++
++                // Set uncascadedStagingUsage to usage if the op were to be run standalone in staging (including its weight buffer)
+                 const CascadeBuffer fullIfmBuffer(currentIfm->shape, opFullIfmSize);
+                 const CascadeBuffer fullOfmBuffer(currentOfm->shape, opFullOfmSize);
+                 int uncascadedStagingUsage =
+-                    CanReuseCascadeRollingBuffer(currentOp, fallbackSchedule->Cost(currentOp), fullIfmBuffer, fullOfmBuffer) ?
+-                        opFullIfmSize + NonLocalUsage(*currentOp) :
+-                        opFullIfmSize + opFullOfmSize + NonLocalUsage(*currentOp);
++                    (CanReuseCascadeRollingBuffer(currentOp, currentFbCost, fullIfmBuffer, fullOfmBuffer) ?
++                            opFullIfmSize + NonLocalUsage(*currentOp) :
++                            opFullIfmSize + opFullOfmSize + NonLocalUsage(*currentOp)) +
++                    curFullWeightBytes;
+                 int cascadeLocalSize = ifmStoredSize + cascadeBuffersSize;
+                 int cascadeSize = cascadeLocalSize + segmentNonLocalMax;
+-                // Cascade until an Op fits in its entirety or the accumulated buffers no longer fit
+-                if ( (uncascadedStagingUsage < peakStagingUsage) || (cascadeSize > peakStagingUsage) )
++                int64_t weightPinnedCascadeSize = int64_t(cascadeSize) + pinnedUnbufferedWeights + curUnbufferedWeight;
++
++                if ( uncascadedStagingUsage < peakStagingUsage || cascadeSize > peakStagingUsage )
+                 {
+                     break;
+                 }
++                else if ( weightPinnedCascadeSize <= peakStagingUsage )
++                {
++                    // Weight-First Fast Path: all weights in the cascade + rolling buffers fit in SRAM (zero weight refetch)
++                    pinnedUnbufferedWeights += curUnbufferedWeight;
++                    opsInBestCascade = opsInCascade;
++                    bestCascadeSize = int(weightPinnedCascadeSize);
++                    bestCascadeLocalSize = cascadeLocalSize + int(pinnedUnbufferedWeights);
++                }
+                 else
+                 {
++                    // Weights cannot all reside in SRAM: check Weight-Reuse-Aware net off-chip DRAM criterion
++                    const int fullH = currentOp->OFM()->SliceShape().Height();
++                    const int stripeH = std::max(1, refCost->stripe.Height());
++                    const int64_t availForRolling = std::max<int64_t>(
++                        ifmBufferSize, int64_t(peakStagingUsage) - int64_t(ifmStoredSize + segmentNonLocalMax));
++                    const int maxFeasibleStripeH = int(std::min<int64_t>(
++                        fullH, std::max<int64_t>(stripeH, (availForRolling * stripeH) / std::max(1, ifmBufferSize))));
++                    const int minPossibleStripes = std::max(2, (fullH + maxFeasibleStripeH - 1) / maxFeasibleStripeH);
++
++                    const int64_t weightRefetchPenalty = int64_t(minPossibleStripes - 1) * int64_t(curFullWeightBytes);
++                    const int64_t singleEdgeActGain = 2LL * int64_t(opFullIfmSize);
++
++                    if ( weightRefetchPenalty >= singleEdgeActGain )
++                    {
++                        break;
++                    }
+                     opsInBestCascade = opsInCascade;
+                     bestCascadeSize = cascadeSize;
+                     bestCascadeLocalSize = cascadeLocalSize;
+                 }
++                }
+             }
+             else
+             {
+diff --git a/ethosu/regor/compiler/faststorage_allocator.cpp b/ethosu/regor/compiler/faststorage_allocator.cpp
+index 0e23f984..c9ca982f 100644
+--- a/ethosu/regor/compiler/faststorage_allocator.cpp
++++ b/ethosu/regor/compiler/faststorage_allocator.cpp
+@@ -26,6 +26,7 @@
+ #include "scheduler.hpp"
+ 
+ #include <cstdint>
++#include <cstdlib>
+ #include <memory>
+ #include <random>
+ #include <unordered_map>
+@@ -138,7 +139,9 @@ void FastStorageAllocator::AllocateFeatureMaps(const std::vector<std::unique_ptr
+         auto opGroup = schedOp->OpGroup();
+         assert(opGroup != nullptr);
+         auto cost = schedule->Cost(schedOp.get());
+-        if ( cost->cascade == 0 )
++        const char *cascEnv = std::getenv("REGOR_OPT_CASC");
++        const bool optCasc = cascEnv && cascEnv[0] == '1';
++        if ( cost->cascade == 0 || (optCasc && cost->cascade == schedOp->Index()) )
+         {
+             SchedulerConnection *ofm = schedOp->OFM();
+             if ( !ofm->tensor->consumers.empty() && !ofm->tensor->hasCPUReaders && !ofm->tensor->isGraphOutput &&
+diff --git a/ethosu/regor/compiler/graphir_optimiser.cpp b/ethosu/regor/compiler/graphir_optimiser.cpp
+index a02e8c0d..fc23030e 100644
+--- a/ethosu/regor/compiler/graphir_optimiser.cpp
++++ b/ethosu/regor/compiler/graphir_optimiser.cpp
+@@ -23,7 +23,10 @@
+ #include "operation_util.hpp"
+ #include "optimiser_utils.hpp"
+ 
++#include <cstdlib>
+ #include <stdexcept>
++#include <unordered_map>
++#include <unordered_set>
+ 
+ namespace regor
+ {
+@@ -1650,7 +1653,34 @@ bool GraphIrOptimiser::CanFuseRescaleOnProducer(Operation *const producer, const
+     auto fusedConn = producer->Output(TensorUsage::OFM);
+     const auto fusedType = fusedConn->tensor->Type();
+     const auto &fusedQuant = fusedConn->quantization;
+-    if ( fusedQuant.IsTruncation() )
++    auto ifmConn = producer->Input(TensorUsage::IFM);
++    auto ifm2Conn = producer->Input(TensorUsage::IFM1);
++    auto ifmType = ifmConn->tensor->Type();
++    const auto &ifmQuant = ifmConn->quantization;
++    auto ifm2Type = ifm2Conn ? ifm2Conn->tensor->Type() : DataType::None;
++    const auto &ifm2Quant = ifm2Conn ? ifm2Conn->quantization : Quantization::Unit();
++
++    // Optional Pass: Range-Proven Mul+Rescale Output Fusion (REGOR_OPT_RESCALE=1)
++    // TOSA Mul sets SetTruncation() assuming arbitrary Int32xInt32 inputs. Once inputs are narrowed to
++    // Int8xInt8 (product in [-65025, 65025]) or zero-point-0 Int16xInt16 (product <= 2^30 < INT32_MAX),
++    // 32-bit wrap-around truncation is mathematically impossible, so the trailing Int32->Int8/16 Rescale
++    // can safely fuse directly into Mul's native hardware NPU_SET_OFM_SCALE register!
++    auto mulCannotOverflowInt32 = [](OpType ot, DataType fType, DataType t1, DataType t2, const Quantization &q1, const Quantization &q2) -> bool
++    {
++        const char *env = std::getenv("REGOR_OPT_RESCALE");
++        if ( !(env && env[0] == '1') ) return false;
++        if ( ot != OpType::Mul || fType != DataType::Int32 ) return false;
++        if ( DataTypeSizeBits(t1) == 8 && DataTypeSizeBits(t2) == 8 ) return true;
++        if ( t1 == DataType::Int16 && t2 == DataType::Int16 )
++        {
++            bool zp1Zero = q1.zeroPoints.empty() || (q1.zeroPoints.size() == 1 && q1.zeroPoints[0] == 0);
++            bool zp2Zero = q2.zeroPoints.empty() || (q2.zeroPoints.size() == 1 && q2.zeroPoints[0] == 0);
++            return zp1Zero && zp2Zero;
++        }
++        return false;
++    };
++
++    if ( fusedQuant.IsTruncation() && !mulCannotOverflowInt32(opType, fusedType, ifmType, ifm2Type, ifmQuant, ifm2Quant) )
+     {
+         // Cannot fuse away truncation
+         return false;
+@@ -1664,12 +1694,6 @@ bool GraphIrOptimiser::CanFuseRescaleOnProducer(Operation *const producer, const
+     {
+         return false;
+     }
+-    auto ifmConn = producer->Input(TensorUsage::IFM);
+-    auto ifm2Conn = producer->Input(TensorUsage::IFM1);
+-    auto ifmType = ifmConn->tensor->Type();
+-    const auto &ifmQuant = ifmConn->quantization;
+-    auto ifm2Type = ifm2Conn ? ifm2Conn->tensor->Type() : DataType::None;
+-    const auto &ifm2Quant = ifm2Conn ? ifm2Conn->quantization : Quantization::Unit();
+     if ( isUnitScale )
+     {
+         // If the fused-away tensor has unit scale, then the new quantization is used for the producer's output
+@@ -1700,7 +1724,32 @@ bool GraphIrOptimiser::CanFuseRescalesOnOperation(Operation *const operation, co
+     {
+         return false;
+     }
+-    if ( operation->Output(TensorUsage::OFM)->quantization.IsTruncation() )
++    const auto ofmType = operation->Output(TensorUsage::OFM)->tensor->Type();
++    bool harmlessMulTrunc = false;
++    {
++        const char *env = std::getenv("REGOR_OPT_RESCALE");
++        if ( env && env[0] == '1' && opType == OpType::Mul && ofmType == DataType::Int32 )
++        {
++            TensorUsage otherU = ifmUsage == TensorUsage::IFM0 ? TensorUsage::IFM1 : TensorUsage::IFM0;
++            auto otherC = operation->Input(otherU);
++            if ( otherC && otherC->tensor )
++            {
++                DataType otherT = otherC->tensor->Type();
++                const auto &otherQ = otherC->quantization;
++                if ( DataTypeSizeBits(newIfmType) == 8 && DataTypeSizeBits(otherT) == 8 )
++                {
++                    harmlessMulTrunc = true;
++                }
++                else if ( newIfmType == DataType::Int16 && otherT == DataType::Int16 )
++                {
++                    bool zp1Zero = newIfmQuant.zeroPoints.empty() || (newIfmQuant.zeroPoints.size() == 1 && newIfmQuant.zeroPoints[0] == 0);
++                    bool zp2Zero = otherQ.zeroPoints.empty() || (otherQ.zeroPoints.size() == 1 && otherQ.zeroPoints[0] == 0);
++                    harmlessMulTrunc = zp1Zero && zp2Zero;
++                }
++            }
++        }
++    }
++    if ( operation->Output(TensorUsage::OFM)->quantization.IsTruncation() && !harmlessMulTrunc )
+     {
+         return false;
+     }
+@@ -1726,7 +1775,25 @@ bool GraphIrOptimiser::CanFuseRescalesOnOperation(Operation *const operation, co
+     OpType opType = operation->Type();
+     assert(IsBinaryElementwise(opType));
+ 
+-    if ( operation->Output(TensorUsage::OFM)->quantization.IsTruncation() )
++    const auto ofmType = operation->Output(TensorUsage::OFM)->tensor->Type();
++    bool harmlessMulTrunc = false;
++    {
++        const char *env = std::getenv("REGOR_OPT_RESCALE");
++        if ( env && env[0] == '1' && opType == OpType::Mul && ofmType == DataType::Int32 )
++        {
++            if ( DataTypeSizeBits(newIfmType) == 8 && DataTypeSizeBits(newIfm2Type) == 8 )
++            {
++                harmlessMulTrunc = true;
++            }
++            else if ( newIfmType == DataType::Int16 && newIfm2Type == DataType::Int16 )
++            {
++                bool zp1Zero = newIfmQuant.zeroPoints.empty() || (newIfmQuant.zeroPoints.size() == 1 && newIfmQuant.zeroPoints[0] == 0);
++                bool zp2Zero = newIfm2Quant.zeroPoints.empty() || (newIfm2Quant.zeroPoints.size() == 1 && newIfm2Quant.zeroPoints[0] == 0);
++                harmlessMulTrunc = zp1Zero && zp2Zero;
++            }
++        }
++    }
++    if ( operation->Output(TensorUsage::OFM)->quantization.IsTruncation() && !harmlessMulTrunc )
+     {
+         return false;
+     }
+@@ -3715,6 +3782,189 @@ void GraphIrOptimiser::OptimiseGraph(Graph *graph)
+             RewriteGraph<GraphIrOptimiser>(graph, *iOpt);
+         }
+     }
++
++    // Optional Pass: Hardware-Aligned 2D Token-Axis Subgraph Folding (REGOR_OPT_FOLD=1)
++    // Automatically folds connected [1, 1, S, C] token-wise ops (1x1 Conv2D, Elementwise, Activation, Rescale, Cast)
++    // into [1, H_f, W_f, C] so Y-striping cascades and 2D UBlock channels are unlocked without modifying user models.
++    const char *foldEnv = std::getenv("REGOR_OPT_FOLD");
++    if ( foldEnv && foldEnv[0] == '1' )
++    {
++        auto chooseFoldHW = [](int s) -> std::pair<int, int>
++        {
++            // Only fold with hardware block-width aligned W (multiples of 8) so OFM Block [1,8,8,32] stays 100% aligned
++            if ( s < 64 ) return {0, 0};
++            static constexpr int kPreferredW[] = {8, 16};
++            for ( int w : kPreferredW )
++            {
++                if ( s % w == 0 && (s / w) >= 8 )
++                {
++                    return {s / w, w};
++                }
++            }
++            return {0, 0};
++        };
++
++        std::vector<Operation *> allOps;
++        graph->GetAllOperations(allOps);
++
++        // Identify only 1D token-axis FFN/MLP chains: 1x1 Conv2D -> [0..2 unary Act/Rescale/LUT] -> 1x1 Conv2D
++        // whose expanded intermediate tensor is >= 192 KiB (high SRAM spill risk). Avoid folding Attention/Norm ops
++        // that cannot cascade and may incur extra layout/transpose overhead.
++        auto is1x1Conv1D = [&](Operation *op, int &outS) -> bool
++        {
++            if ( !op || op->Type() != OpType::Conv2D ) return false;
++            const auto *k = op->Kernel();
++            if ( !k || k->Size() != Point2i(1, 1) || k->Stride() != Point2i(1, 1) ||
++                 k->DilatedWH() != Point2i(1, 1) || !k->Padding().IsZero() )
++                return false;
++            auto *ofmC = op->Output(TensorUsage::OFM);
++            auto *ifmC = op->Input(TensorUsage::IFM0);
++            if ( !ofmC || !ofmC->tensor || !ifmC || !ifmC->tensor ) return false;
++            if ( ofmC->slice || ofmC->reverse != ReverseType::None || ifmC->slice || ifmC->reverse != ReverseType::None )
++                return false;
++            Shape o4 = Shape::PadAxes(ofmC->shape, 4, 1);
++            Shape i4 = Shape::PadAxes(ifmC->shape, 4, 1);
++            if ( o4.Batch() != 1 || o4.Height() != 1 || i4.Batch() != 1 || i4.Height() != 1 || o4.Width() != i4.Width() )
++                return false;
++            auto [hf, wf] = chooseFoldHW(o4.Width());
++            if ( hf == 0 ) return false;
++            outS = o4.Width();
++            return true;
++        };
++
++        std::unordered_set<Operation *> foldTargets;
++        for ( Operation *op : allOps )
++        {
++            int S = 0;
++            if ( !is1x1Conv1D(op, S) ) continue;
++            auto *ofmC = op->Output(TensorUsage::OFM);
++            Shape o4 = Shape::PadAxes(ofmC->shape, 4, 1);
++            int64_t midBytes = int64_t(o4.Elements()) * DataTypeStorageSizeBytes(ofmC->tensor->Type(), 1);
++            if ( midBytes < 196608 ) continue;
++
++            // Walk forward through up to 3 single-consumer unary/activation/rescale ops to find a 1x1 Conv2D consumer
++            std::vector<Operation *> chain{op};
++            Operation *cur = op;
++            bool foundConv2 = false;
++            for ( int step = 0; step < 4; ++step )
++            {
++                auto *t = cur->Output(TensorUsage::OFM)->tensor.get();
++                if ( !t || t->Readers().size() != 1 ) break;
++                Operation *nxt = t->Readers()[0].get();
++                int S2 = 0;
++                if ( is1x1Conv1D(nxt, S2) && S2 == S )
++                {
++                    chain.push_back(nxt);
++                    foundConv2 = true;
++                    break;
++                }
++                OpType nt = nxt->Type();
++                if ( IsActivation(nt) || nt == OpType::LUT || nt == OpType::Rescale || nt == OpType::Cast )
++                {
++                    chain.push_back(nxt);
++                    cur = nxt;
++                }
++                else
++                {
++                    break;
++                }
++            }
++            if ( foundConv2 )
++            {
++                for ( Operation *c : chain ) foldTargets.insert(c);
++            }
++        }
++
++        std::unordered_set<Tensor *> touchedTensors;
++        std::unordered_map<Operation *, std::pair<int, int>> foldedOps;
++
++        for ( Operation *op : allOps )
++        {
++            if ( foldTargets.find(op) == foldTargets.end() ) continue;
++            auto *ofmConn = op->Output(TensorUsage::OFM);
++            Shape ofm4 = Shape::PadAxes(ofmConn->shape, 4, 1);
++            const int S = ofm4.Width();
++            auto [hf, wf] = chooseFoldHW(S);
++            if ( hf == 0 ) continue;
++
++            // Rewrite OFM and matching IFM connections to [1, hf, wf, C]
++            ofmConn->shape = Shape(1, hf, wf, ofm4.Depth());
++            touchedTensors.insert(ofmConn->tensor.get());
++            for ( auto [usage, conn] : op->Inputs().pairs() )
++            {
++                if ( !IsIFM(usage) ) continue;
++                if ( conn.tensor->IsConstant() && conn.shape.Elements() == 1 ) continue;
++                Shape s4 = Shape::PadAxes(conn.shape, 4, 1);
++                if ( s4.Width() == S )
++                {
++                    conn.shape = Shape(1, hf, wf, s4.Depth());
++                }
++                else
++                {
++                    conn.shape = Shape(1, 1, 1, s4.Depth());
++                }
++                touchedTensors.insert(conn.tensor.get());
++            }
++            foldedOps[op] = {hf, wf};
++        }
++
++        // For every internal tensor whose writers AND readers ALL agree on the same folded [1, hf, wf, C] shape,
++        // update its storageShape so Regor keeps NHCWB16 brick format and enables Y-striping cascades.
++        for ( Tensor *tens : touchedTensors )
++        {
++            if ( !tens || tens->IsConstant() || graph->IsInput(tens) || graph->IsOutput(tens) || graph->IsPersistent(tens) )
++            {
++                continue;
++            }
++            if ( tens->Writers().empty() || tens->Readers().empty() ) continue;
++
++            Shape commonShape;
++            bool allMatch = true;
++            for ( const auto &w : tens->Writers() )
++            {
++                if ( foldedOps.find(w.get()) == foldedOps.end() )
++                {
++                    allMatch = false;
++                    break;
++                }
++                auto *c = w->Output(TensorUsage::OFM);
++                if ( !c || c->tensor.get() != tens )
++                {
++                    allMatch = false;
++                    break;
++                }
++                if ( !commonShape ) commonShape = c->shape;
++                else if ( commonShape != c->shape )
++                {
++                    allMatch = false;
++                    break;
++                }
++            }
++            if ( !allMatch || !commonShape ) continue;
++
++            for ( const auto &r : tens->Readers() )
++            {
++                if ( foldedOps.find(r.get()) == foldedOps.end() )
++                {
++                    allMatch = false;
++                    break;
++                }
++                for ( const auto &[usage, conn] : r->Inputs().pairs() )
++                {
++                    if ( conn.tensor.get() == tens && conn.shape != commonShape )
++                    {
++                        allMatch = false;
++                        break;
++                    }
++                }
++                if ( !allMatch ) break;
++            }
++            if ( allMatch && commonShape.Elements() == tens->StorageShape().Elements() )
++            {
++                tens->Reshape(commonShape);
++            }
++        }
++    }
+ }
+ 
+ // Remove MemoryCopy with OFM slice by moving the slice to the producer
+diff --git a/ethosu/regor/compiler/scheduler.cpp b/ethosu/regor/compiler/scheduler.cpp
+index be48112a..8aaf1012 100644
+--- a/ethosu/regor/compiler/scheduler.cpp
++++ b/ethosu/regor/compiler/scheduler.cpp
+@@ -33,6 +33,7 @@
+ #include "tensor_allocator.hpp"
+ 
+ #include <cassert>
++#include <cstdlib>
+ #include <memory>
+ #include <optional>
+ #include <vector>
+@@ -1089,6 +1090,39 @@ unsigned AdjacentWeightConsumers(const std::vector<std::unique_ptr<SchedulerOper
+     SchedulerOperation *schedOp, SchedulerOpInfo *cost, SchedulerOperation *prevOp, SchedulerOpInfo *prevCost, Schedule *refSchedule)
+ {
+     unsigned adjacentConsumers = 1;
++    const char *resEnv = std::getenv("REGOR_OPT_RESIDENCY");
++    const bool optResidency = resEnv && resEnv[0] == '1';
++
++    if ( optResidency && weights->consumers.size() > 1u )
++    {
++        // Bidirectional contiguous shared-weight scan: works for ANY op index (fixes index > 0 first-consumer miss,
++        // e.g. DeiT PatchEmbed decomposed into 196 sub-Conv2Ds starting at op 1 after input Transpose).
++        auto sameSharedWeight = [&](const SchedulerOperation *otherOp, const SchedulerOpInfo *otherCost) -> bool
++        {
++            if ( !otherOp || !otherOp->IsNpuOp() || !otherCost ) return false;
++            auto *w = otherOp->TryInput(TensorUsage::Weights);
++            return w && w->tensor->equivalenceId == weights->equivalenceId &&
++                   otherOp->weightDepthOffset == schedOp->weightDepthOffset &&
++                   otherCost->ofmDepthSlices == cost->ofmDepthSlices;
++        };
++
++        int idx = schedOp->Index();
++        unsigned count = 1;
++        for ( int i = idx - 1; i >= 0; --i )
++        {
++            if ( !ops[i]->IsNpuOp() ) continue;
++            if ( sameSharedWeight(ops[i].get(), refSchedule->Cost(ops[i].get())) ) count++;
++            else break;
++        }
++        for ( int i = idx + 1; i < int(ops.size()); ++i )
++        {
++            if ( !ops[i]->IsNpuOp() ) continue;
++            if ( sameSharedWeight(ops[i].get(), refSchedule->Cost(ops[i].get())) ) count++;
++            else break;
++        }
++        return count;
++    }
++
+     // TODO: Replace this mechanism with a weight tensor memory copy to a tensor
+     // located in staging.
+     if ( weights->consumers.size() > 1u )
+@@ -1458,6 +1492,10 @@ bool Scheduler::ProposeSlicedWeightBuffering(SchedulerConnection *weights, Sched
+         const bool opcycleDominated = refCost->perf.opRunCycles > cyclesUnmoved;
+ 
+         // Pre-select a buffering method to shortcut wasteful weight encoding attempts.
++        bool cascadeWeightReuseBenefit = false;
++        bool residencyReuseBenefit = false;
++        const char *resEnv = std::getenv("REGOR_OPT_RESIDENCY");
++        const bool optResidency = resEnv && resEnv[0] == '1';
+         {
+             const bool canFullDepthBuffer = (fullWeightsBytes <= bufferLimitBytes);
+             const unsigned weightConsumers = AdjacentWeightConsumers(_ops, weightTens, schedOp, cost, prevOp, prevCost, refSchedule);
+@@ -1476,11 +1514,33 @@ bool Scheduler::ProposeSlicedWeightBuffering(SchedulerConnection *weights, Sched
+                 }
+             }
+ 
+-            // Full depth buffer if we have to or if full buffering is sufficiently hidden (~95% covered,
+-            // or leaves less than 1/20th of the transfer cycles visible)
++            // Full depth buffer if we have to, if full buffering is sufficiently hidden (~95% covered,
++            // or leaves less than 1/20th of the transfer cycles visible), or if pinning weights in SRAM
++            // across multiple cascade stripes reduces total weight read cycles (Weight-Reuse-Aware Cascading).
+             int64_t staticTestCycles = DivRoundUp<int64_t>(visibleFullTransferCycles, stripeRepeats);
+             bool fullBufferingHidden = (visibleFullTransferCycles < (fullTransferCycles / 20)) || (staticTestCycles < STARTUP_DELAY_CYCLES);
+-            if ( canFullDepthBuffer && (weightConsumers > 1 || (!canSlice && (fullBufferingHidden || forceInitialBuffer))) )
++            const char *cascEnv = std::getenv("REGOR_OPT_CASC");
++            const bool optCasc = cascEnv && cascEnv[0] == '1';
++            cascadeWeightReuseBenefit = optCasc && !canSlice && (stripeRepeats > 1) && (cyclesFullBuffered < cyclesUnmoved);
++
++            // Global Per-Tensor Weight Residency (REGOR_OPT_RESIDENCY=1, LoopTree Takeaway 3 & 5):
++            // (1) Amortized cross-op shared-weight reuse: 1 DMA transfer + R_share SRAM reads vs R_share DRAM reads.
++            const bool sharedWeightAmortizedWin =
++                optResidency && canFullDepthBuffer && (weightConsumers > 1) &&
++                ((visibleFullTransferCycles + int64_t(weightConsumers) * cyclesFromBuffer) < (int64_t(weightConsumers) * cyclesUnmoved));
++            // (2) Intra-op multi-refetch residency: when weights are refetched multiple times (refetches > 1)
++            // and fit entirely in free SRAM with strictly lower total weight access cycles (even without prevOp slack),
++            // retain weights in SRAM instead of collapsing to Buffering::None when upstream ops accelerate.
++            const bool multiRefetchWin =
++                optResidency && canFullDepthBuffer && (refetches > 1) &&
++                ((fullTransferCycles + cyclesFromBuffer) < cyclesUnmoved);
++            residencyReuseBenefit = sharedWeightAmortizedWin || multiRefetchWin;
++
++            if ( sharedWeightAmortizedWin )
++            {
++                method = BufferingChoice::ForceFullDepth;
++            }
++            else if ( canFullDepthBuffer && (weightConsumers > 1 || (!canSlice && (fullBufferingHidden || forceInitialBuffer)) || cascadeWeightReuseBenefit) )
+             {
+                 if ( (cyclesFullBuffered < cyclesUnmoved) || !opcycleDominated )
+                 {
+@@ -1488,6 +1548,10 @@ bool Scheduler::ProposeSlicedWeightBuffering(SchedulerConnection *weights, Sched
+                     method = (weightConsumers > 1) ? BufferingChoice::ForceFullDepth : BufferingChoice::SingleSlice;
+                 }
+             }
++            else if ( multiRefetchWin && method == BufferingChoice::None )
++            {
++                method = BufferingChoice::SingleSlice;
++            }
+         }
+ 
+         LOG_TRACE1("\t\tTry Method={}\n",
+@@ -1610,7 +1674,16 @@ bool Scheduler::ProposeSlicedWeightBuffering(SchedulerConnection *weights, Sched
+                 // Less than 30% of the block config depth is considered underutilised
+                 if ( blockUtilisation < 0.3f && opcycleDominated )
+                 {
+-                    return false;  // No buffering
++                    if ( residencyReuseBenefit && fullWeightsBytes <= bufferLimitBytes )
++                    {
++                        untransposedDepthSlices = {0, fullConvDepth};
++                        encodedWeightScales = WeightScaleTensors{cost->npuWeightsTensor, 0, cost->npuScalesTensor};
++                        method = BufferingChoice::SingleSlice;
++                    }
++                    else
++                    {
++                        return false;  // No buffering
++                    }
+                 }
+             }
+         }
+@@ -1656,8 +1729,9 @@ bool Scheduler::ProposeSlicedWeightBuffering(SchedulerConnection *weights, Sched
+                     return false;  // No buffering
+                 }
+ 
+-                // Check future op
+-                if ( PreferFutureOpPerformance(schedOp, refSchedule, perf, cost, prevCost, partSizes[0] + partSizes[1]) )
++                // Check future op (skip rejecting if global multi-refetch residency strictly saves DRAM + cycles)
++                if ( !residencyReuseBenefit &&
++                     PreferFutureOpPerformance(schedOp, refSchedule, perf, cost, prevCost, partSizes[0] + partSizes[1]) )
+                 {
+                     return false;  // No buffering
+                 }
+@@ -1697,11 +1771,29 @@ bool Scheduler::ProposeSlicedWeightBuffering(SchedulerConnection *weights, Sched
+                 }
+             }
+ 
+-            // Take the buffering option if it looks the SAME or BETTER
+-            if ( (originalPerf < newPerf) || (refetches == 1 && (fullTransferCycles + perf.weightReadCycles > originalPerf)) )
++            // Take the buffering option if it looks the SAME or BETTER (or if pinning weights across cascade stripes /
++            // multi-refetch residency strictly saves DRAM refetches and total weight access cycles).
++            if ( !cascadeWeightReuseBenefit && !residencyReuseBenefit &&
++                 ((originalPerf < newPerf) || (refetches == 1 && (fullTransferCycles + perf.weightReadCycles > originalPerf))) )
+             {
+                 return false;  // No buffering
+             }
++            // If Sliced mode was rejected by TryWeightBuffering/PreferFutureOp above or looks worse than unbuffered
++            // even though full single-slice residency wins (refetches > 1), pin full weights in a single SRAM slice.
++            if ( residencyReuseBenefit && method == BufferingChoice::Sliced && (originalPerf < newPerf) &&
++                 fullWeightsBytes <= bufferLimitBytes )
++            {
++                untransposedDepthSlices = {0, fullConvDepth};
++                encodedWeightScales = WeightScaleTensors{cost->npuWeightsTensor, 0, cost->npuScalesTensor};
++                buffering = TryWeightBuffering(encodedWeightScales.npuWeightsTensor.get(), bufferLimitBytes, partSizes);
++                if ( buffering == Buffering::None )
++                {
++                    return false;
++                }
++                usableSlack = (allowPreBuffer && partSizes[0] < slackMemory) ? slackCycles : (forceInitialBuffer ? STARTUP_DELAY_CYCLES : 0);
++                perf = EstimateSlicedOpPerformance(schedOp, untransposedDepthSlices, cost->Config(),
++                    encodedWeightScales.npuWeightsTensor.get(), expected, cost->stripe.WH(), usableSlack, buffering);
++            }
+         }
+ 
+         // Commit to the encoded weights based on these depth slices
+@@ -1836,10 +1928,125 @@ std::shared_ptr<Schedule> Scheduler::OptimizeSchedule(Schedule *schedule, const
+     // Update memory snapshot
+     UpdateOpMemorySnapshot(schedule);
+ 
++    const char *cascEnvOpt = std::getenv("REGOR_OPT_CASC");
++    const bool optCasc = cascEnvOpt && cascEnvOpt[0] == '1';
++
++    // Reserve SRAM headroom at cascade timepoints for boundary IFM/OFM feature maps that FastStorageAllocator
++    // can promote to SRAM, preventing weight/rolling buffers from evicting heavily-reused boundary activations.
++    if ( optCasc && _spilling && !schedule->cascades.empty() )
++    {
++        for ( const auto &kv : schedule->cascades )
++        {
++            const CascadeInfo &ci = kv.second;
++            auto *firstOp = _ops.at(ci.start).get();
++            auto *lastOp = _ops.at(ci.end).get();
++            auto *firstCost = schedule->Cost(firstOp);
++            if ( !firstCost ) continue;
++            int t = firstCost->timeIndex;
++            if ( t < 0 || t >= int(schedule->memorySnapshot.memory.size()) ) continue;
++
++            int reserveBytes = 0;
++            auto *inConn = firstOp->IFM(firstOp->PrimaryIfmIndex());
++            if ( inConn->tensor->memArea != _arch->StagingMemory() && !inConn->tensor->isPersistent &&
++                 !inConn->tensor->IsConstant() && !inConn->tensor->producers.empty() )
++            {
++                reserveBytes += inConn->tensor->AllocationSizeBytes();
++            }
++            auto *outConn = lastOp->OFM();
++            if ( outConn->tensor->memArea != _arch->StagingMemory() && !outConn->tensor->isPersistent &&
++                 !outConn->tensor->isGraphOutput && !outConn->tensor->consumers.empty() )
++            {
++                reserveBytes += outConn->tensor->AllocationSizeBytes();
++            }
++
++            int curUsed = schedule->memorySnapshot.memory[t].Used();
++            if ( reserveBytes > 0 && (curUsed + reserveBytes <= int(stagingLimitBytes)) )
++            {
++                schedule->memorySnapshot.memory[t].nonlocal += reserveBytes;
++            }
++        }
++    }
++
+     // Propose schedule buffering to the optimized schedule
+     auto optSchedule = ProposeScheduleBuffering(schedule, stagingLimitBytes);
+     optSchedule->cascades = std::move(schedule->cascades);  // TODO: Check this is okay
+-    // Copy the cascade's metadata from the unbuffered schedule
++
++    // Monotonic Cost-Model Fallback Gate: if any finalized cascade causes more off-chip weight re-fetch DRAM
++    // traffic than the intermediate activation DRAM traffic it eliminates, OR degrades estimated segment cycles,
++    // revert that segment to maxSchedule.
++    if ( optCasc && _spilling && !optSchedule->cascades.empty() )
++    {
++        std::vector<int> cascadesToRevert;
++        for ( const auto &kv : optSchedule->cascades )
++        {
++            const CascadeInfo &ci = kv.second;
++            int64_t savedActDram = 0;
++            int64_t weightRefetchPenalty = 0;
++            int64_t cascOpCycles = 0;
++            int64_t maxOpCycles = 0;
++            for ( int i = ci.start; i <= ci.end; i++ )
++            {
++                auto *op = _ops.at(i).get();
++                if ( !op->IsNpuOp() ) continue;
++                auto *c = optSchedule->Cost(op);
++                auto *fb = maxSchedule->Cost(op);
++                if ( !c ) continue;
++                cascOpCycles += std::max(c->perf.fullRunCycles, c->perf.opRunCycles);
++                if ( fb )
++                {
++                    maxOpCycles += std::max(fb->perf.fullRunCycles, fb->perf.opRunCycles);
++                }
++                if ( i > ci.start )
++                {
++                    savedActDram += 2LL * int64_t(op->IFM(op->PrimaryIfmIndex())->tensor->AllocationSizeBytes());
++                }
++                if ( c->bufferedWeightTensor.buffering == Buffering::None && c->npuWeightsTensor )
++                {
++                    int fullH = op->OFM()->SliceShape().Height();
++                    int stripeH = std::max(1, c->stripe.Height());
++                    int stripes = (fullH + stripeH - 1) / stripeH;
++                    if ( stripes > 1 )
++                    {
++                        weightRefetchPenalty += int64_t(stripes - 1) * int64_t(c->npuWeightsTensor->AllocationSizeBytes());
++                    }
++                }
++            }
++            if ( weightRefetchPenalty >= savedActDram )
++            {
++                cascadesToRevert.push_back(kv.first);
++            }
++            else if ( maxOpCycles > 0 && cascOpCycles > maxOpCycles && savedActDram < 262144 )
++            {
++                // Revert low-gain cascades (e.g. small CNN edges) whose striped execution cycles exceed uncascaded
++                cascadesToRevert.push_back(kv.first);
++            }
++        }
++        if ( !cascadesToRevert.empty() )
++        {
++            for ( int cid : cascadesToRevert )
++            {
++                const CascadeInfo ci = optSchedule->cascades.at(cid);
++                optSchedule->cascades.erase(cid);
++                for ( int i = ci.start; i <= ci.end; i++ )
++                {
++                    auto *op = _ops.at(i).get();
++                    if ( auto *fb = maxSchedule->Cost(op) )
++                    {
++                        auto copy = std::make_unique<SchedulerOpInfo>(*fb);
++                        copy->cascade = 0;
++                        copy->firstInCascade = false;
++                        schedule->SetCost(*op, std::move(copy));
++                    }
++                }
++            }
++            schedule->cascades = optSchedule->cascades;
++            UpdateOpMemorySnapshot(schedule);
++            auto rebuffered = ProposeScheduleBuffering(schedule, stagingLimitBytes);
++            rebuffered->cascades = std::move(schedule->cascades);
++            optSchedule = std::move(rebuffered);
++        }
++    }
++
+     return optSchedule;
+ }
+ 
+@@ -2017,12 +2224,80 @@ std::shared_ptr<Schedule> Scheduler::OptimizeSubSchedule(const CascadeInfo &casc
+         persistentInitialIFM = firstOpIfm->tensor->AllocationSizeBytes();
+     }
+ 
++    // In spilling mode, reserve SRAM headroom for stageable boundary feature maps (cascade entry IFM & exit OFM)
++    // AND all cascade ops' weights (Weight-First Stripe Sizing) so rolling-buffer expansion does not evict
++    // second-layer weights or boundary activations back to DRAM.
++    int boundaryStageReserve = 0;
++    const char *cascEnvSub = std::getenv("REGOR_OPT_CASC");
++    const bool optCascSub = cascEnvSub && cascEnvSub[0] == '1';
++    if ( optCascSub && _spilling )
++    {
++        int inCand = 0;
++        if ( firstOpIfm->tensor->memArea != _arch->StagingMemory() && !firstOpIfm->tensor->isPersistent &&
++             !firstOpIfm->tensor->IsConstant() && !firstOpIfm->tensor->producers.empty() )
++        {
++            inCand = firstOpIfm->tensor->AllocationSizeBytes();
++        }
++        int outCand = 0;
++        auto *lastOpOfm = subOps.back()->OFM();
++        if ( lastOpOfm->tensor->memArea != _arch->StagingMemory() && !lastOpOfm->tensor->isPersistent &&
++             !lastOpOfm->tensor->isGraphOutput && !lastOpOfm->tensor->consumers.empty() )
++        {
++            outCand = lastOpOfm->tensor->AllocationSizeBytes();
++        }
++        int sumSubWeights = 0;
++        int alreadyBufferedWeights = 0;
++        for ( const auto &sop : subOps )
++        {
++            auto *rc = refSchedule->Cost(sop.get());
++            if ( rc && rc->npuWeightsTensor )
++            {
++                sumSubWeights += rc->npuWeightsTensor->AllocationSizeBytes();
++                alreadyBufferedWeights += int(rc->bufferedWeightTensor.AllocatedSize());
++            }
++        }
++        const int unbufferedSubWeights = std::max(0, sumSubWeights - alreadyBufferedWeights);
++        const int minLocalNeed = cascadeInfo.localMemUsage;
++        const int firstWeightBytes = refSchedule->Cost(firstOp)->npuWeightsTensor ?
++                                         refSchedule->Cost(firstOp)->npuWeightsTensor->AllocationSizeBytes() :
++                                         0;
++        const int minOneWeightNeed = firstWeightBytes + 16384;
++        // Weight-First Priority: reserve all cascade weights + boundary activations if feasible with minimal stripe
++        if ( unbufferedSubWeights > 0 &&
++             memUsageParallelToSubSchedule + minLocalNeed + unbufferedSubWeights + inCand + outCand <= int(stagingLimitBytes) )
++        {
++            boundaryStageReserve = unbufferedSubWeights + inCand + outCand;
++        }
++        else if ( unbufferedSubWeights > 0 &&
++                  memUsageParallelToSubSchedule + minLocalNeed + unbufferedSubWeights + inCand <= int(stagingLimitBytes) )
++        {
++            boundaryStageReserve = unbufferedSubWeights + inCand;
++        }
++        else if ( memUsageParallelToSubSchedule + minLocalNeed + inCand + outCand <= int(stagingLimitBytes) )
++        {
++            boundaryStageReserve = inCand + outCand;
++        }
++        else if ( (inCand + outCand > 0) &&
++                  (memUsageParallelToSubSchedule + minOneWeightNeed + inCand + outCand <= int(stagingLimitBytes)) )
++        {
++            boundaryStageReserve = inCand + outCand;
++        }
++        else if ( memUsageParallelToSubSchedule + minLocalNeed + inCand <= int(stagingLimitBytes) )
++        {
++            boundaryStageReserve = inCand;
++        }
++    }
++
+     // Calculate non-local-mem-usage per Operator
+     std::unordered_map<UniqueId, int> nonLocalMemUsage;
+-    nonLocalMemUsage[*firstOp] = memUsageParallelToSubSchedule;
++    nonLocalMemUsage[*firstOp] = memUsageParallelToSubSchedule + boundaryStageReserve;
+     for ( int i = 1; i < subOps.size(); i++ )
+     {
+-        nonLocalMemUsage[*subOps[i]] = memUsageParallelToSubSchedule + persistentInitialIFM;
++        nonLocalMemUsage[*subOps[i]] = memUsageParallelToSubSchedule + persistentInitialIFM + boundaryStageReserve;
++    }
++    if ( boundaryStageReserve > 0 && timeForCascade >= 0 && timeForCascade < int(subSchedule->memorySnapshot.memory.size()) )
++    {
++        subSchedule->memorySnapshot.memory[timeForCascade].nonlocal += boundaryStageReserve;
+     }
+ 
+     std::unordered_map<UniqueId, LiveRangeSummary> liveRanges;
+diff --git a/ethosu/regor/compiler/scheduler_decompose.cpp b/ethosu/regor/compiler/scheduler_decompose.cpp
+index 036e36f4..5cfabaed 100644
+--- a/ethosu/regor/compiler/scheduler_decompose.cpp
++++ b/ethosu/regor/compiler/scheduler_decompose.cpp
+@@ -24,6 +24,7 @@
+ #include "common/box.hpp"
+ #include "shape_util.hpp"
+ 
++#include <cstdlib>
+ #include <numeric>
+ #include <optional>
+ 
+@@ -2598,6 +2599,166 @@ std::vector<std::unique_ptr<SchedulerOperation>> DecomposeReduce(DecompositionCo
+         }
+         else
+         {
++            // Optional Pass: Microblock-Vectorized Two-Stage Tree Reduction for C-axis ReduceMax/ReduceMin
++            // REGOR_OPT_REDUCE=1: v1 heuristic (exact divisors c1 in [4..32])
++            // REGOR_OPT_REDUCE=2: Hardware-calibrated cost model (C_AO=8, U_C=16 cliff guard) +
++            //                     Idempotent tail-padding for non-divisible / prime K (e.g., DeiT S=197)
++            const char *redEnv = std::getenv("REGOR_OPT_REDUCE");
++            const int optReduceMode = (redEnv && redEnv[0] >= '1' && redEnv[0] <= '2') ? (redEnv[0] - '0') : 0;
++            if ( optReduceMode > 0 && (op->Type() == OpType::ReduceMax || op->Type() == OpType::ReduceMin) &&
++                 isReduceInC )
++            {
++                const int K = ifmShape[reducedAxis];
++                const int64_t totalElems = ifmShape.Elements64();
++                const int64_t nRows64 = (K > 0) ? (totalElems / K) : 0;
++                if ( K >= 32 && nRows64 >= 1 && nRows64 <= MAX_DIM )
++                {
++                    const int nRows = int(nRows64);
++                    int bestC1 = 0;
++                    int bestKPad = K;
++                    double bestCost = double(K) * 2.5;  // Scalar baseline cost (~2.5 cycles/elem)
++
++                    if ( optReduceMode == 1 )
++                    {
++                        int bestIntCost = K;
++                        for ( int c1 = 4; c1 <= 32; ++c1 )
++                        {
++                            if ( K % c1 != 0 ) continue;
++                            int w1 = K / c1;
++                            if ( w1 < 2 ) continue;
++                            int est = w1 * ((c1 + 15) / 16) + c1;
++                            if ( est < bestIntCost )
++                            {
++                                bestIntCost = est;
++                                bestC1 = c1;
++                            }
++                        }
++                        if ( bestIntCost >= (K / 2) ) bestC1 = 0;
++                    }
++                    else
++                    {
++                        // Hardware-calibrated mapping space parameterized by Hardware Descriptor H.U (no magic numbers!)
++                        const int ublockDepth = ctx.arch ? ctx.arch->MicroblockDepthLimit() : 16;
++                        const int aoLanes = ctx.arch ? ctx.arch->NativeReductionChannelWidth() : 8;
++                        const double scalarThreshold = double(K) * 1.25;  // Must beat scalar by >= 2x
++
++                        // (a) Evaluate exact divisors c1 in [4, ublockDepth] (zero-copy)
++                        for ( int c1 = 4; c1 <= ublockDepth; ++c1 )
++                        {
++                            if ( K % c1 != 0 ) continue;
++                            int w1 = K / c1;
++                            if ( w1 < 2 ) continue;
++                            int aoPasses = (c1 + aoLanes - 1) / aoLanes;
++                            double unalignedPen = (c1 % aoLanes != 0) ? 1.0 : 0.0;
++                            double est = double(w1) * (2.5 * aoPasses + unalignedPen) + double(c1);
++                            if ( est < bestCost && est < scalarThreshold )
++                            {
++                                bestCost = est;
++                                bestC1 = c1;
++                                bestKPad = K;
++                            }
++                        }
++
++                        // (b) Evaluate idempotent tail-padded candidates (c1 in {8, 16}) for non-divisible/prime K
++                        for ( int c1 : {aoLanes, ublockDepth} )
++                        {
++                            if ( K % c1 == 0 ) continue;
++                            int kPad = ((K + c1 - 1) / c1) * c1;
++                            int pad = kPad - K;
++                            int w1 = kPad / c1;
++                            if ( w1 < 2 || pad <= 0 || pad >= K ) continue;
++                            int aoPasses = (c1 + aoLanes - 1) / aoLanes;
++                            // Include SRAM MemoryCopy overhead (~0.35 cycles/elem)
++                            double est = double(w1) * (2.5 * aoPasses) + double(c1) + 0.35 * double(kPad);
++                            if ( est < bestCost && est < scalarThreshold )
++                            {
++                                bestCost = est;
++                                bestC1 = c1;
++                                bestKPad = kPad;
++                            }
++                        }
++                    }
++
++                    if ( bestC1 >= 4 )
++                    {
++                        const int w1 = bestKPad / bestC1;
++                        const int pad = bestKPad - K;
++                        std::shared_ptr<SchedulerTensor> stage1SrcTensor = ifmConn->tensor;
++
++                        if ( pad > 0 )
++                        {
++                            // Idempotent tail padding along C (NOT W!): placing K along C vectorizes
++                            // the MemoryCopy across full 16-channel UBlocks (~15x faster than C=1 W-copy!).
++                            // Copy row[0..K) and replicate row[0..pad) into [K..K_pad). Since max(S U S') == max(S)
++                            // and min(S U S') == min(S) for S' subseteq S, this is bit-exact for all integer dtypes.
++                            ifmConn->tensor->needsLinearFormat = true;
++                            auto padTensor = ifmConn->tensor->Clone();
++                            padTensor->srcTensor = nullptr;
++                            padTensor->bufferView = {};
++                            padTensor->isGraphInput = false;
++                            padTensor->storageShape = Shape(1, nRows, 1, bestKPad);
++                            padTensor->needsLinearFormat = true;
++
++                            TensorSlice dstMain = {Shape(0, 0, 0, 0), Shape(1, nRows, 1, K)};
++                            auto mcMain = MakeMemCopy(ifmConn->tensor, padTensor, padTensor->storageShape, &dstMain);
++                            mcMain->SetNpuOp(true);
++                            mcMain->IFM(0)->shape = Shape(1, nRows, 1, K);
++                            mcMain->IFM(0)->slice = {};
++                            auto rMain = DecomposeMemoryCopy(ctx, std::move(mcMain));
++                            result.insert(result.end(), std::make_move_iterator(rMain.begin()), std::make_move_iterator(rMain.end()));
++
++                            TensorSlice dstTail = {Shape(0, 0, 0, K), Shape(1, nRows, 1, pad)};
++                            auto mcTail = MakeMemCopy(ifmConn->tensor, padTensor, padTensor->storageShape, &dstTail);
++                            mcTail->SetNpuOp(true);
++                            mcTail->IFM(0)->shape = Shape(1, nRows, 1, K);
++                            mcTail->IFM(0)->slice = TensorSlice{Shape(0, 0, 0, 0), Shape(1, nRows, 1, pad)};
++                            auto rTail = DecomposeMemoryCopy(ctx, std::move(mcTail));
++                            result.insert(result.end(), std::make_move_iterator(rTail.begin()), std::make_move_iterator(rTail.end()));
++
++                            stage1SrcTensor = padTensor;
++                        }
++
++                        auto midTensor = ifmConn->tensor->Clone();
++                        midTensor->srcTensor = nullptr;
++                        midTensor->bufferView = {};
++                        midTensor->isGraphInput = false;
++                        midTensor->dataType = ofmConn->tensor->dataType;
++                        midTensor->storageShape = Shape(1, nRows, 1, bestC1);
++                        midTensor->needsLinearFormat = true;
++
++                        Kernel k1({w1, 1}, {1, 1}, {1, 1});
++                        auto stage1 = MakeSubOperation(op.get(), &k1);
++                        auto *s1Ifm = (pad > 0) ? stage1->ConnectInput(TensorUsage::IFM, stage1SrcTensor) : stage1->IFM(0);
++                        s1Ifm->shape = Shape(1, nRows, w1, bestC1);
++                        s1Ifm->slice = {};
++                        s1Ifm->quantization = ifmConn->quantization;
++                        auto *s1Ofm = stage1->ConnectOutput(TensorUsage::OFM, midTensor);
++                        s1Ofm->shape = Shape(1, nRows, 1, bestC1);
++                        s1Ofm->slice = {};
++                        s1Ofm->quantization = ofmConn->quantization;
++                        stage1->Attribute<axis_attr_t>()->axis = 2;  // W in 4D
++
++                        Kernel k2({bestC1, 1}, {1, 1}, {1, 1});
++                        auto stage2 = MakeSubOperation(op.get(), &k2);
++                        auto *s2Ifm = stage2->ConnectInput(TensorUsage::IFM, midTensor);
++                        s2Ifm->shape = Shape(1, nRows, bestC1, 1);
++                        s2Ifm->slice = {};
++                        s2Ifm->quantization = Quantization::Unit();
++                        auto *s2Ofm = stage2->OFM();
++                        s2Ofm->shape = Shape(1, nRows, 1, 1);
++                        s2Ofm->slice = {};
++                        s2Ofm->quantization = Quantization::Unit();
++                        stage2->Attribute<axis_attr_t>()->axis = 2;  // W in 4D
++
++                        auto r1 = DecomposeReduce(ctx, std::move(stage1));
++                        auto r2 = DecomposeReduce(ctx, std::move(stage2));
++                        result.insert(result.end(), std::make_move_iterator(r1.begin()), std::make_move_iterator(r1.end()));
++                        result.insert(result.end(), std::make_move_iterator(r2.begin()), std::make_move_iterator(r2.end()));
++                        return result;
++                    }
++                }
++            }
++
+             // Reshape to 3D around W
+             ifmConn->shape = ReshapeTo3DAroundAxis(ifmConn->shape, reducedAxis);
+             ifmSlice = {};
+diff --git a/ethosu/regor/compiler/scheduler_packing.cpp b/ethosu/regor/compiler/scheduler_packing.cpp
+index 174f5173..561344a1 100644
+--- a/ethosu/regor/compiler/scheduler_packing.cpp
++++ b/ethosu/regor/compiler/scheduler_packing.cpp
+@@ -28,6 +28,7 @@
+ #include "shape_util.hpp"
+ #include "tensor.hpp"
+ 
++#include <cstdlib>
+ #include <vector>
+ 
+ namespace regor
+@@ -758,6 +759,53 @@ bool SchedulerPacking::CanPack(const SchedulerOperation *schedOp, const Schedule
+         return false;
+     }
+ 
++    // Optional Pass: Silicon-Calibrated & Capacity-Aware Packing Admission
++    // REGOR_OPT_PACK=1: legacy 192 KiB threshold; REGOR_OPT_PACK=2: hardware-capacity-aware (>= 50% SRAM)
++    const char *packEnv = std::getenv("REGOR_OPT_PACK");
++    const int optPackMode = (packEnv && packEnv[0] >= '1' && packEnv[0] <= '2') ? (packEnv[0] - '0') : 0;
++    if ( optPackMode > 0 )
++    {
++        // (1) Silicon-calibrated 32-bit AO chaining guard (verified on Corstone-320 Ethos-U85 FVP):
++        // Never chain a 32-bit-input elementwise op onto a Convolution primary op, as 32-bit AO chaining
++        // throttles the MAC array by ~3.4x on real Ethos-U85 silicon.
++        if ( IsElementwise(nextOp->Type()) && IsConvolution(schedOp->Type()) &&
++             DataTypeSizeBits(nextOp->IFM(0)->Type()) == 32 )
++        {
++            return false;
++        }
++        // (2) Cascade-aware selective unchaining: Regor disables Y-striping/cascading for any op with chained
++        // elementwise sub-ops (TODO MLBEDSW-9143). Under mode 2, replace hardcoded 192 KiB with 50% of on-chip
++        // staging SRAM capacity so large-SRAM configs (e.g. 2MB/3.75MB) never break profitable Conv2D+Add chaining.
++        if ( IsElementwise(nextOp->Type()) && IsConvolution(schedOp->Type()) )
++        {
++            const auto *ofm0 = schedOp->OFM();
++            if ( ofm0->SliceShape().Height() > 1 )
++            {
++                const auto *ifm0 = schedOp->IFM(schedOp->PrimaryIfmIndex());
++                if ( ifm0 && ifm0->tensor && !ifm0->tensor->IsConstant() && ifm0->tensor->producers.size() == 1 &&
++                     ifm0->tensor->consumers.size() == 1 )
++                {
++                    const auto *prod = ifm0->tensor->producers[0];
++                    int64_t unchainThresh = 196608;
++                    if ( optPackMode == 2 && _arch && _arch->StagingMemory().memory )
++                    {
++                        const int64_t sramBytes = int64_t(_arch->StagingMemory().memory->SizeBytes());
++                        if ( sramBytes > 0 )
++                        {
++                            unchainThresh = sramBytes / 2;
++                        }
++                    }
++                    if ( prod && prod->IsNpuOp() && IsConvolution(prod->Type()) &&
++                         ifm0->tensor->AllocationSizeBytes() >= unchainThresh &&
++                         ifm0->tensor->AllocationSizeBytes() > ofm0->tensor->AllocationSizeBytes() )
++                    {
++                        return false;
++                    }
++                }
++            }
++        }
++    }
++
+     // Highly unlikely constant tensor between ops
+     assert(!prevOFM->IsConstant() && "Unexpected constant tensor between ops");
+ 

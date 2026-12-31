@@ -1,0 +1,257 @@
+model,code,before,after,changed
+Conformer_2L_S256,R,base,R,cycles cmd weights dram
+Conformer_2L_S256,R,D,RD,cycles cmd weights dram
+Conformer_2L_S256,R,P,RP,cycles cmd weights dram
+Conformer_2L_S256,R,C,RC,cycles cmd weights dram
+Conformer_2L_S256,R,DP,RDP,cycles cmd weights dram
+Conformer_2L_S256,R,DC,RDC,cycles cmd weights dram
+Conformer_2L_S256,R,PC,RPC,cycles cmd weights dram
+Conformer_2L_S256,R,DPC,RDPC,cycles cmd weights dram
+Conformer_2L_S256,D,base,D,cycles cmd
+Conformer_2L_S256,D,R,RD,cycles cmd
+Conformer_2L_S256,D,P,DP,cycles cmd
+Conformer_2L_S256,D,C,DC,cycles cmd
+Conformer_2L_S256,D,RP,RDP,cycles cmd
+Conformer_2L_S256,D,RC,RDC,cycles cmd
+Conformer_2L_S256,D,PC,DPC,cycles cmd
+Conformer_2L_S256,D,RPC,RDPC,cycles cmd
+Conformer_2L_S256,P,base,P,
+Conformer_2L_S256,P,R,RP,
+Conformer_2L_S256,P,D,DP,
+Conformer_2L_S256,P,C,PC,
+Conformer_2L_S256,P,RD,RDP,
+Conformer_2L_S256,P,RC,RPC,
+Conformer_2L_S256,P,DC,DPC,
+Conformer_2L_S256,P,RDC,RDPC,
+Conformer_2L_S256,C,base,C,
+Conformer_2L_S256,C,R,RC,
+Conformer_2L_S256,C,D,DC,
+Conformer_2L_S256,C,P,PC,
+Conformer_2L_S256,C,RD,RDC,
+Conformer_2L_S256,C,RP,RPC,
+Conformer_2L_S256,C,DP,DPC,
+Conformer_2L_S256,C,RDP,RDPC,
+MiniViT_2L_S196,R,base,R,cycles cmd weights dram sram_kib
+MiniViT_2L_S196,R,D,RD,cycles cmd weights dram sram_kib
+MiniViT_2L_S196,R,P,RP,cycles cmd weights dram sram_kib
+MiniViT_2L_S196,R,C,RC,cycles cmd weights dram sram_kib
+MiniViT_2L_S196,R,DP,RDP,cycles cmd weights dram sram_kib
+MiniViT_2L_S196,R,DC,RDC,cycles cmd weights dram sram_kib
+MiniViT_2L_S196,R,PC,RPC,cycles cmd weights dram sram_kib
+MiniViT_2L_S196,R,DPC,RDPC,cycles cmd weights dram sram_kib
+MiniViT_2L_S196,D,base,D,cycles cmd
+MiniViT_2L_S196,D,R,RD,cycles cmd
+MiniViT_2L_S196,D,P,DP,cycles cmd
+MiniViT_2L_S196,D,C,DC,cycles cmd
+MiniViT_2L_S196,D,RP,RDP,cycles cmd
+MiniViT_2L_S196,D,RC,RDC,cycles cmd
+MiniViT_2L_S196,D,PC,DPC,cycles cmd
+MiniViT_2L_S196,D,RPC,RDPC,cycles cmd
+MiniViT_2L_S196,P,base,P,
+MiniViT_2L_S196,P,R,RP,
+MiniViT_2L_S196,P,D,DP,
+MiniViT_2L_S196,P,C,PC,
+MiniViT_2L_S196,P,RD,RDP,
+MiniViT_2L_S196,P,RC,RPC,
+MiniViT_2L_S196,P,DC,DPC,
+MiniViT_2L_S196,P,RDC,RDPC,
+MiniViT_2L_S196,C,base,C,
+MiniViT_2L_S196,C,R,RC,
+MiniViT_2L_S196,C,D,DC,
+MiniViT_2L_S196,C,P,PC,
+MiniViT_2L_S196,C,RD,RDC,
+MiniViT_2L_S196,C,RP,RPC,
+MiniViT_2L_S196,C,DP,DPC,
+MiniViT_2L_S196,C,RDP,RDPC,
+MobileBERT_1L_S128,R,base,R,cycles cmd weights dram sram_kib
+MobileBERT_1L_S128,R,D,RD,cycles cmd weights dram sram_kib
+MobileBERT_1L_S128,R,P,RP,cycles cmd weights dram sram_kib
+MobileBERT_1L_S128,R,C,RC,cycles cmd weights dram sram_kib
+MobileBERT_1L_S128,R,DP,RDP,cycles cmd weights dram sram_kib
+MobileBERT_1L_S128,R,DC,RDC,cycles cmd weights dram sram_kib
+MobileBERT_1L_S128,R,PC,RPC,cycles cmd weights dram sram_kib
+MobileBERT_1L_S128,R,DPC,RDPC,cycles cmd weights dram sram_kib
+MobileBERT_1L_S128,D,base,D,cycles cmd
+MobileBERT_1L_S128,D,R,RD,cycles cmd
+MobileBERT_1L_S128,D,P,DP,cycles cmd
+MobileBERT_1L_S128,D,C,DC,cycles cmd
+MobileBERT_1L_S128,D,RP,RDP,cycles cmd
+MobileBERT_1L_S128,D,RC,RDC,cycles cmd
+MobileBERT_1L_S128,D,PC,DPC,cycles cmd
+MobileBERT_1L_S128,D,RPC,RDPC,cycles cmd
+MobileBERT_1L_S128,P,base,P,
+MobileBERT_1L_S128,P,R,RP,
+MobileBERT_1L_S128,P,D,DP,
+MobileBERT_1L_S128,P,C,PC,
+MobileBERT_1L_S128,P,RD,RDP,
+MobileBERT_1L_S128,P,RC,RPC,
+MobileBERT_1L_S128,P,DC,DPC,
+MobileBERT_1L_S128,P,RDC,RDPC,
+MobileBERT_1L_S128,C,base,C,
+MobileBERT_1L_S128,C,R,RC,
+MobileBERT_1L_S128,C,D,DC,
+MobileBERT_1L_S128,C,P,PC,
+MobileBERT_1L_S128,C,RD,RDC,
+MobileBERT_1L_S128,C,RP,RPC,
+MobileBERT_1L_S128,C,DP,DPC,
+MobileBERT_1L_S128,C,RDP,RDPC,
+MobileBERT_1L_S256,R,base,R,cycles cmd weights dram
+MobileBERT_1L_S256,R,D,RD,cycles cmd weights dram
+MobileBERT_1L_S256,R,P,RP,cycles cmd weights dram
+MobileBERT_1L_S256,R,C,RC,cycles cmd weights dram
+MobileBERT_1L_S256,R,DP,RDP,cycles cmd weights dram
+MobileBERT_1L_S256,R,DC,RDC,cycles cmd weights dram
+MobileBERT_1L_S256,R,PC,RPC,cycles cmd weights dram
+MobileBERT_1L_S256,R,DPC,RDPC,cycles cmd weights dram
+MobileBERT_1L_S256,D,base,D,cycles cmd
+MobileBERT_1L_S256,D,R,RD,cycles cmd
+MobileBERT_1L_S256,D,P,DP,cycles cmd
+MobileBERT_1L_S256,D,C,DC,cycles cmd
+MobileBERT_1L_S256,D,RP,RDP,cycles cmd
+MobileBERT_1L_S256,D,RC,RDC,cycles cmd
+MobileBERT_1L_S256,D,PC,DPC,cycles cmd
+MobileBERT_1L_S256,D,RPC,RDPC,cycles cmd
+MobileBERT_1L_S256,P,base,P,
+MobileBERT_1L_S256,P,R,RP,
+MobileBERT_1L_S256,P,D,DP,
+MobileBERT_1L_S256,P,C,PC,
+MobileBERT_1L_S256,P,RD,RDP,
+MobileBERT_1L_S256,P,RC,RPC,
+MobileBERT_1L_S256,P,DC,DPC,
+MobileBERT_1L_S256,P,RDC,RDPC,
+MobileBERT_1L_S256,C,base,C,
+MobileBERT_1L_S256,C,R,RC,
+MobileBERT_1L_S256,C,D,DC,
+MobileBERT_1L_S256,C,P,PC,
+MobileBERT_1L_S256,C,RD,RDC,
+MobileBERT_1L_S256,C,RP,RPC,
+MobileBERT_1L_S256,C,DP,DPC,
+MobileBERT_1L_S256,C,RDP,RDPC,
+MobileBERT_1L_S512,R,base,R,cycles cmd dram sram_kib
+MobileBERT_1L_S512,R,D,RD,cycles cmd dram sram_kib
+MobileBERT_1L_S512,R,P,RP,cycles cmd dram sram_kib
+MobileBERT_1L_S512,R,C,RC,cycles cmd dram sram_kib
+MobileBERT_1L_S512,R,DP,RDP,cycles cmd dram sram_kib
+MobileBERT_1L_S512,R,DC,RDC,cycles cmd dram sram_kib
+MobileBERT_1L_S512,R,PC,RPC,cycles cmd dram sram_kib
+MobileBERT_1L_S512,R,DPC,RDPC,cycles cmd dram sram_kib
+MobileBERT_1L_S512,D,base,D,cycles cmd dram
+MobileBERT_1L_S512,D,R,RD,cycles cmd dram
+MobileBERT_1L_S512,D,P,DP,cycles cmd dram
+MobileBERT_1L_S512,D,C,DC,cycles cmd dram
+MobileBERT_1L_S512,D,RP,RDP,cycles cmd dram
+MobileBERT_1L_S512,D,RC,RDC,cycles cmd dram
+MobileBERT_1L_S512,D,PC,DPC,cycles cmd dram
+MobileBERT_1L_S512,D,RPC,RDPC,cycles cmd dram
+MobileBERT_1L_S512,P,base,P,
+MobileBERT_1L_S512,P,R,RP,
+MobileBERT_1L_S512,P,D,DP,
+MobileBERT_1L_S512,P,C,PC,
+MobileBERT_1L_S512,P,RD,RDP,
+MobileBERT_1L_S512,P,RC,RPC,
+MobileBERT_1L_S512,P,DC,DPC,
+MobileBERT_1L_S512,P,RDC,RDPC,
+MobileBERT_1L_S512,C,base,C,
+MobileBERT_1L_S512,C,R,RC,
+MobileBERT_1L_S512,C,D,DC,
+MobileBERT_1L_S512,C,P,PC,
+MobileBERT_1L_S512,C,RD,RDC,
+MobileBERT_1L_S512,C,RP,RPC,
+MobileBERT_1L_S512,C,DP,DPC,
+MobileBERT_1L_S512,C,RDP,RDPC,
+MobileNetV2_050_160,R,base,R,
+MobileNetV2_050_160,R,D,RD,
+MobileNetV2_050_160,R,P,RP,
+MobileNetV2_050_160,R,C,RC,
+MobileNetV2_050_160,R,DP,RDP,
+MobileNetV2_050_160,R,DC,RDC,
+MobileNetV2_050_160,R,PC,RPC,
+MobileNetV2_050_160,R,DPC,RDPC,
+MobileNetV2_050_160,D,base,D,
+MobileNetV2_050_160,D,R,RD,
+MobileNetV2_050_160,D,P,DP,
+MobileNetV2_050_160,D,C,DC,
+MobileNetV2_050_160,D,RP,RDP,
+MobileNetV2_050_160,D,RC,RDC,
+MobileNetV2_050_160,D,PC,DPC,
+MobileNetV2_050_160,D,RPC,RDPC,
+MobileNetV2_050_160,P,base,P,
+MobileNetV2_050_160,P,R,RP,
+MobileNetV2_050_160,P,D,DP,
+MobileNetV2_050_160,P,C,PC,
+MobileNetV2_050_160,P,RD,RDP,
+MobileNetV2_050_160,P,RC,RPC,
+MobileNetV2_050_160,P,DC,DPC,
+MobileNetV2_050_160,P,RDC,RDPC,
+MobileNetV2_050_160,C,base,C,cycles cmd dram cascades sram_kib
+MobileNetV2_050_160,C,R,RC,cycles cmd dram cascades sram_kib
+MobileNetV2_050_160,C,D,DC,cycles cmd dram cascades sram_kib
+MobileNetV2_050_160,C,P,PC,cycles cmd dram cascades sram_kib
+MobileNetV2_050_160,C,RD,RDC,cycles cmd dram cascades sram_kib
+MobileNetV2_050_160,C,RP,RPC,cycles cmd dram cascades sram_kib
+MobileNetV2_050_160,C,DP,DPC,cycles cmd dram cascades sram_kib
+MobileNetV2_050_160,C,RDP,RDPC,cycles cmd dram cascades sram_kib
+MobileViT_Stage_S256,R,base,R,cycles cmd weights dram
+MobileViT_Stage_S256,R,D,RD,cycles cmd weights dram
+MobileViT_Stage_S256,R,P,RP,cycles cmd weights dram
+MobileViT_Stage_S256,R,C,RC,cycles cmd weights dram
+MobileViT_Stage_S256,R,DP,RDP,cycles cmd weights dram
+MobileViT_Stage_S256,R,DC,RDC,cycles cmd weights dram
+MobileViT_Stage_S256,R,PC,RPC,cycles cmd weights dram
+MobileViT_Stage_S256,R,DPC,RDPC,cycles cmd weights dram
+MobileViT_Stage_S256,D,base,D,cycles cmd
+MobileViT_Stage_S256,D,R,RD,cycles cmd dram
+MobileViT_Stage_S256,D,P,DP,cycles cmd
+MobileViT_Stage_S256,D,C,DC,cycles cmd
+MobileViT_Stage_S256,D,RP,RDP,cycles cmd dram
+MobileViT_Stage_S256,D,RC,RDC,cycles cmd dram
+MobileViT_Stage_S256,D,PC,DPC,cycles cmd
+MobileViT_Stage_S256,D,RPC,RDPC,cycles cmd dram
+MobileViT_Stage_S256,P,base,P,
+MobileViT_Stage_S256,P,R,RP,
+MobileViT_Stage_S256,P,D,DP,
+MobileViT_Stage_S256,P,C,PC,
+MobileViT_Stage_S256,P,RD,RDP,
+MobileViT_Stage_S256,P,RC,RPC,
+MobileViT_Stage_S256,P,DC,DPC,
+MobileViT_Stage_S256,P,RDC,RDPC,
+MobileViT_Stage_S256,C,base,C,
+MobileViT_Stage_S256,C,R,RC,
+MobileViT_Stage_S256,C,D,DC,
+MobileViT_Stage_S256,C,P,PC,
+MobileViT_Stage_S256,C,RD,RDC,
+MobileViT_Stage_S256,C,RP,RPC,
+MobileViT_Stage_S256,C,DP,DPC,
+MobileViT_Stage_S256,C,RDP,RDPC,
+TinyLlama_SwiGLU_2L_S256,R,base,R,cycles cmd weights dram
+TinyLlama_SwiGLU_2L_S256,R,D,RD,cycles cmd weights dram
+TinyLlama_SwiGLU_2L_S256,R,P,RP,cycles cmd weights dram
+TinyLlama_SwiGLU_2L_S256,R,C,RC,cycles cmd weights dram
+TinyLlama_SwiGLU_2L_S256,R,DP,RDP,cycles cmd weights dram
+TinyLlama_SwiGLU_2L_S256,R,DC,RDC,cycles cmd weights dram
+TinyLlama_SwiGLU_2L_S256,R,PC,RPC,cycles cmd weights dram
+TinyLlama_SwiGLU_2L_S256,R,DPC,RDPC,cycles cmd weights dram
+TinyLlama_SwiGLU_2L_S256,D,base,D,cycles cmd
+TinyLlama_SwiGLU_2L_S256,D,R,RD,cycles cmd
+TinyLlama_SwiGLU_2L_S256,D,P,DP,cycles cmd
+TinyLlama_SwiGLU_2L_S256,D,C,DC,cycles cmd
+TinyLlama_SwiGLU_2L_S256,D,RP,RDP,cycles cmd
+TinyLlama_SwiGLU_2L_S256,D,RC,RDC,cycles cmd
+TinyLlama_SwiGLU_2L_S256,D,PC,DPC,cycles cmd
+TinyLlama_SwiGLU_2L_S256,D,RPC,RDPC,cycles cmd
+TinyLlama_SwiGLU_2L_S256,P,base,P,
+TinyLlama_SwiGLU_2L_S256,P,R,RP,
+TinyLlama_SwiGLU_2L_S256,P,D,DP,
+TinyLlama_SwiGLU_2L_S256,P,C,PC,
+TinyLlama_SwiGLU_2L_S256,P,RD,RDP,
+TinyLlama_SwiGLU_2L_S256,P,RC,RPC,
+TinyLlama_SwiGLU_2L_S256,P,DC,DPC,
+TinyLlama_SwiGLU_2L_S256,P,RDC,RDPC,
+TinyLlama_SwiGLU_2L_S256,C,base,C,
+TinyLlama_SwiGLU_2L_S256,C,R,RC,
+TinyLlama_SwiGLU_2L_S256,C,D,DC,
+TinyLlama_SwiGLU_2L_S256,C,P,PC,
+TinyLlama_SwiGLU_2L_S256,C,RD,RDC,
+TinyLlama_SwiGLU_2L_S256,C,RP,RPC,
+TinyLlama_SwiGLU_2L_S256,C,DP,DPC,
+TinyLlama_SwiGLU_2L_S256,C,RDP,RDPC,

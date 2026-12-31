@@ -1,0 +1,34 @@
+{
+  "Conformer_2L_S256": {
+    "sha256": "f7cc844389376c5006b20ce090596c0fe68960aa30b7105bfaa6f8906c476375",
+    "source": "/tmp/fvp_full_suite/ablation/Conformer_2L_S256/0_Upstream/out.tosa"
+  },
+  "MiniViT_2L_S196": {
+    "sha256": "f7871b292c0213771c653539bedba52f7b9ed22f65460a0c8aa80227b039a89d",
+    "source": "/tmp/fvp_full_suite/ablation/MiniViT_2L_S196/0_Upstream/out.tosa"
+  },
+  "MobileBERT_1L_S128": {
+    "sha256": "31bea263100f94319ee7823765e799204f16b0cb74bdf7bf2fed5711440b0b02",
+    "source": "/tmp/fvp_full_suite/ablation/MobileBERT_1L_S128/0_Upstream/out.tosa"
+  },
+  "MobileBERT_1L_S256": {
+    "sha256": "7023fe2c32af17d74e98999238bce9e5b96137d5f19bc02070e7f3993fb832d6",
+    "source": "/tmp/fvp_full_suite/ablation/MobileBERT_1L_S256/0_Upstream/out.tosa"
+  },
+  "MobileBERT_1L_S512": {
+    "sha256": "85d5aef3a9ce92aebb402f188fd3467db43530a627d5060f076f37fc285c038f",
+    "source": "/tmp/fvp_full_suite/ablation/MobileBERT_1L_S512/0_Upstream/out.tosa"
+  },
+  "MobileNetV2_050_160": {
+    "sha256": "58afafa3e6a9110021b1f6b6bd9cd0cc0e85a53b24359c0b6afca3fe0558d24e",
+    "source": "/tmp/fvp_full_suite/ablation/MobileNetV2_050_160/0_Upstream/out.tosa"
+  },
+  "MobileViT_Stage_S256": {
+    "sha256": "4ccdabf903ea06f29e8d03a3caa5a6b0e4b51cfb16af0eae14a8b3de8316c6af",
+    "source": "/tmp/fvp_full_suite/ablation/MobileViT_Stage_S256/0_Upstream/out.tosa"
+  },
+  "TinyLlama_SwiGLU_2L_S256": {
+    "sha256": "3614b2188ee11052056951cc10f63a6e283d6574467f9274d2ffe3e54bea8974",
+    "source": "/tmp/fvp_full_suite/ablation/TinyLlama_SwiGLU_2L_S256/0_Upstream/out.tosa"
+  }
+}

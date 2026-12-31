@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="902" viewBox="0 0 1150 902" role="img"><title>Regor 单核编译优化的实际贡献与交叉实验</title><style>text{font-family:"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1150" height="902" fill="white"/>
+<text x="35" y="47" font-size="25" font-weight="700" fill="#122D41" text-anchor="start">7 个 Transformer 或混合结构子图，哪些优化缩短了 NPU 执行时间？</text>
+<text x="35" y="79" font-size="16" font-weight="400" fill="#455E70" text-anchor="start">Corstone-320 FVP   /   Ethos-U85-256   /   384 KiB   ·   每根条形以该子图的上游 NPU 周期为 100%</text>
+<rect x="36" y="103" width="16" height="16" fill="#2861A0"/>
+<text x="60" y="118" font-size="15" font-weight="400" fill="#122D41" text-anchor="start">先融合 Mul + Rescale 省下的周期</text>
+<rect x="370" y="103" width="16" height="16" fill="#00796A"/>
+<text x="394" y="118" font-size="15" font-weight="400" fill="#122D41" text-anchor="start">再做两级归约省下的周期</text>
+<rect x="665" y="103" width="16" height="16" fill="#E0E9EE"/>
+<text x="689" y="118" font-size="15" font-weight="400" fill="#122D41" text-anchor="start">优化后仍需的周期</text>
+<rect x="35" y="140" width="1080" height="1" fill="#122D41"/>
+<text x="35" y="167" font-size="16" font-weight="600" fill="#455E70" text-anchor="start">工作负载</text>
+<text x="246.0" y="167" font-size="14" font-weight="500" fill="#455E70" text-anchor="middle">0%</text>
+<rect x="246.0" y="180" width="1" height="280" fill="#E0E8EF"/>
+<text x="386.0" y="167" font-size="14" font-weight="500" fill="#455E70" text-anchor="middle">25%</text>
+<rect x="386.0" y="180" width="1" height="280" fill="#E0E8EF"/>
+<text x="526.0" y="167" font-size="14" font-weight="500" fill="#455E70" text-anchor="middle">50%</text>
+<rect x="526.0" y="180" width="1" height="280" fill="#E0E8EF"/>
+<text x="666.0" y="167" font-size="14" font-weight="500" fill="#455E70" text-anchor="middle">75%</text>
+<rect x="666.0" y="180" width="1" height="280" fill="#E0E8EF"/>
+<text x="806.0" y="167" font-size="14" font-weight="500" fill="#455E70" text-anchor="middle">100%</text>
+<rect x="806.0" y="180" width="1" height="280" fill="#E0E8EF"/>
+<text x="965" y="167" font-size="17" font-weight="500" fill="#455E70" text-anchor="end">周期降幅</text>
+<text x="1105" y="167" font-size="17" font-weight="500" fill="#455E70" text-anchor="end">加速比</text>
+<text x="35" y="206" font-size="17" font-weight="400" fill="#122D41" text-anchor="start">MobileBERT · 128</text>
+<rect x="246" y="190" width="52.28664145473056" height="22" fill="#2861A0"/>
+<rect x="298.28664145473056" y="190" width="21.30196503711245" height="22" fill="#00796A"/>
+<rect x="319.588606491843" y="190" width="486.411393508157" height="22" fill="#E0E9EE"/>
+<text x="965" y="207" font-size="17" font-weight="500" fill="#122D41" text-anchor="end">13.1%</text>
+<text x="1105" y="207" font-size="17" font-weight="700" fill="#00796A" text-anchor="end">1.15×</text>
+<text x="35" y="246" font-size="17" font-weight="400" fill="#122D41" text-anchor="start">MobileBERT · 256</text>
+<rect x="246" y="230" width="113.54674830068146" height="22" fill="#2861A0"/>
+<rect x="359.54674830068143" y="230" width="36.2383239257494" height="22" fill="#00796A"/>
+<rect x="395.7850722264308" y="230" width="410.2149277735692" height="22" fill="#E0E9EE"/>
+<text x="965" y="247" font-size="17" font-weight="500" fill="#122D41" text-anchor="end">26.7%</text>
+<text x="1105" y="247" font-size="17" font-weight="700" fill="#00796A" text-anchor="end">1.37×</text>
+<text x="35" y="286" font-size="17" font-weight="400" fill="#122D41" text-anchor="start">MobileBERT · 512</text>
+<rect x="246" y="270" width="125.12647230585341" height="22" fill="#2861A0"/>
+<rect x="371.12647230585344" y="270" width="103.4267912981279" height="22" fill="#00796A"/>
+<rect x="474.55326360398135" y="270" width="331.4467363960187" height="22" fill="#E0E9EE"/>
+<text x="965" y="287" font-size="17" font-weight="500" fill="#122D41" text-anchor="end">40.8%</text>
+<text x="1105" y="287" font-size="17" font-weight="700" fill="#00796A" text-anchor="end">1.69×</text>
+<text x="35" y="326" font-size="17" font-weight="400" fill="#122D41" text-anchor="start">MiniViT · 196</text>
+<rect x="246" y="310" width="171.97169155038202" height="22" fill="#2861A0"/>
+<rect x="417.97169155038205" y="310" width="30.069673342319764" height="22" fill="#00796A"/>
+<rect x="448.04136489270184" y="310" width="357.9586351072982" height="22" fill="#E0E9EE"/>
+<text x="965" y="327" font-size="17" font-weight="500" fill="#122D41" text-anchor="end">36.1%</text>
+<text x="1105" y="327" font-size="17" font-weight="700" fill="#00796A" text-anchor="end">1.56×</text>
+<text x="35" y="366" font-size="17" font-weight="400" fill="#122D41" text-anchor="start">Llama 风格 · 256</text>
+<rect x="246" y="350" width="181.22944871319075" height="22" fill="#2861A0"/>
+<rect x="427.2294487131908" y="350" width="35.25284178457264" height="22" fill="#00796A"/>
+<rect x="462.4822904977634" y="350" width="343.5177095022366" height="22" fill="#E0E9EE"/>
+<text x="965" y="367" font-size="17" font-weight="500" fill="#122D41" text-anchor="end">38.7%</text>
+<text x="1105" y="367" font-size="17" font-weight="700" fill="#00796A" text-anchor="end">1.63×</text>
+<text x="35" y="406" font-size="17" font-weight="400" fill="#122D41" text-anchor="start">Conformer · 256</text>
+<rect x="246" y="390" width="167.01617643561195" height="22" fill="#2861A0"/>
+<rect x="413.01617643561195" y="390" width="23.74059262631788" height="22" fill="#00796A"/>
+<rect x="436.75676906192984" y="390" width="369.24323093807016" height="22" fill="#E0E9EE"/>
+<text x="965" y="407" font-size="17" font-weight="500" fill="#122D41" text-anchor="end">34.1%</text>
+<text x="1105" y="407" font-size="17" font-weight="700" fill="#00796A" text-anchor="end">1.52×</text>
+<text x="35" y="446" font-size="17" font-weight="400" fill="#122D41" text-anchor="start">MobileViT · 256</text>
+<rect x="246" y="430" width="122.85113365172712" height="22" fill="#2861A0"/>
+<rect x="368.85113365172714" y="430" width="85.14621684262923" height="22" fill="#00796A"/>
+<rect x="453.9973504943564" y="430" width="352.00264950564366" height="22" fill="#E0E9EE"/>
+<text x="965" y="447" font-size="17" font-weight="500" fill="#122D41" text-anchor="end">37.1%</text>
+<text x="1105" y="447" font-size="17" font-weight="700" fill="#00796A" text-anchor="end">1.59×</text>
+<rect x="35" y="463" width="1080" height="1" fill="#122D41"/>
+<text x="35" y="495" font-size="16" font-weight="400" fill="#455E70" text-anchor="start">加速比取上游周期除以优化后周期。7 项几何平均由 1.32× 提高到 1.49×。追加 PACK 和 CASC 后周期不变。</text>
+<text x="35" y="553" font-size="24" font-weight="700" fill="#122D41" text-anchor="start">把 MAC 数量与 SRAM 预算分开看</text>
+<text x="35" y="584" font-size="16" font-weight="400" fill="#455E70" text-anchor="start">独立交叉实验    /    5 份固定 INT8 子图    /    各格单独比较上游与四项全开，数值越高表示相对收益越大</text>
+<rect x="35" y="607" width="1080" height="1" fill="#122D41"/>
+<text x="35" y="637" font-size="16" font-weight="600" fill="#455E70" text-anchor="start">MAC  /  SRAM</text>
+<text x="340" y="637" font-size="17" font-weight="600" fill="#455E70" text-anchor="end">BERT 256</text>
+<text x="490" y="637" font-size="17" font-weight="600" fill="#455E70" text-anchor="end">MiniViT</text>
+<text x="620" y="637" font-size="17" font-weight="600" fill="#455E70" text-anchor="end">Llama</text>
+<text x="775" y="637" font-size="17" font-weight="600" fill="#455E70" text-anchor="end">Conformer</text>
+<text x="915" y="637" font-size="17" font-weight="600" fill="#455E70" text-anchor="end">MobileViT</text>
+<text x="1105" y="637" font-size="17" font-weight="600" fill="#455E70" text-anchor="end">几何平均</text>
+<rect x="35" y="649" width="1080" height="1" fill="#D3E1E8"/>
+<rect x="964" y="650" width="151" height="38" fill="#E6F2F0"/>
+<text x="35" y="674" font-size="17" font-weight="400" fill="#122D41" text-anchor="start">256  /  384 KiB</text>
+<text x="340" y="674" font-size="17" font-weight="400" fill="#122D41" text-anchor="end">1.37×</text>
+<text x="490" y="674" font-size="17" font-weight="400" fill="#122D41" text-anchor="end">1.56×</text>
+<text x="620" y="674" font-size="17" font-weight="400" fill="#122D41" text-anchor="end">1.63×</text>
+<text x="775" y="674" font-size="17" font-weight="400" fill="#122D41" text-anchor="end">1.52×</text>
+<text x="915" y="674" font-size="17" font-weight="400" fill="#122D41" text-anchor="end">1.59×</text>
+<text x="1105" y="674" font-size="17" font-weight="700" fill="#00796A" text-anchor="end">1.53×</text>
+<rect x="35" y="688" width="1080" height="1" fill="#D3E1E8"/>
+<rect x="964" y="689" width="151" height="38" fill="#E6F2F0"/>
+<text x="35" y="713" font-size="17" font-weight="400" fill="#122D41" text-anchor="start">256  /  512 KiB</text>
+<text x="340" y="713" font-size="17" font-weight="400" fill="#122D41" text-anchor="end">1.37×</text>
+<text x="490" y="713" font-size="17" font-weight="400" fill="#122D41" text-anchor="end">1.60×</text>
+<text x="620" y="713" font-size="17" font-weight="400" fill="#122D41" text-anchor="end">1.76×</text>
+<text x="775" y="713" font-size="17" font-weight="400" fill="#122D41" text-anchor="end">1.72×</text>
+<text x="915" y="713" font-size="17" font-weight="400" fill="#122D41" text-anchor="end">1.82×</text>
+<text x="1105" y="713" font-size="17" font-weight="700" fill="#00796A" text-anchor="end">1.64×</text>
+<rect x="35" y="727" width="1080" height="1" fill="#D3E1E8"/>
+<rect x="964" y="728" width="151" height="38" fill="#E6F2F0"/>
+<text x="35" y="752" font-size="17" font-weight="400" fill="#122D41" text-anchor="start">512  /  384 KiB</text>
+<text x="340" y="752" font-size="17" font-weight="400" fill="#122D41" text-anchor="end">1.59×</text>
+<text x="490" y="752" font-size="17" font-weight="400" fill="#122D41" text-anchor="end">1.88×</text>
+<text x="620" y="752" font-size="17" font-weight="400" fill="#122D41" text-anchor="end">2.13×</text>
+<text x="775" y="752" font-size="17" font-weight="400" fill="#122D41" text-anchor="end">1.91×</text>
+<text x="915" y="752" font-size="17" font-weight="400" fill="#122D41" text-anchor="end">1.93×</text>
+<text x="1105" y="752" font-size="17" font-weight="700" fill="#00796A" text-anchor="end">1.88×</text>
+<rect x="35" y="766" width="1080" height="1" fill="#D3E1E8"/>
+<rect x="964" y="767" width="151" height="38" fill="#E6F2F0"/>
+<text x="35" y="791" font-size="17" font-weight="400" fill="#122D41" text-anchor="start">512  /  512 KiB</text>
+<text x="340" y="791" font-size="17" font-weight="400" fill="#122D41" text-anchor="end">1.62×</text>
+<text x="490" y="791" font-size="17" font-weight="400" fill="#122D41" text-anchor="end">1.96×</text>
+<text x="620" y="791" font-size="17" font-weight="400" fill="#122D41" text-anchor="end">2.47×</text>
+<text x="775" y="791" font-size="17" font-weight="400" fill="#122D41" text-anchor="end">2.05×</text>
+<text x="915" y="791" font-size="17" font-weight="400" fill="#122D41" text-anchor="end">2.37×</text>
+<text x="1105" y="791" font-size="17" font-weight="700" fill="#00796A" text-anchor="end">2.07×</text>
+<rect x="35" y="807" width="1080" height="1" fill="#122D41"/>
+<text x="35" y="841" font-size="15" font-weight="400" fill="#455E70" text-anchor="start">上图按原始消融日志复算。下表使用统一的 512 KiB 执行器，改变模拟 MAC 配置和编译器 SRAM 预算。</text>
+<text x="35" y="872" font-size="15" font-weight="400" fill="#455E70" text-anchor="start">均为 NPU 模拟 PMU 周期，未计入 CPU 量化、反量化或运行时开销。每个输入形状使用一份固定样本。</text>
+</svg>

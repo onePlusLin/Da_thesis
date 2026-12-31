@@ -1,0 +1,27 @@
+{
+  "report": "73bd3d9f06835ca01208f7144a0fa991594bb9b41eb457f85b97a2040ffabfa1",
+  "patch": "fb90a0f28562e49ddfd8e3feef5003b7c745bd23763062b1d678ea6c3b06371a",
+  "upstream": "50fc334eb778867ceeab92cb61bc5f74ff51d339",
+  "git_describe": "5.3.0-9-g50fc334e",
+  "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+  "versions": {
+    "torch": "2.15.0+cpu",
+    "executorch": "1.8.0+707b0ce",
+    "numpy": "2.1.3",
+    "ethos-u-vela": "5.3.0",
+    "tosa-tools": "2026.11.0",
+    "flatbuffers": "25.2.10"
+  },
+  "fast_models": "11.27.25",
+  "files": {
+    "/home/zj/Apps/executorch/backends/arm/scripts/run_fvp.sh": "9489ae8d49969b32c337168be1545a47fa8922c692c8f78f3710df25bafd3f06",
+    "/home/zj/Apps/executorch/examples/arm/arm-scratch/FVP-corstone320/models/Linux64_GCC-9.3/FVP_Corstone_SSE-320": "9cf4a25fdece7f4a2bedeed6980f932990036e399be59ab9507dc219f062ee3e",
+    "/home/zj/Apps/executorch/.venv/lib/python3.12/site-packages/ethosu/config_files/Arm/vela.ini": "dc547268ed200a32a7c35229df01da7b0dfe4e14f3726cd06ff0b8a5968700ab",
+    "/home/zj/Apps/executorch/arm_test/ethos-u85-1024_1mb_semihosting/cmake-out/arm_executor_runner": "c134b813c56eac647acdcbaaf2d01c8577fee99f2ac6738cb908bc4305c41147",
+    "/home/zj/Apps/executorch/arm_test/ethos-u85-1024_2mb_semihosting/cmake-out/arm_executor_runner": "d23525a993347c5970dfdeeb62c89d98670c804f4609713a02abeb864a7cd860",
+    "/home/zj/Apps/executorch/arm_test/ethos-u85-128_256kb_semihosting/cmake-out/arm_executor_runner": "6a18157a002be374b5fb66a75f4db99215436862029266cff94fd5853166d520",
+    "/home/zj/Apps/executorch/arm_test/ethos-u85-2048_3840kb_semihosting/cmake-out/arm_executor_runner": "e9b13c265c66dd29c50c0d1b3067530dae43f27bc3797279a0929920b6830757",
+    "/home/zj/Apps/executorch/arm_test/ethos-u85-256_semihosting/cmake-out/arm_executor_runner": "798d4f7c7c5cd243492a4c1dca2e9b14dcfbe00d4b14a398da4feaab3e93b376",
+    "/home/zj/Apps/executorch/arm_test/ethos-u85-512_512kb_semihosting/cmake-out/arm_executor_runner": "e4d9f6310a5ad9334d8420315fb54064d7e193109dc567a3873581b9af3dbd81"
+  }
+}

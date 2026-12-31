@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.log.tmp
+.DS_Store
+
+# Large binary artifacts / exported models / review zip archives
+experiments_deeploy_ethosu/executorch_ethosu/regor_multimodel_opt/netron_viz/*.pt
+experiments_deeploy_ethosu/executorch_ethosu/regor_multimodel_opt/netron_viz/*.tosa
+experiments/regor_ch3_review/*.zip
